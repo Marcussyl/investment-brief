@@ -1,235 +1,232 @@
 {
-  "updated": "2026-11-28T08:45:00+08:00",
+  "updated": "2026-11-29T09:15:00+08:00",
   "disclaimer": "非投資建議 / Not financial advice. 本列表僅供參考，唔構成買賣建議。",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "Asia/Hong_Kong",
   "itemCount": 16,
   "watchlist": 8,
   "items": [
     {
       "id": 1,
-      "title": "美收緊先進 AI 晶片出口管制，東南亞 AI 基礎建設面臨考驗",
-      "toc": "新加坡副總理：無法證實輝達停運東南亞四國",
-      "summary": "科技新報引述法新社報道，新加坡副總理顏金勇表示，當地正與企業協商，以了解美國收緊輝達設計先進AI晶片出口管制的影響，但他無法證實有關輝達已暫停向馬來西亞、新加坡、泰國及印尼出貨伺服器的報道。稿件並引述《金融時報》等媒體的知情人士說法，指暫停或屬暫時性，以便釐清新許可要求。此為第三方·非公告。",
+      "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
+      "toc": "科技新報：傳 Google 次世代 TPU 由聯發科設計 HBM5 基底晶片",
+      "summary": "科技新報 11 月 28 日引述市場及業界消息稱，Google 正推動為次世代 TPU 開發客製化 HBM5，並傳出聯發科有望負責其「基礎晶片」（Base Die）設計，尤其是高速傳輸介面與第 10 代 TPU 相關工作。稿件又稱，業界預測相關晶片或搭載 512GB 容量的 HBM5，並可能自第 9 代 TPU 起導入英特爾 EMIB-T。此為第三方·非公告，並非 Google、聯發科或記憶體廠的官方確認。",
       "source": "TechNews 科技新報",
-      "date": "2026年11月27日",
-      "url": "https://technews.tw/2026/11/27/us-tightens-ai-chip-export-controls-southeast-asia-ai-infrastructure-challenge/",
-      "tickers": [
-        "NVDA"
-      ],
+      "date": "2026年11月28日",
+      "url": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+      "tickers": [],
       "origin": "第三方·非公告",
-      "impact": "若出貨暫停屬實，市場可能關注東南亞作為資料中心樞紐、以及轉口與遠端算力路徑的不確定性；但新加坡官方目前未能證實，公司亦尚未公開確認。",
-      "newbieTake": "新手可同時對照公司新聞室、美國商務部或新加坡官方有沒有證實或澄清，而不是把未經核實的停運當成已公告事實。以上皆非買賣建議。"
+      "impact": "若客製化 HBM 基底晶片由系統廠或ASIC設計業者更深介入，市場可能關注記憶體廠在 HBM 設計上的主導權，以及先進封裝產能如何被重新分配；但目前仍屬未確認的供應鏈傳述。",
+      "newbieTake": "新手可等待 Google、聯發科或記憶體廠的正式說明，而不是把「極有望」「據傳」當成已簽下的訂單。以上皆非買賣建議。"
     },
     {
       "id": 2,
-      "title": "川普稱黃仁勳絕非國安威脅，稱助他復職對世界是件好事",
-      "toc": "特朗普稱黃仁勳絕非國安威脅",
-      "summary": "科技新報引述報道，美國總統特朗普在佛羅里達州海湖俱樂部接受訪問時表示，根據他所掌握的資訊，足以認定輝達行政總裁黃仁勳「絕對沒問題」、絕非國家安全威脅，並稱政府介入協助其保住職位「對全世界是很棒的一件事」。被問及司法部尚未證實是否已作全面調查時，他稱判斷是基於所掌握的資訊。此為第三方·非公告。",
+      "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+      "toc": "科技新報：3 奈米與 CoWoS 吃緊，微軟已證實採用英特爾 EMIB",
+      "summary": "科技新報 11 月 28 日報道，台積電 3 奈米與 CoWoS 產能持續吃緊，並引述供應鏈消息稱特斯拉下一代 AI5 晶片或更優先供應機器人及資料中心，車用導入時程可能延後。稿件同時提到 11 月 18 日英特爾與微軟宣布擴大合作，微軟成為首家公開證實將採用英特爾晶圓代工 EMIB 先進封裝、生產 Azure 自研晶片的企業；另有市場報導指 Google 與聯發科合作的部分 TPU 也可能導入 EMIB，但英特爾先進封裝量產良率仍被指有挑戰。除微軟—英特爾合作屬已公布的公司消息外，其餘產能分配與良率數字為第三方·非公告。",
       "source": "TechNews 科技新報",
-      "date": "2026年11月27日",
-      "url": "https://technews.tw/2026/11/27/trump-jensen-huang-not-national-security-threat-return-office-good-world/",
-      "tickers": [
-        "NVDA"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "在黃仁勳復職後的國安與治理爭議仍未完全平息之際，市場可能關注白宮公開表態與司法部門是否另有正式說明之間的落差。",
-      "newbieTake": "可觀察司法部或輝達是否就調查狀態、出口管制合規或董事會監督作出公開更新。以上皆非買賣建議。"
-    },
-    {
-      "id": 3,
-      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-      "toc": "CNBC：中國晶片股創紀錄單日升幅，國務院提到國家隊穩市",
-      "summary": "CNBC報道，中國國務院總理李強主持的常務會議後，官方媒體公布要加力發揮「國家隊」（國家支持資金）穩市作用，中國晶片股帶動大市反彈。稿件引述Wind數據稱，科創半導體指數急升，CSI半導體指數40隻成分股升17.6%，為有紀錄以來最大單日升幅，並超過2024年底近17%的前高。此為第三方·非公告；會議原文見新華社稿。",
-      "source": "CNBC",
-      "date": "2026年11月27日",
-      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能把這項高層穩市表述理解成對資本市場流動性的支持，尤其是半導體與科技股份的風險偏好；但會議表述本身並未公布具體買盤金額，也不等於所有相關股份都會同步上升。",
-      "newbieTake": "可先對照新華社的會議稿，再觀察後續是否有更具體的穩市或入市安排披露。以上皆非買賣建議。"
-    },
-    {
-      "id": 4,
-      "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-      "toc": "CNBC：SpaceX周五半日市升約4.83%，Musk稱將每年再捐一股",
-      "summary": "CNBC報道，SpaceX股份在周五提早收市的半日市升4.83%，正值納指反彈，且發生在行政總裁Elon Musk周四於社交平台X發文之後；稿件引述其帖文稱，將每年再向美國所有兒童捐出一股SpaceX股份。這是對公司11月25日投資者關係公告的進一步表述，但「每年再捐一股」並未出現在該份公司新聞稿本文。此為第三方·非公告。Yahoo顯示該股周五收133.59美元。",
-      "source": "CNBC",
-      "date": "2026年11月27日",
-      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "市場可能繼續關注捐股規模、批准進度與潛在攤薄，但在公司未發出新的量化文件前，不宜把第三方轉述直接換算成已知發行股數。",
-      "newbieTake": "可等待公司是否就「每年再捐一股」刊登正式新聞稿或監管披露。以上皆非買賣建議。"
-    },
-    {
-      "id": 5,
-      "title": "需求能見度低、供應鏈轉趨保守，2028 年 DRAM 合約價走跌風險升溫",
-      "toc": "TrendForce：基礎情境下2028年一般型DRAM合約價或轉跌",
-      "summary": "科技新報引述TrendForce最新記憶體產業研究，指2026年第四季上旬起，供應鏈因政策、融資與地緣因素重新檢視2027至2028年產銷規劃，DRAM採購動能略為放緩。基礎情境下，該機構預計2027年一般型DRAM價格漲幅將逐季收斂，甚至下半年持平，並於2028年轉為下跌；悲觀情境則假設需求下修更明顯，價格或自2027年第四季起反轉。此為第三方機構情境分析，並非公司公告。",
-      "source": "TechNews 科技新報",
-      "date": "2026年11月27日",
-      "url": "https://technews.tw/2026/11/27/low-demand-visibility-conservative-supply-chains-2028-dram-contract-price-decline-risk/",
-      "tickers": [
-        "NVDA"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "市場可能關注記憶體供應鏈是否從短缺敘事轉向更謹慎的2027至2028年規劃；這類情境分析會隨後續需求與管制變化調整，並不是已經發生的合約價。",
-      "newbieTake": "可把TrendForce的基礎／悲觀情境當成觀察框架，再對照後續原廠或採購數據，而不是把它當成已經確定的價格路徑。以上皆非買賣建議。"
-    },
-    {
-      "id": 6,
-      "title": "廣達退出、矽品接手，友達華亞廠 197 億元交易案再拍板",
-      "toc": "友達公告將華亞廠售予矽品，交易金額維持197億元",
-      "summary": "科技新報報道，友達公告董事會通過，將桃園龜山華亞廠不動產及相關廠務附屬設施出售予日月光投控旗下封測廠矽品，交易總金額維持新台幣197億元（未稅），預估處分利益約104億元。該廠原擬售予廣達作為AI伺服器後段組裝、測試及驗證用途，但雙方未能就使用規格及交付時程達成共識，10月底終止交易。稿件並寫，矽品日前透露正與NVIDIA合作擴大下一代AI平台所需先進封裝產能，惟此次華亞廠的具體產能配置及投產時程仍待矽品進一步揭露。",
-      "source": "TechNews 科技新報",
-      "date": "2026年11月27日",
-      "url": "https://finance.technews.tw/2026/11/27/auo-spil/",
-      "tickers": [
-        "NVDA"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "市場可能關注先進封裝及AI伺服器相關廠房如何在不同買家之間重新配置；但公告寫的是友達出售廠房，並不等於輝達或矽品已經公布新的產能時間表。",
-      "newbieTake": "可對照友達重訊、以及矽品後續是否說明華亞廠用途與時程。以上皆非買賣建議。"
-    },
-    {
-      "id": 7,
-      "title": "TSMC's A14 ready for chip design",
-      "toc": "電子時報：台積電A14已可供晶片設計，目標2028年量產",
-      "summary": "電子時報11月27日報道，台積電次世代A14製程已可供晶片設計，並指這家全球最大晶圓代工廠正為其1.4奈米級技術準備在2028年進入量產。此為第三方·非公告。公開可見的導言未提供更多客戶或產能細節。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月27日",
-      "url": "https://www.digitimes.com/news/a20261127VL211/tsmc-ic-design-production-capacity.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能把「已可供設計」理解成先進製程時程又前進一步，但量產目標仍指向2028年，現階段不宜把這則標題理解成已經開始大量出貨。",
-      "newbieTake": "可等待台積電法說會或官方製程時程更新，核對A14是否仍以2028年量產為目標。以上皆非買賣建議。"
-    },
-    {
-      "id": 8,
-      "title": "China's chip expansion stalls on two-year tool waits, and missing parts are to blame",
-      "toc": "電子時報：中國擴產受設備交期與零件短缺拖慢",
-      "summary": "電子時報11月27日報道，中國晶圓廠仍在增加產能，但更長的設備交期開始拖慢進度；導言引述中芯國際指，全球半導體設備供應鏈仍然緊繃。此為第三方·非公告。公開可見的導言未列出完整交期數字。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月27日",
-      "url": "https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能關注設備與零件瓶頸，會否限制中國本土產能釋放的速度，從而影響國產替代進度的預期。",
-      "newbieTake": "可對照中芯或其他晶圓廠後續在法說或公告中如何描述設備交期。以上皆非買賣建議。"
-    },
-    {
-      "id": 9,
-      "title": "Global smartphone shipments to fall a further 6% in 2027 as memory squeeze persists",
-      "toc": "Counterpoint：預計全球智能手機出貨2026年跌13.9%、2027年再跌6%",
-      "summary": "電子時報引述Counterpoint Research於11月25日發布的Smartphone Market Outlook Tracker，預計全球智能手機出貨量2026年按年下跌13.9%，2027年再跌6%，並指記憶體供應緊絀持續。此為第三方機構預測，並非品牌公司公告。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月27日",
-      "url": "https://www.digitimes.com/news/a20261127PD220/smartphone-demand-recovery-2027-2028.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "若預測方向接近，市場可能關注手機品牌在記憶體成本上升時，會否進一步調整出貨或產品組合；這仍是展望，不是已經公布的年度實績。",
-      "newbieTake": "可把這項機構預測與各品牌後續出貨或業績說明對照，而不是把2027年跌幅當成已發生的事實。以上皆非買賣建議。"
-    },
-    {
-      "id": 10,
-      "title": "Bank of Korea flags risks to memory chip boom",
-      "toc": "韓國央行研究：若AI投資放緩，記憶體價格2028年或低於現時預測",
-      "summary": "電子時報11月27日報道，韓國央行11月26日發布的一項研究指出，若人工智能投資放緩、融資條件收緊，且中國製造商擴大生產，記憶體晶片價格到2028年可能明顯低於目前預測。此為第三方·非公告。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月27日",
-      "url": "https://www.digitimes.com/news/a20261127VL213/memory-exports-financing-investment-2027-2028.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能把這項官方研究視為對記憶體景氣「不會一直緊缺」的提醒，尤其是當需求或融資假設改變時。",
-      "newbieTake": "可留意韓國央行或主要記憶體廠後續如何更新對2027至2028年供需的看法。以上皆非買賣建議。"
-    },
-    {
-      "id": 11,
-      "title": "覺得ChatGPT額度掉很快？OpenAI證實GPT-6.2計費方式有誤，漏洞已修復並發放重置機會補償用戶",
-      "toc": "T客邦：OpenAI證實GPT-6.2計費錯誤已修復",
-      "summary": "T客邦報道，OpenAI證實已修復GPT-6.2上線初期的計費系統錯誤。稿件引述OpenAI Codex與ChatGPT負責人Thibault Sottiaux表示，先前多數用戶在使用GPT-6.2 Astra與Sol時，系統錯誤地以「折扣價」計算方案額度；修復後，完成相同工作量將消耗更多額度，Astra用戶觸及上限的速度將較上週加快40%，Sol則加快25%。OpenAI稱不會追溯少計的額度，並向Go、Plus、Pro及Business用戶各提供一次額外額度重置機會；Business用戶在2026年12月31日前可免費使用Fast Mode。此為第三方報道公司說明。",
-      "source": "T客邦",
-      "date": "2026年11月27日",
-      "url": "https://www.techbang.com/posts/135226-openai-billing-bug-fix-astra-consumption-increase",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能關注計費修正後，高階模型的實際使用量與企業支出會如何變化；這是產品計費調整，並不是財務業績公告。",
-      "newbieTake": "可對照OpenAI後續是否在官方說明中重複這些補償與消耗速度數字。以上皆非買賣建議。"
-    },
-    {
-      "id": 12,
-      "title": "微軟高層霸氣喊話：Claude 與 ChatGPT 能做的，Copilot 做得更好且成本更低",
-      "toc": "T客邦轉述彭博：微軟高層稱Copilot成本更低",
-      "summary": "T客邦11月27日轉述彭博報道，微軟商業業務執行長Judson Althoff在Ignite大會期間表示，「Claude或ChatGPT能完成的任何任務，Copilot都能做得更好，而且成本更低」。稿件並稱，截至今年6月，Copilot付費企業用戶已突破3,000萬，相對微軟逾4.5億企業辦公用戶基數仍有拓展空間。原文來源：Bloomberg。此為第三方·非公告。",
-      "source": "T客邦",
-      "date": "2026年11月27日",
-      "url": "https://www.techbang.com/posts/135091-microsoft-copilot-better-cheaper-than-claude-chatgpt",
+      "date": "2026年11月28日",
+      "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
       "tickers": [
         "MSFT"
       ],
       "origin": "第三方·非公告",
-      "impact": "市場可能把這類公開比較理解成微軟在企業AI助手市場強調價格與生態整合優勢，但報道中的成本估算來自委託研究與訪問，並不是公司業績指引。",
-      "newbieTake": "可留意微軟後續官方活動或業績會，是否更新Copilot付費用戶或商業化進度。以上皆非買賣建議。"
+      "impact": "市場可能把先進製程與先進封裝產能，看成影響產品時程和供應鏈備援的關鍵變數；微軟公開採用 EMIB，代表部分雲端業者在尋求 CoWoS 以外的第二來源，但不等于台積電的地位已被取代。",
+      "newbieTake": "新手可把已公告的微軟—英特爾合作，和仍屬供應鏈傳述的特斯拉、Google 產能安排分開看，並對照後續公司說明。以上皆非買賣建議。"
     },
     {
-      "id": 13,
-      "title": "Anthropic股價重回IPO發行價上方，AI股反彈提振市場",
-      "toc": "富途快訊：Anthropic股價重回發行價上方",
-      "summary": "富途快訊報道，Anthropic股價重回IPO發行價上方，並指AI股反彈提振市場。快訊本身沒有提供收市價或發行價數字，此處不另行補上未經核對的報價。",
-      "source": "富途快訊",
+      "id": 3,
+      "title": "野村：Rubin 量產進度低於預期，雖短期出貨面臨修正但長期仍看漲",
+      "toc": "科技新報引述野村：Rubin 部分機櫃出貨或延至 2027 年初",
+      "summary": "科技新報 11 月 28 日引述野村證券產業研究報告，指輝達次世代 AI 晶片 Rubin 量產進度不如原先預期，部分原訂 2026 年底交付的機櫃已延後至 2027 年初；報告並下修 2026 年 Rubin 及 Rubin Ultra 供給預測，以及 NVL72 機櫃出貨預測。稿件稱修正主要反映產品轉換與零組件短缺，而非需求明顯反轉，並對 2027 年 AI 伺服器營收維持較樂觀假設，其中亦提到 SpaceX/xAI 與新興雲端業者的算力投資。此為第三方券商預測，並非輝達或 SpaceX 公告。",
+      "source": "TechNews 科技新報",
       "date": "2026年11月28日",
-      "url": "https://news.futunn.com/flash/1005877693/anthropic-s-share-price-returns-above-ipo-offering-level-ai",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "市場可能把個別新上市AI股份重返發行價，視為周五風險偏好回升的一部分，但不能以此推斷所有相關股份的走勢。",
-      "newbieTake": "如需核對價格，應查該股的交易所或行情頁，而不是只看快訊標題。以上皆非買賣建議。"
-    },
-    {
-      "id": 14,
-      "title": "美股收盤｜納指大漲2.3%，道指4連漲周漲5.5%；Anthropic漲11%，費半指數漲近5%，英偉達低開高走；黃金反彈",
-      "toc": "富途快訊轉述華爾街見聞：周五美股收市、輝達低開高走",
-      "summary": "富途要聞轉述華爾街見聞的美股收市稿，指納指升2.3%，並提到費半指數升近5%、輝達低開高走，以及黃金反彈。原文來源：華爾街見聞。具體收市數字以Yahoo等行情源核對：納斯達克綜合指數周五收24,129.50點，約升2.31%；輝達收150.49美元，約升0.80%。",
-      "source": "富途快訊",
-      "date": "2026年11月28日",
-      "url": "https://news.futunn.com/post/1005879150/us-stocks-close-nasdaq-surges-2-3-dow-posts-a",
+      "url": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/",
       "tickers": [
         "NVDA",
-        "GLD"
+        "SPCX"
       ],
       "origin": "第三方·非公告",
-      "impact": "周五半日市的科技反彈，可能令市場暫時緩解本週稍早的拋售情緒，但半日市成交與波動往往與正常全日市不同，不宜把它當成完整一週風險已經結束。",
-      "newbieTake": "周末沒有新的美股正規收市，下一個可核對的收市會在周一。以上皆非買賣建議。"
+      "impact": "市場可能把「出貨時點下修」理解成供應鏈轉換的短期調整，但不應把券商對 2027 年營收或客戶佔比的預測，當成公司已經公布的指引。",
+      "newbieTake": "新手可對照輝達後續官方出貨或業績說明，而不是把單一券商的顆數與金額預測當作已核實數字。以上皆非買賣建議。"
     },
     {
-      "id": 15,
-      "title": "美出口限令加速轉變！瑞銀：中國產 AI 晶片 2028 年市占率將突破 88%",
-      "toc": "科技新報轉述瑞銀：預計中國產AI晶片2028年本土市占88%",
-      "summary": "科技新報引述瑞銀預測，中國每年國產AI加速器出貨量可由2025年的170萬顆，增至2030年突破1,000萬顆。瑞銀證券中國科技研究主管Jimmy Yu指，中國業者在本土市場市占率預計2027年達83%、2028年再升至88%。瑞銀亦預期2027、2028年國產GPU出貨分別約370萬及550萬顆，但仍較預估需求低20%至30%，並指HBM短缺與先進製造產能有限將制約今明兩年出貨。此為第三方機構預測，並非公司或官方公告。",
+      "id": 4,
+      "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失",
+      "toc": "研究：逾兩萬個未審查模型在五大平台擴散，警示常在轉載時消失",
+      "summary": "科技新報 11 月 29 日報道，美國伊利諾大學厄巴納-香檳分校與新加坡南洋理工大學的研究團隊，在 Hugging Face、Kaggle、John Snow Labs、OpenCSG 與 ModelScope 等五個平台分析了 22,096 個「未審查」大語言模型，指其內容過濾或拒絕機制遭到移除、削弱或不存在。研究稱僅約 13% 的模型帶有內容審核警示，且跨平台轉載時威脅指標經常沒有被保留；另有 27 款模型被驗出威脅指標。此為學術研究報道，並非監管機構處分公告。",
       "source": "TechNews 科技新報",
-      "date": "2026年11月27日",
-      "url": "https://technews.tw/2026/11/27/ubs-see-chinese-ai-chip-market-by-2028/",
+      "date": "2026年11月29日",
+      "url": "https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "市場可能更關注開源模型代管平台的供應鏈安全，以及模型在轉載後風險標示是否仍然可見；這屬於資安與治理議題，並不直接等于某家上市公司已受監管處罰。",
+      "newbieTake": "新手若使用第三方模型平台，可留意模型是否仍保留安全警示，並對照原發布頁，而不是只看轉載後的下載頁。以上皆非買賣建議。"
+    },
+    {
+      "id": 5,
+      "title": "三星侵犯 Maxell 相機專利，Galaxy S25 系列面臨美國進口禁令危機",
+      "toc": "ITC 裁定三星侵犯一項相機專利，裁決進入 60 天總統審查期",
+      "summary": "科技新報 11 月 28 日報道，美國國際貿易委員會（ITC）近日裁定三星電子侵犯 Maxell 一項名為「Mobile terminal」的相機相關專利（US 11,490,004），並針對 Galaxy S25 系列及部分平板電腦發出停止令與美國進口禁令；裁決已於 11 月 25 日起進入為期 60 天的總統審查期。稿件指審查期間三星仍可繼續在美國進口並銷售，且已售出裝置、保固維修與已重新設計相機系統的機型獲豁免；Maxell 另於 2026 年 5 月提出涉及其他機型的新申訴，預計還需一至兩年才會有裁決。此為第三方報道 ITC 程序，並非三星公司新聞稿。",
+      "source": "TechNews 科技新報",
+      "date": "2026年11月28日",
+      "url": "https://technews.tw/2026/11/28/samsung-infringes-on-maxell-camera-patents/",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "進口禁令若在總統審查後生效，可能影響特定機型在美國的供應；但審查期內商品仍可銷售，且重新設計或授權和解仍是常見出路，現階段不宜把標題中的「危機」當成已經全面停售。",
+      "newbieTake": "新手可留意 60 天總統審查期結束後，官方是否維持、修改或撤銷該命令，以及三星有沒有授權或改版說明。以上皆非買賣建議。"
+    },
+    {
+      "id": 6,
+      "title": "AI 需求排擠手機記憶體產能！2027 年全球智慧型手機出貨量恐再減 6%，入門級手機首當其衝",
+      "toc": "T客邦引述 Counterpoint：2027 年全球手機出貨量或再減 6%",
+      "summary": "T客邦 11 月 28 日引述 Counterpoint Research《智慧型手機市場展望報告》，預估 2026 年全球智慧型手機出貨量將較前一年減少 13.9%，2027 年或再下滑 6%，主因包括記憶體供應緊縮、零組件成本上升及購買力轉弱。首席分析師 Yang Wang 指，AI 與伺服器需求持續排擠手機所需記憶體產能，200 美元以下入門機市場料繼續縮小。此為第三方市場機構預測，並非手機品牌或記憶體廠公告。",
+      "source": "T客邦",
+      "date": "2026年11月28日",
+      "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "若記憶體優先供給 AI 伺服器的情況持續，市場可能關注入門手機的規格、售價與出貨是否繼續受壓；這是行業展望，不是單一品牌已經公布的出貨指引。",
+      "newbieTake": "新手可把這類機構預測，和各品牌後續季度出貨或業績說明分開看，不要把百分比預估當成已發生的官方數字。以上皆非買賣建議。"
+    },
+    {
+      "id": 7,
+      "title": "AI 設計 AI ！AMD 攜手 OpenAI 刷新半導體研發效率：一年工作量五個月完成",
+      "toc": "T客邦：AMD 證實與 OpenAI 合作，AI 改寫的 RTL 已進入流片",
+      "summary": "T客邦 11 月 28 日報道，AMD 證實已與 OpenAI 合作，運用 AI 模型重寫並最佳化部分 SystemVerilog RTL，將原本約一年的工程週期壓縮至五個月內，並稱部分由 AI 參與最佳化的電路設計已進入晶圓廠流片，其餘成果亦納入未來產品的量產設計文件。稿件引述最高約 14% 的 PPA（功耗、效能、面積）綜合改善，但強調這不代表終端運算效能會直接提升 14%，雙方也未說明具體型號。此為第三方轉述公司說法。",
+      "source": "T客邦",
+      "date": "2026年11月28日",
+      "url": "https://www.techbang.com/posts/135026-amd-openai-optimized-chip-design-tape-out",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "市場可能關注 AI 輔助晶片設計能否縮短開發週期，但工程層面的 PPA 改善，不等於終端產品效能或出貨時間表已經改變。",
+      "newbieTake": "新手可等待 AMD 後續產品或技術說明，確認哪些設計真正進入量產，而不是把「最高 14%」理解成遊戲或運算分數會升 14%。以上皆非買賣建議。"
+    },
+    {
+      "id": 8,
+      "title": "輝達黃仁勳強勢回歸！馬斯克帶兒子親訪總部、力挺他是「AI界的麥可喬丹」",
+      "toc": "T客邦：馬斯克近期訪輝達總部，並曾公開力挺黃仁勳復職",
+      "summary": "T客邦 11 月 28 日報道，在輝達董事會恢復黃仁勳職務後，特斯拉行政總裁馬斯克近期帶同子女前往輝達總部探望。稿件指會面照片由 BEP Research 創辦人、輝達長期股東 Ben Pouladian 公開；並回顧馬斯克曾在《紐約時報》DealBook 峰會把黃仁勳短暫離職比喻為「麥可·喬丹在連勝期間被踢出局」，復職後亦在 X 發文稱「錯誤已經糾正」。此為第三方社交與媒體轉述，並非輝達新聞室公告。",
+      "source": "T客邦",
+      "date": "2026年11月28日",
+      "url": "https://www.techbang.com/posts/135217-musk-visits-nvidia-hq-jensen-huang",
       "tickers": [
         "NVDA"
       ],
       "origin": "第三方·非公告",
-      "impact": "市場可能關注出口管制會否加快中國本土加速器替代；但市占與出貨數字都是預測，實際進度仍取決於產能、HBM與客戶採用。",
-      "newbieTake": "可把瑞銀預測當成一種情景，再對照中國晶片業者後續出貨或客戶聲明，而不是當成已經實現的市占。以上皆非買賣建議。"
+      "impact": "這類公開力挺和探訪屬於輿論與治理氛圍的補充，並不改變公司已公布的復職決定，也不等于新的商業合約或出貨指引。",
+      "newbieTake": "新手仍應以公司 11 月 23 日復職公告，以及後續官方聽證會或業績說明為準，而不是把第三方對探訪的描述當成新的公司聲明。以上皆非買賣建議。"
+    },
+    {
+      "id": 9,
+      "title": "Japan's JERA in talks with Anthropic, Meta on AI data centers",
+      "toc": "DigiTimes：JERA 行政總裁稱正與多家雲端業者洽談東京附近數據中心",
+      "summary": "DigiTimes 11 月 27 日報道，日本最大電力生產商 JERA 全球行政總裁兼主席 Yukio Kani 表示，公司正與 Anthropic、Meta、Amazon、Microsoft 和 Google 洽談，在其東京地區發電廠附近發展數據中心。稿件能核對的公開部分至此；後續細節受網站權限所限未能全文引用。此為第三方報道公司高層訪談，並非微軟或其他雲端業者的對等公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026年11月27日",
+      "url": "https://www.digitimes.com/news/a20261127VL212/anthropic-meta-data-infrastructure-electricity.html",
+      "tickers": [
+        "MSFT"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "若洽談屬實，市場可能關注電力區位與數據中心選址的綁定；但「in talks / 洽談」不等于已經落實的投資或購電協議。",
+      "newbieTake": "新手可等待 JERA 或相關雲端業者後續正式說明，而不是把訪談中的洽談名單當成已簽約項目。以上皆非買賣建議。"
+    },
+    {
+      "id": 10,
+      "title": "MiCollab漏洞修補前已遭利用，攻擊者約在1小時取得網域控制權限",
+      "toc": "iThome：Accenture 揭露 MiCollab 零時差攻擊，修補程式發布前一天已出現活動",
+      "summary": "iThome 報道，Accenture 揭露針對 Mitel 企業整合通訊與協作系統 MiCollab 的零時差漏洞攻擊，攻擊者可在約 1 小時內滲透受害組織內部網路，並入侵備份伺服器及企業資料庫竊取資料。稿件指相關攻擊活動正好出現在 Mitel 發布修補程式的前一天。此為資安研究與媒體報道。",
+      "source": "iThome",
+      "date": "2026年11月27日",
+      "url": "https://www.ithome.com.tw/news/180854",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "企業通訊系統若在修補釋出前已被利用，市場可能關注相關供應商的應變速度，以及使用該系統的機構是否已完成更新；這是資安事件，不是上市公司的業績公告。",
+      "newbieTake": "新手若所在機構使用 MiCollab，可向資訊部門確認是否已套用官方修補，而不是只看標題推斷影響範圍。以上皆非買賣建議。"
+    },
+    {
+      "id": 11,
+      "title": "北韓駭客從事供應鏈攻擊PolinRider，污染逾375個GitHub儲存庫以散布惡意軟體",
+      "toc": "iThome：SafeDep 稱 PolinRider 擴大至 Python 專案，涉 375 個公開庫",
+      "summary": "iThome 報道，資安公司 SafeDep 揭露，北韓駭客將惡意軟體活動 PolinRider 擴大至 Python 專案，透過 GitHub 儲存庫植入約 58 行的 Python 載入程式，利用以太坊區塊鏈交易資料取得惡意 JavaScript，再連線至 C2 伺服器下載後續程式碼。研究人員已在 375 個公開儲存庫發現相關程式碼，涉及 260 個 GitHub 帳號。此為第三方資安研究報道。",
+      "source": "iThome",
+      "date": "2026年11月27日",
+      "url": "https://www.ithome.com.tw/news/180858",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "開源供應鏈攻擊若擴散，可能提高企業對第三方套件與公開儲存庫的檢查成本；目前報道的是研究發現，不等于已有具名上市公司確認受害。",
+      "newbieTake": "新手在複製公開專案或安裝 Python 套件時，可核對官方來源與近期資安預警，避免只依套件名稱下載。以上皆非買賣建議。"
+    },
+    {
+      "id": 12,
+      "title": "美國鈾礦場因資安事件暫停運作",
+      "toc": "iThome：Peninsula Energy 證實懷俄明州 Lance 鈾礦場發生資安事件",
+      "summary": "iThome 報道，澳洲礦業公司 Peninsula Energy 證實，旗下位於美國懷俄明州的 Lance 鈾礦場發生資安事件。由於事件涉及礦場作業與控制系統，業者緊急採取防護措施，並偕同外部資安及數位鑑識專家展開調查。此為轉述公司證實的營運事件。",
+      "source": "iThome",
+      "date": "2026年11月27日",
+      "url": "https://www.ithome.com.tw/news/180852",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "若控制系統受影響而暫停作業，市場可能關注工業控制系統資安，以及個別礦場恢復營運的時間；此事與本簡報 Active 觀察名單沒有直接對應股票。",
+      "newbieTake": "新手可留意公司後續調查或復產說明，不要把「發生資安事件」自動理解成資料已經大規模外洩。以上皆非買賣建議。"
+    },
+    {
+      "id": 13,
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "toc": "CNBC：馬斯克稱 Google 有意租用 SpaceX 更多運算容量，雙方未即時證實",
+      "summary": "CNBC 11 月 28 日報道，馬斯克周六在 X 發文稱 Google 有意租用 SpaceX 更多運算容量，但未提供進一步細節。稿件寫馬斯克、SpaceX 與 Google 未即時回應路透查詢。此為第三方·非公告，並不是新的公司 IR 聲明。",
+      "source": "CNBC",
+      "date": "2026年11月28日",
+      "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "tickers": [
+        "SPCX",
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "若後續有正式協議，市場可能關注 SpaceX 算力對外租賃的擴張；但在公司或交易對手確認前，這只是未經細節的公開表述，不能當成已簽署的新合約。",
+      "newbieTake": "新手可等待 SpaceX IR 或 Google 的正式說明，而不是把一則社交媒體發文當成已經落地的收入。以上皆非買賣建議。"
+    },
+    {
+      "id": 14,
+      "title": "據韓聯社：韓國今年1至10月電動化車輛新車註冊量按年升19.4%",
+      "toc": "富途快訊轉述韓聯社：KAMA 公布前10個月電動化車輛註冊數據",
+      "summary": "富途快訊 11 月 29 日轉述韓聯社報道，韓國汽車與移動產業協會（KAMA）當日公布，今年 1 月至 10 月韓國電動化車輛（包括純電動、混合動力和氫燃料電池車）新車註冊量達 807,829 輛，較去年同期 676,446 輛增長 19.4%，並稱若趨勢延續至年底，全年註冊量極有可能刷新紀錄。原文來源：韓聯社。此為第三方行業數據，並非單一車廠公告。",
+      "source": "富途快訊",
+      "date": "2026年11月29日",
+      "url": "https://news.futunn.com/flash/1005908916/according-to-yonhap-news-agency-data-released-on-the-29th",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "韓國電動化車輛註冊若繼續增長，市場可能把它視為當地新能源車需求的參考，但該統計同時包含混動與氫燃料電池車，不能直接等同純電車銷量。",
+      "newbieTake": "新手看這類協會數據時，可先分清統計口徑（純電、混動還是全部電動化），再對照各車廠自己公布的交付數字。以上皆非買賣建議。"
+    },
+    {
+      "id": 15,
+      "title": "趕在民主黨州長上任前，得州緊急「解凍」1800多個數據中心項目",
+      "toc": "富途轉述金融時報：得州恢復數據中心許可，報道稱已批准 SpaceX 相關設施",
+      "summary": "富途 11 月 28 日轉述英國《金融時報》報道，在暫停逾 1,800 個數據中心項目許可審批數月後，得州共和黨州長 Greg Abbott 辦公室要求州環境質量委員會（TCEQ）恢復相關許可簽發。稿件稱恢復後已率先批准 SpaceX 位於布朗斯維爾附近、造價 240 億美元的 Boca Chica 燃氣發電及超級計算設施，以及其他兩項空氣污染許可；並指候任民主黨州長 Gina Hinojosa 曾承諾上任後將對新數據中心採取更嚴格措施。原文來源：金融時報（華爾街見聞轉述）。此為第三方·非公告，本列表未獨立核對許可文本。",
+      "source": "富途快訊",
+      "date": "2026年11月28日",
+      "url": "https://news.futunn.com/post/1005896204/ahead-of-the-inauguration-of-the-democratic-governor-texas-urgently",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "若許可確已恢復並涵蓋 SpaceX 相關設施，市場可能關注德州數據中心與自建電力項目能否按原計劃推進；但政權交接前後的政策仍可能再變，報道中的金額與項目範圍仍待官方文件核對。",
+      "newbieTake": "新手可對照德州官方許可或 SpaceX 自己的項目說明，而不是只依賴轉述稿中的造價和項目數。以上皆非買賣建議。"
     },
     {
       "id": 16,
-      "title": "西班牙要求大型資料中心符合能源與水效率標準，強化AI算力基礎建設的永續監管",
-      "toc": "iThome：西班牙擬對大型資料中心設能源與水效率標準",
-      "summary": "iThome報道，西班牙要求大型資料中心符合能源與水效率標準，以強化人工智能算力基礎建設的永續監管。此為第三方對外國監管動向的報道，細節以當地官方文本為準。",
-      "source": "iThome",
-      "date": "2026年11月27日",
-      "url": "https://www.ithome.com.tw/news/180859",
+      "title": "摩根大通駁斥「半導體周期見頂論」：四大指標均未發出預警",
+      "toc": "富途轉述：摩根大通認為半導體上行周期尚未出現典型見頂行為",
+      "summary": "富途轉述華爾街見聞報道，摩根大通反駁「半導體周期已經見頂」的說法，認為庫存、產能釋放時點、交貨周期和長期協議等指標尚未同時發出典型見頂預警。稿件稱該行指出，多數新增產能或要到 2028 年初才會釋放，並認為部分股價跌幅可能過早反映 2028 年下行。原文來源：華爾街見聞。此為第三方券商觀點，並非半導體公司公告。",
+      "source": "富途快訊",
+      "date": "2026年11月28日",
+      "url": "https://news.futunn.com/post/1005897513/jpmorgan-refutes-the-peak-of-the-semiconductor-cycle-theory-none",
       "tickers": [],
       "origin": "第三方·非公告",
-      "impact": "市場可能關注歐洲對資料中心耗能與用水的規範，會否影響當地AI算力擴建的成本與時程。",
-      "newbieTake": "可留意西班牙或歐盟後續正式法規文本，而不是只看新聞標題。以上皆非買賣建議。"
+      "impact": "市場對半導體周期位置的討論可能影響風險偏好，但單一投行的周期判斷不是官方數據，也可能與其他機構看法不同。",
+      "newbieTake": "新手可把這類周期評論，和公司後續的庫存、交貨期或資本開支說明分開看，不要把「尚未見頂」理解成價格一定會升。以上皆非買賣建議。"
     }
   ]
 }
