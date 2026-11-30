@@ -1,0 +1,331 @@
+{
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "id": "macro-etf-monday-reopen-pmi",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：今日兩邊開市；最近收市仍為周五恒指 22,694.77 點、標普500 7,297.49 點；官方預告今日 9:30 發布採購經理指數",
+      "summary": "今日（11月30日，星期一）是感恩節短週之後的第一個兩邊正規交易日。港股將於上午 9:30 開市，美股於今晚重開。最近一次官方收市仍為周五（11月27日）。Yahoo Finance 顯示恒生指數收 22,694.77 點（較周四約升 2.11%）；標普500收 7,297.49 點（較周三約升 1.60%）、道指收 50,774.94 點（約升 1.18%）、納斯達克綜合指數收 24,129.50 點（約升 2.31%）。持倉 ETF 方面，SPYM 收 85.75 美元（前收 84.37，約 +1.64%），VEU 收 77.89 美元（前收 76.42，約 +1.92%）。研究名單上的微軟收 492.85 美元（約 +0.60%）。以上均為周五已完成的收市，未採用期貨或盤前報價作為收市。金管局每日貨幣統計最新一筆仍為 11 月 27 日 18:30：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 3.60%，香港銀行公會一個月期 HIBOR 定價 3.13214%，收市總結餘 54,114 百萬港元，開市總結餘 56,112 百萬港元。國家統計局官網「發布預告」列，今日 9:30 發布「採購經理指數月度報告」；日程表注明發布日期為初步計劃，屆時可能有所調整。截稿時（約 8:35）官網未見已公布的 11 月指數正文。下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要）。",
+      "whyItMatters": "周末之後的第一個交易日，SPYM、VEU 會先消化上周已完成的收市，再對今日新資料作出反應。採購經理指數是官方營商問卷，常用 50 作為擴張／收縮的分界，但它是預告中的報告，不是已經刊出的數字。日程表也聲明時間可能調整。",
+      "whatToWatch": "今日 9:30 國家統計局是否如期公布 11 月採購經理指數，以及港股、美股今日的官方收市。下次 FOMC 為 12 月 8 至 9 日。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "Hang Seng Index (^HSI) historical daily close",
+          "url": "https://finance.yahoo.com/quote/%5EHSI/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and ETF daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-11-27",
+          "title": "Daily Monetary Statistics (as of 18:30, 27/11/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "National Bureau of Statistics of China",
+          "date": "2026-11-30",
+          "title": "發布預告：11月30日周一 9:30 採購經理指數月度報告",
+          "url": "https://www.stats.gov.cn/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "National Bureau of Statistics of China",
+          "date": "2025-12-25",
+          "title": "2026年國家統計局主要統計信息發布日程表",
+          "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-11-30",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "spcx-ng25-launched-ussf380-window-starlink-denial",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）：公司官網確認 NG-25 周日美東 10:47 已升空、一級於 LZ-40 著陸；USSF-380 窗口約今日中午開啟；CNBC 引述公司否認星鏈被用於襲擊美軍——非 IR 公告",
+      "summary": "Yahoo Finance 顯示周五半日市收 133.59 美元，較週三 127.44 美元約升 4.83%。SpaceX 發射頁確認：周日（11月29日）美東時間上午 10:47，Falcon 9 從佛羅里達州卡納維拉爾角 SLC-40 發射 Northrop Grumman Cygnus XL 商業補給任務（NG-25）前往國際太空站；一級其後在 LZ-40 著陸。NASA 新聞稿寫明飛船載有約 11,000 磅貨物，並預計周二（12月1日）美東時間約上午 2:35 由太空站機械臂捕捉；周日下午 3:16 的 NASA 網誌寫太陽能板已展開。同一公司發射頁顯示，USSF-380 仍瞄準周日（11月29日）加州范登堡 SLC-4E，四小時窗口於太平洋時間晚上 8:22 開啟（約香港時間今日中午 12:22），備用窗口為周一太平洋時間晚上 7:57；頁面仍用「瞄準／將會」表述，截稿時尚未改列為已完成發射。第三方 Spaceflight Now 報道，周六晚間的嘗試已取消（scrub），並未說明原因。CNBC 周日報道，SpaceX 在 X 發表聲明，否認《華盛頓郵報》有關伊朗部隊利用星鏈襲擊美軍的報道，要求更正與道歉，並稱內部或五角大樓都沒有證據顯示此事發生過。同一稿件寫五角大樓發言人否認存在相關中央司令部報告送交國防部長辦公室，但沒有直接否認「是否曾被使用」。此為通訊社轉述公司社交媒體聲明，並非投資者關係公告。",
+      "whyItMatters": "已完成的發射以公司官網及 NASA 表述為準；尚未開始的窗口不能當成已經成功或已經取消。公司在社交媒體上的否認，和經過 IR／監管渠道刊出的公告不是同一層核實，也還不是對爭議事實的最終官方調查結論。",
+      "whatToWatch": "公司官網或官方直播是否把 USSF-380 改列為已完成或改期；NASA 是否如期報道 12 月 1 日捕捉；SpaceX IR 或美國政府部門有沒有就星鏈報道作補充。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-11-29",
+          "title": "NG-25 Mission",
+          "url": "https://www.spacex.com/launches/ng25"
+        },
+        {
+          "category": "company",
+          "publisher": "NASA",
+          "date": "2026-11-29",
+          "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+        },
+        {
+          "category": "company",
+          "publisher": "NASA",
+          "date": "2026-11-29",
+          "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-11-30",
+          "title": "USSF-380 Mission",
+          "url": "https://www.spacex.com/launches/ussf380"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Spaceflight Now",
+          "date": "2026-11-28",
+          "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-11-29",
+          "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "SPCX historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        }
+      ]
+    },
+    {
+      "id": "gld-monday-reopen",
+      "ticker": "GLD",
+      "title": "黃金ETF（GLD）：今日美股重開前沒有新官方收市，最近收市仍為周五 334.40 美元、約升 2.12%；下次 FOMC 為 12 月 8 至 9 日",
+      "summary": "今日美股重開前沒有新的官方收市。Yahoo Finance 顯示最近一次收市仍為周五半日市 334.40 美元，較週三 327.45 美元約升 2.12%。下次 FOMC 會議仍為 12 月 8 至 9 日（附經濟預測摘要）。未採用周末或盤前的現貨／期貨報價作為基金收市。",
+      "whyItMatters": "GLD 跟隨黃金價格，但只有交易所的官方收市才是基金可對照的收市價。周末或盤前的即時報價不是這一筆官方收市。",
+      "whatToWatch": "今日美股時段後的官方收市，以及 12 月 FOMC。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "SPDR Gold Shares (GLD) historical daily close",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-11-30",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-monday-open-world-model-still-unofficial",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK）：股份周五收 27.80 港元、約升 4.51%；今日港股開市，第三方續報汽車世界模型 2.0——截至截稿未見對應港交所公告",
+      "summary": "Yahoo Finance 顯示股份周五收 27.80 港元，較周四 26.60 港元約升 4.51%。今日港股開市，截稿時尚未有今日官方收市。第三方媒體（包括新浪轉載）續報小米汽車世界模型 2.0 已發布，並引述訓練語料及技術報告等細節；此為第三方轉述，並非港交所公告。本簡報公開搜尋未見周末至截稿期間就此刊出的新港交所公告。",
+      "whyItMatters": "產品或技術發布若只見於社交媒體或科技媒體轉述，和港交所公告不是同一層核實。今日開市後，市場會消化周五已完成的收市，但新價格要等今日收市才有官方數字。",
+      "whatToWatch": "公司新聞室或港交所是否出現對應公告或後續說明；今日港股官方收市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "Xiaomi Corporation (1810.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "新浪財經（轉載觀點網訊）",
+          "date": "2026-11-29",
+          "title": "小米汽車發布世界模型2.0 訓練語料規模達1260萬段視頻片段",
+          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-11-29/doc-inkamesa4016915.shtml"
+        }
+      ]
+    },
+    {
+      "id": "nvda-ubs-dec1-senate-hearing-dec3",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA）：周五半日市收 150.49 美元；公司新聞室公布 12 月 1 日將出席瑞銀科技與 AI 會議；參議院銀行委員會出口管制聽證會仍列 12 月 3 日",
+      "summary": "Yahoo Finance 顯示周五半日市收 150.49 美元，較週三 149.30 美元約升 0.80%。公司新聞室 11 月 19 日公告，將於 12 月 1 日（星期二）太平洋時間上午 6:35 出席第 30 屆瑞銀全球科技與 AI 會議，並可在 investor.nvidia.com 收聽財經簡報的網上直播，重播保留 90 日。這是公司已公布的財經會議，不是業績公告。國會網站 Congress.gov 周日已列，參議院銀行、房屋及城市事務委員會訂於 12 月 3 日當地時間上午 10:00，在狄克森參議院辦公大樓 106 室舉行公開聽證會，題目為審查美國出口管制。本早嘗試重開該頁時回傳 403，未能重新核對證人名單。第三方報道稱黃仁勳將出席本週相關詢問；證人身份仍應以委員會或國會網站完整名單為準。公司新聞室截稿時未見比復職公告更新的官方說明。",
+      "whyItMatters": "已排期的聽證會和已公布的投資者會議，都是「將會舉行」的日程，不等于已經有新的出口許可、禁令或業績數字。把「會議會舉行」和「會講什麼、有沒有新政策」分開看。",
+      "whatToWatch": "12 月 1 日瑞銀會議的公司直播或重播，以及 12 月 3 日聽證會的官方議程與證人名單。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-11-19",
+          "title": "NVIDIA Announces Upcoming Event for Financial Community",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Congress.gov",
+          "date": "2026-11-29",
+          "title": "Oversight hearings to examine United States export controls (Senate event 338900)",
+          "url": "https://www.congress.gov/event/119th-congress/senate-event/338900"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報（MoneyDJ 授權轉載）",
+          "date": "2026-11-30",
+          "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運",
+          "url": "https://technews.tw/2026/11/30/jensen-huang-congressional-grilling-trump-support-analysts-wish-lawmakers-luck/"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "NVIDIA Corporation (NVDA) historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-no-new-filing-monday-open",
+      "ticker": "1398.HK",
+      "title": "工商銀行（1398.HK）：周五之後未見新的港交所公告；最近官方消息仍為 11 月 27 日全額贖回人民幣 300 億元無固定期限資本債券；股份周五收 7.625 港元、約跌 2.74%",
+      "summary": "截稿時，公開搜尋未見 11 月 28 日至今日清晨的新港交所公告。最近一則仍是公司 11 月 27 日公告：已行使贖回權，全額贖回 2021 年在全國銀行間債券市場發行、規模人民幣 300 億元的無固定期限資本債券（第二期）。Yahoo Finance 顯示 H 股周五收 7.625 港元，較周四 7.84 港元約跌 2.74%。今日港股開市，尚未有新的官方收市。",
+      "whyItMatters": "沒有新公告時，最近的官方事實仍是上周五已完成的贖回。價格變動要等今日收市才有新的官方數字，不能用盤前或傳聞代替。",
+      "whatToWatch": "港交所是否出現新的資本補充或贖回公告，以及今日 H 股官方收市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "香港交易所／工商銀行",
+          "date": "2026-11-27",
+          "title": "關於贖回2021年無固定期限資本債券（第二期）的公告",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701221_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-27",
+          "title": "Industrial and Commercial Bank of China Limited (1398.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pmi-purchasing-managers-index",
+      "title": "採購經理指數（PMI／Purchasing Managers' Index）",
+      "titleEn": "Purchasing Managers' Index (PMI)",
+      "what": "採購經理指數（PMI）是一份按月對企業採購或營運負責人做的問卷調查，用來概括他們看到的生產、新訂單、就業等狀況是擴張還是收縮。中國國家統計局發布的「採購經理指數月度報告」，通常會同時公布製造業和非製造業等分類指數。市場慣常用 50 作為分界：高於 50 表示受訪企業整體偏向擴張，低於 50 表示偏向收縮。它是調查結果，不是某一間公司的業績，也不是已經完成的官方收市價。",
+      "whyItMatters": "新手容易把「今天會公布 PMI」看成指數已經出來，或以為單一數字就能決定某隻股票必升必跌。其實預告只是時間表；報告刊出後，市場看的是數字本身、它與 50 的相對位置，以及跟前一個月相比是回升還是回落。對持有寬基 ETF（例如 SPYM、VEU）的人來說，它是了解中國及全球風險偏好氣氛的一項官方調查，不是買賣訊號。",
+      "whereToday": "國家統計局官網「發布預告」列，2026 年 11 月 30 日（星期一）9:30 發布「採購經理指數月度報告」。日程表注明發布日期為初步計劃，屆時可能有所調整。本簡報截稿時（約 8:35）官網未見已公布的 11 月指數正文，因此沒有新的指數讀數可以引用。最近一次兩邊正規收市仍為 11 月 27 日。",
+      "watchNext": "可對照今日 9:30 前後國家統計局是否如期刊出報告，以及報告中的製造業、非製造業指數與 50 的相對位置。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42899f70bc56817d8570ddd1829f18ff",
+      "relatedTickers": [
+        "SPYM",
+        "VEU"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Invest in the Next Generation of Americans",
+        "date": "2026-11-25",
+        "url": "https://ir.spacex.com/update"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR 黃金股份",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR 組合標普 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard 全球（美國除外）",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "根據2023年股份計劃授出獎勵及根據2024年小米香港股份計劃授出小米香港購股權",
+        "date": "2026-11-25",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501216_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure",
+        "date": "2026-11-18",
+        "url": "https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+        "date": "2026-11-23",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於贖回2021年無固定期限資本債券（第二期）的公告",
+        "date": "2026-11-27",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701221_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-11-30.mp3",
+  "audioScriptChars": 3472,
+  "audioVoice": "gTTS-zh-TW"
+}

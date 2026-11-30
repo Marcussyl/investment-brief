@@ -1,0 +1,262 @@
+{
+  "updated": "2026-11-30",
+  "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
+  "date": "2026-11-30",
+  "timezone": "Asia/Hong_Kong",
+  "itemCount": 17,
+  "watchlist": [
+    "SPCX",
+    "GLD",
+    "SPYM",
+    "VEU",
+    "1810.HK",
+    "MSFT",
+    "NVDA",
+    "1398.HK"
+  ],
+  "items": [
+    {
+      "id": "tn-huang-congress-20261130",
+      "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運",
+      "toc": "黃仁勳本週國會詢問",
+      "summary": "科技新報轉載 MoneyDJ 報道，輝達執行長黃仁勳復職後，本週將面對美國國會議員詢問；稿件引述 Fox News，指總統川普 29 日把他比喻為貝比魯斯並表態希望「站在我們這一邊」。文中並引述 MarketWatch，稱 12 月 1 日將有眾議院閉門詢問、12 月 3 日為參議院銀行委員會聽證會。報道屬第三方轉述，證人名單仍應以國會網站為準。",
+      "source": "TechNews 科技新報",
+      "date": "2026年11月30日",
+      "url": "https://technews.tw/2026/11/30/jensen-huang-congressional-grilling-trump-support-analysts-wish-lawmakers-luck/",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "市場可能把本週的國會詢問，當成觀察出口管制表述與公司回應的窗口，而不等於已經出現新的許可或禁令。相關關注亦可能擴散到半導體供應鏈情緒。",
+      "newbieTake": "可對照 12 月 3 日聽證會的官方議程與證人名單，以及公司新聞室有沒有補充說明。唔構成買賣建議。"
+    },
+    {
+      "id": "tn-jpmorgan-semiconductor-cycle-20261130",
+      "title": "半導體景氣尚未見頂？小摩：AI 需求支撐上行週期有望延續至 2028 年",
+      "toc": "小摩指半導體週期未見頂",
+      "summary": "科技新報報道，摩根大通最新研究反駁「半導體週期見頂論」，指從庫存、資本支出與產能、產品交期及長期合約定價四項指標，尚未出現過往循環高峰的典型特徵，並預期在 AI 需求支撐下，上行週期有望延續至 2028 年。此為外資研究觀點，並非公司公告。",
+      "source": "TechNews 科技新報",
+      "date": "2026年11月30日",
+      "url": "https://finance.technews.tw/2026/11/30/jpmorgan-ai-demand-could-sustain-upcycle-through-2028/",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "這類研究可能影響市場對 AI 半導體週期能持續多久的討論，但研究結論不是已經印證的訂單或業績，也不等於股價會同步走同一方向。",
+      "newbieTake": "可把四大指標（庫存、資本開支、交期、長約定價）當成後續觀察清單，對照之後的公司或產業數據，而不是把「看到 2028 年」當成承諾。唔構成買賣建議。"
+    },
+    {
+      "id": "tn-gigabyte-gb300-china-20261130",
+      "title": "技嘉澄清 GB300 流入中國報導，指設備合法出口且新管制不影響業績",
+      "toc": "技嘉澄清 GB300 報道",
+      "summary": "科技新報 11 月 30 日報道，技嘉就 GB300 相關設備流入中國的報導作出澄清，指有關設備屬合法出口，並稱新的管制措施不影響業績。此為媒體轉述公司回應，並非輝達或監管機構公告。",
+      "source": "TechNews 科技新報",
+      "date": "2026年11月30日",
+      "url": "https://technews.tw/2026/11/30/gigabyte-clarifies-reports-of-gb300-entering-china/",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "市場可能把供應鏈對出口管制的澄清，當成觀察高階加速器流向與合規執行的材料；單篇澄清並不等于調查或管制已經結束。",
+      "newbieTake": "可再對照技嘉、輝達或美國商務部是否刊出後續書面說明。唔構成買賣建議。"
+    },
+    {
+      "id": "tn-satellite-laser-comms-20261130",
+      "title": "光通訊時代的太空爭奪戰：衛星雷射通訊引爆全球衛星供應鏈重塑",
+      "toc": "衛星雷射通訊供應鏈",
+      "summary": "科技新報 11 月 30 日刊出專題，討論衛星雷射（光）通訊如何改變衛星資料傳輸，以及相關全球供應鏈的調整。此為產業觀察稿，並非 SpaceX 公司公告。",
+      "source": "TechNews 科技新報",
+      "date": "2026年11月30日",
+      "url": "https://technews.tw/2026/11/30/satellite-laser-communication-reshapes-global-satellite-supply-chain/",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "衛星互連與資料傳輸方式若進一步轉向光通訊，市場可能更關注星座營運商與供應鏈的技術路線，但專題本身未提供新的公司訂單或產能數字。",
+      "newbieTake": "可對照 SpaceX 或其他營運商後續是否在 IR 或發射／產品頁提到跨星鏈路或光通訊進度。唔構成買賣建議。"
+    },
+    {
+      "id": "ithome-log-collectors-20261130",
+      "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+      "toc": "日誌收集器缺驗證",
+      "summary": "iThome 報道，研究指逾 2,300 個日誌收集器缺乏身分驗證，攻擊者可能寫入偽造日誌，令安全調查甚至 AI 輔助的 SOC 工具誤判。Brava Security 並釋出開源檢測工具 ghost-telemetry-check，供企業檢查未驗證的寫入路徑。",
+      "source": "iThome",
+      "date": "2026年11月30日",
+      "url": "https://www.ithome.com.tw/news/180849",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "若企業把未經驗證的日誌直接交給 AI 調查工具，可能讓異常活動被「洗成」日常行為，進而影響偵測品質。這是資安作業風險，不是某一隻上市股票的公告。",
+      "newbieTake": "可留意後續是否有廠商或資安機構發出對應建議或修補說明，以及企業是否公開其日誌驗證做法。唔構成買賣建議。"
+    },
+    {
+      "id": "ithome-mitre-pqc-20261130",
+      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅2類已正式整合抗項式位簽章",
+      "toc": "MITRE 評估 PQC 成熟度",
+      "summary": "iThome 報道，MITRE 評估 8 類企業 IT 技術的後量子密碼（PQC）成熟度，指其中僅 2 類已正式整合抗量子的數位簽章。此為標準／研究機構評估，並非單一廠商產品公告。",
+      "source": "iThome",
+      "date": "2026年11月30日",
+      "url": "https://www.ithome.com.tw/news/180844",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "後量子遷移若進度不均，市場可能更關注雲端、憑證與企業軟體供應商的升級時程，但單篇評估並不等于已經出現強制法規或大规模中斷。",
+      "newbieTake": "可留意主要雲端或基礎軟件供應商後續是否公布 PQC 支援時程。唔構成買賣建議。"
+    },
+    {
+      "id": "ithome-pypi-warnings-20261130",
+      "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
+      "toc": "PyPI 新增來源警告",
+      "summary": "iThome 報道，Python 套件倉庫 PyPI 新增 4 種套件來源異常警告，協助使用者辨識供應鏈攻擊跡象。此為開源基礎設施的安全機制更新。",
+      "source": "iThome",
+      "date": "2026年11月30日",
+      "url": "https://www.ithome.com.tw/news/180824",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "開發工具鏈的來源警告若被廣泛採用，可能降低惡意套件被誤裝的機會，對雲端與 AI 軟體供應鏈屬防護層面的消息，而非業績事件。",
+      "newbieTake": "可對照 PyPI 或相關專案頁的官方說明，以及後續是否出現需緊急應對的大型供應鏈事件。唔構成買賣建議。"
+    },
+    {
+      "id": "ithome-fortinet-taiwan-dc-20261130",
+      "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
+      "toc": "Fortinet 台灣資料中心啟用",
+      "summary": "iThome 報道，Fortinet 在臺灣自建的資料中心正式啟用，屬國際 SASE 廠商在臺布局的一例。此為產業／公司營運消息，並非本簡報 Active 觀察名單公司的公告。",
+      "source": "iThome",
+      "date": "2026年11月30日",
+      "url": "https://www.ithome.com.tw/news/180868",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "雲端安全與 SASE 服務若加深在地節點，可能影響企業採購對延遲與資料駐留的考量，但不直接改寫 Active 觀察名單公司的已刊文件。",
+      "newbieTake": "若關注雲端安全基礎設施，可再看該公司官方新聞室是否有對應說明。唔構成買賣建議。"
+    },
+    {
+      "id": "dt-iris2-satellite-factory-20261130",
+      "title": "Europe's largest satellite factory opens in Belgium to support Starlink rival IRIS2",
+      "toc": "比利時衛星工廠支援 IRIS2",
+      "summary": "電子時報報道，歐洲最大衛星工廠在比利時啟用，以支援被視為星鏈競爭者的 IRIS2 計畫。此為第三方產業報道，並非 SpaceX 公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026年11月30日",
+      "url": "https://www.digitimes.com/news/a20261127PD223/europe-starlink-belgium-communications-leo.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "歐洲若加快自家低軌通訊星座的製造能力，市場可能更關注星鏈以外的政府與商業替代方案，但工廠啟用本身不等于已經改變現有合約或發射節奏。",
+      "newbieTake": "可對照 IRIS2 或相關歐洲機構後續的發射與採購公告，以及 SpaceX 有沒有在 IR 提及競爭或合作。唔構成買賣建議。"
+    },
+    {
+      "id": "dt-nvidia-sea-shipment-freeze-20261128",
+      "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+      "toc": "輝達東南亞出貨凍結與臺灣伺服器",
+      "summary": "電子時報 11 月 28 日報道，輝達暫停向東南亞出貨的措施，正在考驗臺灣 AI 伺服器製造的避險布局。此為第三方產業分析，應與美國出口管制相關報道一併閱讀，並非公司新聞室公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026年11月28日",
+      "url": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "若高階加速器在東南亞的出貨或租用路徑收緊，市場可能重新評估區域組裝與轉口安排；實際影響仍要看公司或商務部的書面規則與後續執行。",
+      "newbieTake": "可對照輝達新聞室、供應鏈說明，以及美國商務部產業安全局的規則文本。唔構成買賣建議。"
+    },
+    {
+      "id": "dt-winway-capacity-20261129",
+      "title": "WinWay says 2027 capacity doubling still won't meet AI demand",
+      "toc": "WinWay：2027 產能加倍仍難滿足 AI 需求",
+      "summary": "電子時報 11 月 29 日報道，WinWay 表示即使 2027 年產能加倍，仍不足以滿足 AI 需求。此為供應鏈公司前景表述的第三方報道，並非輝達公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026年11月29日",
+      "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "測試與介面相關供應若持續吃緊，市場可能把它讀成 AI 基礎設施需求仍然暢旺的旁證，但單一供應商的產能展望不能外推成整個產業的官方數據。",
+      "newbieTake": "可對照該公司後續正式財報或法說，以及同業是否出現類似產能表述。唔構成買賣建議。"
+    },
+    {
+      "id": "dt-samsung-sk-hynix-dram-20261128",
+      "title": "Samsung, SK Hynix pursue different DRAM designs",
+      "toc": "三星與 SK 海力士 DRAM 路線分歧",
+      "summary": "電子時報 11 月 28 日報道，三星與 SK 海力士在 DRAM 設計上採取不同路線。此為記憶體產業的第三方報道，與 AI 伺服器記憶體供應相關，但並非本名單公司公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026年11月28日",
+      "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "記憶體設計與產能路線若進一步分化，可能影響 AI 伺服器的記憶體供給結構與交期討論；這仍屬產業層觀察，不是已核實的報價或訂單。",
+      "newbieTake": "可留意兩家公司後續法說或產品發表，是否把各自設計路線寫得更清楚。唔構成買賣建議。"
+    },
+    {
+      "id": "cnbc-chip-curbs-china-ai-20261130",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "toc": "美對華晶片限制與模型差距",
+      "summary": "CNBC 報道，美國商務部產業安全局本月推出規則，試圖阻止中國企業透過境外（尤其東南亞）資料中心租用先進輝達晶片；稿件引述分析指這針對過往主要變通做法。文中並引述金融時報稱輝達已要求供應商停止向四個東南亞國家出貨伺服器，以及路透稱部分中國模型開發時程可能延長。此為通訊社綜合報道，並非輝達新聞室公告。",
+      "source": "CNBC",
+      "date": "2026年11月30日",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "若境外租用路徑被收緊，市場可能重新評估中國客戶取得高階算力的方式，以及相關供應鏈出貨安排；規則文本與公司說明仍比轉述更值得核對。",
+      "newbieTake": "可對照美國商務部規則原文，以及輝達新聞室或供應鏈是否刊出書面說明。唔構成買賣建議。"
+    },
+    {
+      "id": "cnbc-spacex-starlink-iran-denial-20261129",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "toc": "SpaceX 否認星鏈被用於襲擊美軍",
+      "summary": "CNBC 周日報道，SpaceX 在 X 發表聲明，否認《華盛頓郵報》有關伊朗部隊利用星鏈襲擊美軍的報道，要求更正與道歉，並稱內部或五角大樓都沒有證據顯示此事發生過。同一稿件寫五角大樓發言人否認存在相關中央司令部報告，但沒有直接否認「是否曾被使用」。此為通訊社轉述，並非 IR 公告。",
+      "source": "CNBC",
+      "date": "2026年11月29日",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "這類安全與合約監督爭議可能增加市場對星鏈治理與政府合約的關注，但目前看到的是公司否認與各方表述，不是已裁定的調查結論。",
+      "newbieTake": "可對照 SpaceX IR 或美國政府部門是否刊出後續書面說明。唔構成買賣建議。"
+    },
+    {
+      "id": "cnbc-ai-datacenter-labor-20261128",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "toc": "美國 AI 資料中心建設勞工吃緊",
+      "summary": "CNBC 11 月 28 日報道，美國 AI 資料中心建設潮令建築勞工供應緊絀。此為勞動力與基礎設施的第三方報道，並非個別雲端或晶片公司公告。",
+      "source": "CNBC",
+      "date": "2026年11月28日",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "若建設人力成為瓶頸，市場可能更關注資料中心交付時程，而不是只看晶片出貨；這仍是行業觀察，不是已量化的全行業延誤統計。",
+      "newbieTake": "可留意雲端或電力、營造相關公司後續是否在業績會提到工期或人力限制。唔構成買賣建議。"
+    },
+    {
+      "id": "futu-huang-hearing-week-20261130",
+      "title": "左右AI交易！國會聽證會和英偉達GTC大會在「同一天」，黃仁勳下周如何亮相？",
+      "toc": "富途轉述本週聽證會日程",
+      "summary": "富途快訊轉載華爾街見聞稿件，討論黃仁勳在國會聽證會與相關公開活動中的亮相安排。原文把部分活動日程並列，其中「GTC 大會」並未見於本簡報截稿時的輝達新聞室首頁；公司已公布的是 12 月 1 日瑞銀財經會議。此條僅作第三方日程討論，不作公司確認。原文來源：華爾街見聞。",
+      "source": "富途快訊",
+      "date": "2026年11月30日",
+      "url": "https://news.futunn.com/post/1005910175/ai-trading-on-both-sides-with-the-congressional-hearing-and",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "市場可能把本週多個公開場合集中在一起解讀，但轉述的日程若與公司新聞室不一致，應以公司或國會官方頁為準。",
+      "newbieTake": "可先核對輝達新聞室的瑞銀會議公告，以及國會網站的聽證會議程。唔構成買賣建議。"
+    },
+    {
+      "id": "futu-spacex-starlink-iran-20261130",
+      "title": "伊朗被曝利用星鏈支持襲擊美軍！馬斯克旗下SpaceX強硬否認",
+      "toc": "富途轉述 SpaceX 否認星鏈報道",
+      "summary": "富途快訊轉載金十數據稿件，稱有報道指伊朗利用星鏈支援襲擊美軍，並指 SpaceX 予以否認。細節應以較完整的通訊社稿件核對；本簡報另見 CNBC 對同一聲明的報道。原文來源：金十數據。",
+      "source": "富途快訊",
+      "date": "2026年11月30日",
+      "url": "https://news.futunn.com/post/1005920022/iran-allegedly-used-starlink-to-support-attacks-on-us-forces",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "快訊有助提醒這則安全爭議正在流傳，但標題與轉述都不是調查結論，也不應替代公司或政府的書面說明。",
+      "newbieTake": "可把 CNBC 原文與 SpaceX 後續 IR／聲明對照閱讀。唔構成買賣建議。"
+    }
+  ]
+}
