@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-01",
+  "stories": [
+    {
+      "id": "macro-etf-monday-closes-pmi",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：感恩節短週後首個完整交易日已收市；標普500收 7,344.73 點、約升 0.65%；國家統計局公布 11 月製造業採購經理指數 49.4%",
+      "summary": "昨日（11月30日，星期一）是感恩節短週之後的第一個兩邊完整交易日，官方收市已經完成。Yahoo Finance 歷史日線顯示，標普500收 7,344.73 點（較周五約升 0.65%）、道指收 50,823.73 點（約升 0.10%）、納斯達克綜合指數收 24,479.21 點（約升 1.45%）。持倉 ETF 方面，SPYM 收 86.15 美元（前收 85.75，約 +0.47%），VEU 收 78.45 美元（前收 77.89，約 +0.72%）。研究名單上，微軟收 487.20 美元（約 -1.15%），輝達收 152.55 美元（約 +1.37%）；工商銀行 H 股收 7.69 港元（前收 7.625，約 +0.85%）。恒生指數方面，Yahoo Finance 的 1 日歷史序列截稿時尚未寫入 11 月 30 日柱，但同一來源的指數報價在 11 月 30 日 16:08（香港時間，即港股收市後）列 regularMarketPrice 為 22,902.43 點，較周五 22,694.77 點約升 0.92%，當日報價高低為 22,949.09／22,703.96；AASTOCKS 開市前亦顯示 22,902。未採用期貨或今日盤前報價作為收市。國家統計局已於昨日 9:30 刊出「2026年11月中國採購經理指數運行情況」：製造業採購經理指數為 49.4%，比上月上升 0.1 個百分點，仍低於 50 的臨界點；非製造業商務活動指數為 49.7%，與上月持平（建築業 49.5%，比上月上升 1.5 個百分點；服務業 49.7%，比上月下降 0.3 個百分點，其中零售、房地產等行業低於臨界點）；綜合 PMI 產出指數為 50.0%，比上月上升 0.3 個百分點。金管局每日貨幣統計最新一筆為 11 月 30 日 18:30：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 3.96%（11 月 27 日為 3.60%），香港銀行公會一個月期 HIBOR 定價 3.27441%（11 月 27 日為 3.13214%），開市總結餘 54,114 百萬港元，收市總結餘 56,172 百萬港元。下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要）。公開搜尋未見工商銀行在此期間的新港交所公告。今日港股將於上午 9:30 開市，美股於今晚開市，截稿時尚未有 12 月 1 日的官方收市。",
+      "whyItMatters": "昨天已經有兩邊完整交易日的官方收市，可以對照感恩節短週之前的數字。採購經理指數是官方營商問卷，慣用 50 作為擴張／收縮分界；11 月製造業仍低於 50，綜合產出指數剛好回到 50。這是調查結果，不是某一隻股票的業績，也不能單獨解釋昨日的升跌。",
+      "whatToWatch": "今日港股、美股的官方收市，以及 12 月 8 至 9 日 FOMC。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and ETF daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "Hang Seng Index (^HSI) quote as of 16:08 HKT on 30 Nov 2026",
+          "url": "https://finance.yahoo.com/quote/%5EHSI/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "AASTOCKS",
+          "date": "2026-12-01",
+          "title": "Hang Seng Index constituents page (pre-open display 22,902)",
+          "url": "https://www.aastocks.com/en/stocks/market/index/hk-index-con.aspx"
+        },
+        {
+          "category": "exchange",
+          "publisher": "National Bureau of Statistics of China",
+          "date": "2026-11-30",
+          "title": "2026年11月中國採購經理指數運行情況",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-11-30",
+          "title": "Daily Monetary Statistics (as of 18:30, 30/11/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-01",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "spcx-ussf380-launched-cygnus-capture-today",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）：周一收 137.92 美元、約升 3.24%；第三方報道 USSF-380 已升空；NASA 網誌仍寫今日美東 2:35 捕捉 Cygnus XL——合併傳聞並非公司公告",
+      "summary": "Yahoo Finance 顯示周一收 137.92 美元，較周五 133.59 美元約升 3.24%。第三方 Spaceflight Now 報道，USSF-380 已於 11 月 29 日太平洋時間晚上 8:22（東部時間晚上 11:22，即 11 月 30 日 04:22 UTC，約香港時間 11 月 30 日中午 12:22）由加州范登堡太空軍基地 SLC-4E 升空，一級 B1082 其後在太平洋無人船 Of Course I Still Love You 著陸；周六晚間的嘗試此前已被取消。此為第三方報道。本簡報嘗試開啟 SpaceX 發射頁時回傳 403，未能用公司官網獨立核對已完成狀態。NASA 11 月 30 日太空站網誌寫明，遠征隊 75 正等待 Northrop Grumman Cygnus XL 貨運飛船於周二清晨抵達，太空人已在周一進行機械臂訓練，準備於周二美東時間上午 2:35（約香港時間今日下午 3:35）以 Canadarm2 捕捉，並預計稍後安裝到 Unity 艙。捕捉尚未在截稿時發生。科技新報轉載 MoneyDJ、引述《華爾街日報》知情人士報道，指 SpaceX 與特斯拉正商討全股票合併，談判仍可能延長，換股比例及向特斯拉股東提供的溢價仍是重點；CNBC 亦有跟進稿。Bloomberg Law 另據德州環境品質委員會（TCEQ）11 月 13 日空氣品質許可申請報道，SpaceX 計畫在 Starbase 興建超算設施並採用 Bloom Energy 燃料電池。以上合併及許可申請報道均為第三方轉述，並非 SpaceX IR 公告，也不等于交易或設施已經敲定、核准。",
+      "whyItMatters": "已完成的發射若只有第三方直播稿，仍應等待公司官網或官方任務頁改列為已完成，才能當成同一層核實。NASA 網誌寫的捕捉時間是計畫，不是已經對接成功。合併傳聞和許可申請都還不是成交或開工公告。",
+      "whatToWatch": "NASA 是否如期報道今日 Cygnus XL 捕捉；SpaceX 官網或 IR 是否把 USSF-380 改列為已完成；兩家公司有沒有就合併傳聞刊出聲明或監管申報。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "SPCX historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Spaceflight Now",
+          "date": "2026-11-29",
+          "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
+        },
+        {
+          "category": "company",
+          "publisher": "NASA",
+          "date": "2026-11-30",
+          "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報（MoneyDJ 授權轉載）",
+          "date": "2026-11-30",
+          "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
+          "url": "https://finance.technews.tw/2026/11/30/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-11-30",
+          "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+          "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Bloomberg Law",
+          "date": "2026-11-30",
+          "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+          "url": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1"
+        }
+      ]
+    },
+    {
+      "id": "gld-monday-close-fomc",
+      "ticker": "GLD",
+      "title": "黃金ETF（GLD）：周一收 332.15 美元，較周五約跌 0.67%；下次 FOMC 仍為 12 月 8 至 9 日",
+      "summary": "Yahoo Finance 顯示周一收 332.15 美元，較周五 334.40 美元約跌 0.67%。下次 FOMC 會議仍為 12 月 8 至 9 日（附經濟預測摘要）。未採用現貨或盤前報價作為基金收市。今日美股開市前，這仍是最近一次官方收市。",
+      "whyItMatters": "GLD 跟隨黃金價格，但只有交易所的官方收市才是基金可對照的收市價。單日升跌不能用來推斷 12 月議息結果。",
+      "whatToWatch": "今日美股時段後的官方收市，以及 12 月 FOMC。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "SPDR Gold Shares (GLD) historical daily close",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-01",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-monday-close-no-new-filing",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK）：周一收 26.72 港元，較周五約跌 3.88%；截稿時未見新的港交所公告",
+      "summary": "Yahoo Finance 顯示股份周一收 26.72 港元，較周五 27.80 港元約跌 3.88%。本簡報公開搜尋未見 11 月 28 日至今日清晨就此刊出的新港交所公告；公司投資者關係頁本早回傳 403，未能在該頁核對是否有新稿。昨日第三方續報的汽車世界模型 2.0 仍屬媒體轉述，不是已經核對的港交所公告。今日港股將於上午 9:30 開市，尚未有 12 月 1 日的官方收市。",
+      "whyItMatters": "周一已經有新的官方收市，波幅比周五的反彈要大，但沒有新公告時，不能把股價變動自動寫成某一則產品消息已經被公司確認。",
+      "whatToWatch": "公司新聞室或港交所是否出現新公告或對世界模型報道的書面說明，以及今日港股官方收市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "Xiaomi Corporation (1810.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "nvda-israel-export-ubs-congress-today",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA）：周一收 152.55 美元、約升 1.37%；公司新聞室公布以色列 AI 工廠及擴大出口合規；今日有瑞銀會議，並有第三方報道閉門國會問話",
+      "summary": "Yahoo Finance 顯示周一收 152.55 美元，較周五 150.49 美元約升 1.37%。輝達新聞室 11 月 30 日宣布，與 Crusoe、Highrise AI、Nebius 及 SDS AI 等夥伴在以色列部署 AI 工廠，分階段至 2030 年啟用，並稱將配置逾 20 萬顆 Blackwell 與 Rubin GPU，以及 Grace、Vera CPU 與 Spectrum-X、Quantum-X800 等網路與軟件；稿件指建設已經展開。同日另一則新聞室稿宣布擴大國家安全與出口管制合規計畫：公司將要求非美國的新興雲端（neocloud）業者採用 Fleet Intelligence，以便客戶核實產品身分與位置、配合美國商務部工業與安全局查核；該工具於 2025 年推出，公司稱目前已覆蓋逾 10 萬顆資料中心 GPU，並會繼續作出貨後實地核驗。輝達亦表示正全球實施美國商務部新的遠端存取規則，並新設向執行長及董事會匯報的首席合規官、向執行長匯報的首席安全官，以及全球情報／國家安全副總裁；其中首席合規官仍在評估外部人選。公司 11 月 19 日已公布，將於今日（12 月 1 日）太平洋時間上午 6:35 出席第 30 屆瑞銀全球科技與 AI 會議，並可在 investor.nvidia.com 收聽網上直播，重播保留 90 日。CNBC 報道，眾議院情報委員會民主黨首席議員指該委員會領導層不會參加黃仁勳原定周二的閉門問話，行程改為兩個委員會；此為國會程序報道，並非公司公告。參議院銀行委員會出口管制公開聽證會仍列於 12 月 3 日。",
+      "whyItMatters": "新聞室稿是公司自己刊出的計畫與合規安排，但「分階段至 2030 年、逾 20 萬顆 GPU」不是已經鎖定的短期出貨。瑞銀會議和閉門問話都是今日或本週的日程，不等于已經有新的出口許可、禁令或業績數字。",
+      "whatToWatch": "今日瑞銀會議的公司直播或重播、眾議院相關委員會有沒有公開行程說明，以及 12 月 3 日參議院聽證會的官方議程與證人名單。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "NVIDIA Corporation (NVDA) historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-11-30",
+          "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-11-30",
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-11-19",
+          "title": "NVIDIA Announces Upcoming Event for Financial Community",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-11-30",
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+        }
+      ]
+    },
+    {
+      "id": "msft-amazon-quick-docs-third-party",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT）：周一收 487.20 美元、約跌 1.15%；CNBC 引述 AWS 推出 Quick Docs 等 AI 文書應用預覽——非微軟公告",
+      "summary": "Yahoo Finance 顯示周一收 487.20 美元，較周五 492.85 美元約跌 1.15%。CNBC 引述 AWS 代理式 AI 副總裁 Swami Sivasubramanian 表示，亞馬遜推出面向工作場所的 AI 文書應用 Quick Docs、Quick Sheets 與 Quick Slides，作為微軟 Word、Excel、PowerPoint 的替代方案。報道指 Quick Docs 將於 12 月開始預覽、稍後全面推出，Quick Sheets 與 Quick Slides 預覽則訂於 2027 年 1 月開始；企業部署這些應用無需額外付費，但員工須有 AWS Quick 訂閱，並可匯入及匯出微軟檔案格式。Sivasubramanian 亦表示，亞馬遜尚未完全停用微軟 Office 應用。此為通訊社轉述亞馬遜方面說明，並非微軟公司公告。微軟新聞室截稿時未見就此刊出的對應聲明。",
+      "whyItMatters": "市場可能把「為 AI 代理而設計」的文書套件，視為雲端與生產力軟件競爭的新切口，但預覽時程尚早，也不等于企業客戶會大規模遷移。股價單日變動不能自動歸因於這一則報道。",
+      "whatToWatch": "12 月 Quick Docs 預覽的實際功能與收費條件，以及微軟是否在正式產品頁或新聞室作出對應說明。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-11-30",
+          "title": "Microsoft Corporation (MSFT) historical daily close",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-11-30",
+          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "all-stock-merger",
+      "title": "全股票合併（all-stock merger）",
+      "titleEn": "All-stock merger",
+      "what": "全股票合併（all-stock merger）是指收購或合併的對價主要以股票支付，而不是用大量現金把對方股東「買斷」。如果交易達成，被併公司的股東通常會按一個換股比例（exchange ratio），把原有股份換成合併後公司（或收購方）的股份。有時還會談到溢價（premium），也就是換出來的股票價值，比被併公司當時的市值高出多少。這只是交易結構的一種，不等于談判已經完成，更不是已經交割。",
+      "whyItMatters": "新手容易把「正商討合併」看成交易已敲定，或把媒體提到的溢價、市值數字當成已經寫進合約的條件。其實全股票合併還要看換股比例怎麼定、需要哪些股東投票、以及有沒有跨境監管審查。在公司自己刊出聲明或向監管機構申報之前，這些都只是傳聞或談判進度，不是已完成的事實，也不能用來推算某一隻股票一定會怎麼走。",
+      "whereToday": "科技新報轉載 MoneyDJ，引述《華爾街日報》11 月 29 日知情人士報道，指 SpaceX 與特斯拉正商討全股票合併，談判仍可能延長；稿件提到換股比例、以及向特斯拉股東提供的溢價（有投資人及顧問認為或須約 20% 或更高）仍是重點，且須獲代表特斯拉逾半數股份贊成。CNBC 11 月 30 日亦有跟進稿。兩家公司截稿時未見正式聲明或監管申報。SpaceX（SPCX）是今日簡報 Active 觀察名單上的持倉名字；特斯拉並不在該名單上。",
+      "watchNext": "可先看兩家公司有沒有就合併傳聞刊出聲明或監管申報，並留意後續股東會或監管文件是否提及相關安排；在此之前宜把換股比例與溢價幅度視為媒體轉述。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42999f70bc5681109becce7c027f0ad6",
+      "relatedTickers": [
+        "SPCX"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Invest in the Next Generation of Americans",
+        "date": "2026-11-25",
+        "url": "https://ir.spacex.com/update"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR 黃金股份",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR 組合標普 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard 全球（美國除外）",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "根據2023年股份計劃授出獎勵及根據2024年小米香港股份計劃授出小米香港購股權",
+        "date": "2026-11-25",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501216_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure",
+        "date": "2026-11-18",
+        "url": "https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+        "date": "2026-11-30",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於贖回2021年無固定期限資本債券（第二期）的公告",
+        "date": "2026-11-27",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701221_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-01.mp3",
+  "audioScriptChars": 3407,
+  "audioVoice": "gTTS-zh-TW"
+}
