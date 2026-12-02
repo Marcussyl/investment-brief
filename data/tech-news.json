@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02T08:30:18+08:00",
   "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
-  "itemCount": 20,
+  "itemCount": 16,
   "watchlist": [
     "SPCX",
     "GLD",
@@ -16,280 +16,233 @@
   ],
   "items": [
     {
-      "id": "nvda-nvidia-and-partners-power-israels-ai-inf-20261130",
-      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
-      "toc": "輝達夥拍夥伴在以色列部署逾 20 萬顆 GPU",
-      "summary": "輝達 11 月 30 日在公司新聞室宣布，與 Crusoe、Highrise AI、Nebius 及 SDS AI 等夥伴在以色列部署 AI 工廠，分階段至 2030 年啟用，並稱將配置逾 20 萬顆 Blackwell 與 Rubin GPU，以及 Grace、Vera CPU 與 Spectrum-X、Quantum-X800 等網路與軟件，支援大規模訓練與推論。稿件指建設已經展開，旨在讓當地新創、企業與研究人員可在本地開發及運行先進 AI。",
-      "source": "NVIDIA Newsroom",
-      "date": "2026年11月30日",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "id": "nvda-aws-vera-rubin-ga-20261201",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "toc": "輝達 Vera Rubin 在 AWS EC2 正式上市",
+      "summary": "輝達 12 月 1 日在公司部落格宣布，採用 Vera Rubin 平台的 Amazon EC2 P7 UltraServers 與執行個體（包括 Vera Rubin NVL72 系統）已正式上市（GA），供 AWS 客戶用於模型訓練、推論與代理人式 AI。稿件稱，P7-VeraRubin UltraServers 的 GPU 運算能力為上一代 P6e-GB300 UltraServers 的 2.3 倍；P7-Rubin 執行個體則為上一代 P6-B300 的 2.6 倍，並指這些發布屬雙方較早公布、計畫於 2027 至 2028 年在 AWS 基礎設施額外部署 200 萬顆輝達 GPU 的合作的一部分。",
+      "source": "NVIDIA Blog",
+      "date": "2026年12月1日",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "tickers": [
         "NVDA"
       ],
       "origin": "公司新聞室/IR",
-      "impact": "對 Active 觀察名單中的 NVDA 而言，市場可能把這類「國家級 AI 工廠」視為資料中心與高階 GPU 長期需求的新案例，但公告本身是分階段至 2030 年的部署計畫，並不等于短期出貨或獲利已經鎖定。",
-      "newbieTake": "可對照後續夥伴或以色列當地是否公布各期上線規模與實際啟用時間，而不要把「逾 20 萬顆、到 2030 年」理解成即時訂單。唔構成買賣建議。"
+      "impact": "對 Active 觀察名單中的 NVDA 而言，市場可能把「最新平台在主要公有雲正式可租用」理解為訓練與推論產能的新供應通道，但正式上市並不等于短期出貨或客戶用量已經反映在業績。稿件提及的 200 萬顆 GPU 是較早公布的 2027–2028 年部署計畫，不是這次才新增的即時訂單。",
+      "newbieTake": "可對照 AWS 後續是否公布 P7 實例的區域供應、客戶採用案例，以及雙方是否更新 2027–2028 年部署進度，而不要把「正式上市」理解成已經全部裝機完成。唔構成買賣建議。"
     },
     {
-      "id": "nvda-nvidia-announces-expanded-national-secur-20261130",
-      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-      "toc": "輝達擴大出口合規並新設安控高層",
-      "summary": "輝達 11 月 30 日宣布擴大國家安全與出口管制合規計畫。公司將要求非美國的新興雲端（neocloud）業者採用 Fleet Intelligence，以便客戶核實產品身分與位置、配合美國商務部工業與安全局（BIS）查核；該工具於 2025 年推出，公司稱目前已覆蓋逾 10 萬顆資料中心 GPU，並會繼續作出貨後實地核驗。輝達亦表示正全球實施美國商務部新的遠端存取規則，並新設向執行長及董事會匯報的首席合規官、向執行長匯報的首席安全官，以及全球情報／國家安全副總裁（GINS）；其中首席合規官仍在評估外部人選。",
+      "id": "nvda-spacex-kyber-galaxy-20261201",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "toc": "輝達夥拍 SpaceX 推太空運算平台 Kyber Galaxy",
+      "summary": "輝達 12 月 1 日在華府 GTC 於新聞室宣布推出 NVIDIA Space Computing，並與 SpaceX 共同設計軌道資料中心基礎設施 Kyber Galaxy，把 Vera Rubin NVL72 做成太空合格、更緊凑的系統：新聞稿指其連接 72 顆 Rubin GPU 與 36 顆 Vera CPU，並採用 NVLink，體積約為地面對等系統的三分之一，規劃以太陽能供電、輻射散熱，處理軌道推論與地球觀測資料。CNBC 另引述輝達表示，該系統設計於明年與 SpaceX 一併送入軌道；這是第三方對時程的報道，新聞稿本身以平台與參考架構為主。",
       "source": "NVIDIA Newsroom",
-      "date": "2026年11月30日",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "date": "2026年12月1日",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "tickers": [
+        "NVDA",
+        "SPCX"
+      ],
+      "origin": "公司新聞室/IR",
+      "impact": "對 NVDA 與 SPCX 而言，市場可能把「地面高階 GPU 延伸到軌道算力」視為雙方既有供應關係的新場景，但公告描述的是共同設計與參考架構，並不是一份已公布發射日期、數量與合約金額的成交說明。實際升空時間、衛星整合與監管審批仍待後續確認。",
+      "newbieTake": "可先對照輝達新聞室與 SpaceX 後續是否公布首批發射窗口、衛星型號或地面驗證進度；CNBC 所報「明年升空」宜視為報道引述，而不是已經鎖定的發射時刻表。唔構成買賣建議。"
+    },
+    {
+      "id": "nvda-cerebras-inference-20261201",
+      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+      "toc": "輝達與 Cerebras 合作加速代理人推論",
+      "summary": "輝達與 Cerebras Systems 12 月 1 日宣布多年期策略合作，把輝達加速運算及 Dynamo 推論軟件，與 Cerebras 的晶圓級引擎（Wafer Scale Engine）結合，做「拆分式推論」（disaggregated inference）。初期方案以輝達 GB300 NVL72 機櫃處理提示（prefill），Cerebras CS-3 負責生成 token（decode），由 Dynamo 協調；稿件稱方案今年內將於 Cerebras Cloud 提供，客戶資料中心部署亦已開始，2027 年路線圖則包括 Vera Rubin NVL72 與 Cerebras CS-4、CS-5。",
+      "source": "NVIDIA Newsroom",
+      "date": "2026年12月1日",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
       "tickers": [
         "NVDA"
       ],
       "origin": "公司新聞室/IR",
-      "impact": "在國會詢問與出口管制討論升溫之際，市場可能把強制追蹤工具與新設安控高層，理解為公司回應轉運與遠端租用疑慮的制度安排；這是合規與治理層面的措施，並不代表調查結果或新的許可條件已經公布。",
-      "newbieTake": "可把 Fleet Intelligence 是否被更多雲端業者採用、以及首席合規官何時到位，當成後續觀察點，並對照商務部或國會是否再有書面規則。唔構成買賣建議。"
+      "impact": "市場可能把這類「GPU 負責一段、專用晶片負責另一段」的組合，視為高階推論供應出現更多異質架構選項，對 NVDA 來說是擴大軟件與機櫃生態，而不是取代自身 GPU 產品線的聲明。實際用量、定價與客戶規模並未在公告中量化。",
+      "newbieTake": "可留意 Cerebras Cloud 何時開放這套組合，以及 2027 年路線圖中的 Vera Rubin／CS-4、CS-5 是否有後續產品時程，而不要把「部署已經開始」理解成已有大規模營收貢獻。唔構成買賣建議。"
     },
     {
-      "id": "cnbc-jensen-huang-nvidia-congress.html-20261130",
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-      "toc": "眾院情報委員會領導層被排除在黃仁勳閉門詢問之外",
-      "summary": "CNBC 報道，眾議院情報委員會民主黨首席議員 Jim Himes 表示，該委員會領導層不會參加輝達執行長黃仁勳原定周二（12 月 1 日）的閉門問話。報道指黃仁勳原定向三個眾議院委員會的領導層作證，現改為兩個委員會；Himes 將決定歸因於情報委員會主席 Rick Crawford。眾議院少數黨領袖 Hakeem Jeffries 亦批評未舉行公開聽證會。黃仁勳與公司總法律顧問 Tim Teter 本週尚有國會相關行程。此為國會程序報道，並非公司公告。",
+      "id": "nvda-huang-congress-testimony-20261201",
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "toc": "黃仁勳閉門作證並發表書面聲明",
+      "summary": "CNBC 報道，輝達執行長黃仁勳 12 月 1 日在眾議院外交事務委員會與中國事務特別委員會閉門問話前，發表約五頁書面開場聲明。他寫道，相信公司已遵守適用的出口管制與國家安全法律，並未向其認為正在或將會把晶片轉運至中國的客戶出售受管制產品；就其所知 Megaspeed 並未把晶片轉運至中國；亦相信自己未曾向 Alice Huang 提供輝達機密資料。報道並指，黃仁勳預訂周四（12 月 3 日）出席參議院銀行委員會公開場。此為國會程序與聲明的第三方報道，並非調查結論。",
       "source": "CNBC Tech",
-      "date": "2026年11月30日",
-      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "date": "2026年12月1日",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "tickers": [
         "NVDA"
       ],
       "origin": "第三方·非公告",
-      "impact": "市場可能更關注本週閉門問話的範圍、出席委員會組合，以及事後有沒有公開摘要或後續公開場次，而不是把單一程序變動等同新的出口禁令。",
-      "newbieTake": "可對照眾議院相關委員會或國會網站是否刊出行程變更說明，以及 12 月 3 日前後是否另有公開議程。唔構成買賣建議。"
+      "impact": "對 NVDA 而言，市場短期可能更關注閉門問話之後有沒有公開摘要、周四公開作證內容，而不是把書面聲明本身等同調查結論或新的出口許可。聲明與問話都仍屬程序與立場陳述。",
+      "newbieTake": "可對照國會或委員會網站是否刊出公開場直播、書面證詞或事後摘要，並留意 12 月 3 日議程是否有變。唔構成買賣建議。"
     },
     {
-      "id": "tn-spacex-and-tesla-close-in-on-merger-to-c-20261130",
-      "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
-      "toc": "SpaceX 與特斯拉傳接近全股票合併",
-      "summary": "科技新報轉載 MoneyDJ，引述《華爾街日報》11 月 29 日知情人士報道，指 SpaceX 與特斯拉正商討全股票合併，談判仍可能延長；稿件稱當時 SpaceX 市值約 1.8 兆美元、特斯拉約 1.6 兆美元，部分人士曾希望趕在 12 月 3 日特斯拉年度股東會前達成協議。報道指換股比例、以及向特斯拉股東提供的溢價（有投資人及顧問認為或須約 20% 或更高）仍是重點，且須獲代表特斯拉逾半數股份贊成；馬斯克因利益衝突不參與談判。即使達成協議，亦可能面對歐盟、中國及美國部分州檢察長等審查。此為第三方轉述，並非兩家公司公告。",
+      "id": "nvda-malaysia-buyer-list-20261201",
+      "title": "馬來西亞促美方與輝達交出買家名單，加強追查高階 AI 晶片流向",
+      "toc": "馬來西亞促美方與輝達交出買家名單",
+      "summary": "科技新報報道，馬來西亞投資、貿易及工業部長佐哈里·阿布都·甘尼（Johari Abdul Ghani）12 月 1 日在國會表示，政府目前甚至無法確定哪些企業在進口輝達 AI 晶片，因此希望美方先提供在馬進口相關晶片的公司與資料中心營運商名單，以便建立監管登記，並與海關及後續流向比對。部長並呼籲供應商強化「認識你的客戶」（KYC）。此為政府監管取態的第三方報道，並不是輝達已同意交出名單或已被裁定違法的公告。",
       "source": "TechNews 科技新報",
-      "date": "2026年11月30日",
-      "url": "https://finance.technews.tw/2026/11/30/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire/",
+      "date": "2026年12月1日",
+      "url": "https://technews.tw/2026/12/01/malaysia-urges-us-chip-manufacturers-provide-lists-plug-transshipment-loopholes/",
       "tickers": [
-        "SPCX"
+        "NVDA"
       ],
       "origin": "第三方·非公告",
-      "impact": "對 Active 觀察名單中的 SPCX 而言，合併傳聞可能令市場更關注換股條件、股東批准門檻與跨境監管進度，但報道本身強調談判仍可能拖長，並不等于交易已經敲定。",
-      "newbieTake": "可先看兩家公司有沒有正式聲明或監管申報，並留意 12 月 3 日特斯拉股東會是否提及相關安排；在此之前宜把數字與溢價幅度視為媒體轉述。唔構成買賣建議。"
+      "impact": "在東南亞轉運與出口管制討論持續的背景下，市場可能把進口國要求掌握買家名單，視為當地資料中心供應鏈的合規壓力上升；這是政府取態，並不是公司已被裁定違法或已同意交名單。",
+      "newbieTake": "可留意馬方或美方其後有沒有正式的資料交換、登記制度說明，以及輝達或伺服器廠是否就 KYC、出貨對象再作公開回應。唔構成買賣建議。"
     },
     {
-      "id": "bbg-spacex-to-use-bloom-energy-systems-at-hu-20261130",
-      "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
-      "toc": "SpaceX 擬以 Bloom 燃料電池供應德州 AI 資料中心",
-      "summary": "Bloomberg Law 報道，SpaceX 向德州環境品質委員會（TCEQ）於 11 月 13 日提交的空氣品質許可申請顯示，公司計畫在德州 Starbase 總部興建一座報稱約 240 億美元的超算設施，並採用 Bloom Energy 燃料電池，申請所述容量約 4.3 吉瓦。報道指這份申請是經公開紀錄請求取得，並稱這是兩家公司關係較明確的公開線索。此為第三方根據許可文件的報道，並非 SpaceX 或 Bloom Energy 的成交或開工公告。",
-      "source": "Bloomberg Law",
-      "date": "2026年11月30日",
-      "url": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1",
+      "id": "xiaomi-18fold-yu7-price-20261201",
+      "title": "【1810】小米摺機 18 Fold 全系列上調 1000 人幣、YU7 GT 明年貴兩萬",
+      "toc": "小米 18 Fold 全系加價、YU7 GT 明年調漲",
+      "summary": "香港經濟日報報道，小米集團（01810）多款手機及汽車產品調整售價：摺疊屏手機小米 18 Fold 全系列上調人民幣 1,000 元，起售價由 10,999 元升至 11,999 元；報道並列出調整後各版本售價，包括 12GB+256GB 為 11,999 元、12GB+512GB 為 12,999 元、16GB+512GB 為 13,999 元、16GB+1TB 為 15,999 元。汽車方面，小米汽車宣布 YU7 GT 將於 2027 年 1 月 1 日零時起加價 2 萬元，起售價上調至 40.99 萬元。報道引述總裁盧偉冰較早前在電話會上提到，手機業務面臨存儲成本在高位持續上漲的壓力。此為第三方報道，並非聯交所公告。",
+      "source": "香港經濟日報",
+      "date": "2026年12月1日",
+      "url": "https://inews.hket.com/article/4233973/",
       "tickers": [
-        "SPCX"
+        "1810.HK"
       ],
       "origin": "第三方·非公告",
-      "impact": "市場可能把高容量現場發電方案，理解為 SpaceX 在 AI 算力與能源配套上的布局線索；許可申請只反映規劃中的設施與供電規模，並不等于已經核准、完工或開始訓練負載。",
-      "newbieTake": "可留意 TCEQ 或其他監管文件後續是否有核准、補正或公開說明，以及 SpaceX 或 Bloom 新聞室有沒有對應聲明。唔構成買賣建議。"
+      "impact": "對 Active 觀察名單中的 1810 而言，市場可能把手機與特定車型同步調價，聯繫到記憶體成本與價格帶策略，但調價本身不等於銷量或利潤已經改善，後續仍要看實際需求與交付節奏。",
+      "newbieTake": "可對照小米商城或小米汽車官方頁面的標價生效時間，以及之後的月度交付或業績說明，會否提到這輪調價後的訂單與成本情況。唔構成買賣建議。"
     },
     {
-      "id": "cnbc-aws-quick-docs-sheets-slides-microsoft.h-20261130",
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "toc": "亞馬遜推出 AI 文書應用，預覽挑戰微軟 Office",
-      "summary": "CNBC 引述 AWS 代理式 AI 副總裁 Swami Sivasubramanian 表示，亞馬遜推出面向工作場所的 AI 文書應用 Quick Docs、Quick Sheets 與 Quick Slides，作為微軟 Word、Excel、PowerPoint 的替代方案。報道指 Quick Docs 將於 12 月開始預覽、稍後全面推出，Quick Sheets 與 Quick Slides 預覽則訂於 2027 年 1 月開始；企業部署這些應用無需額外付費，但員工須有 AWS Quick 訂閱，並可匯入及匯出微軟檔案格式。Sivasubramanian 亦表示，亞馬遜尚未完全停用微軟 Office 應用。",
+      "id": "nvda-foxconn-dsx-pod-20261201",
+      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+      "toc": "鴻海將於休士頓投產輝達模組化 AI 工廠",
+      "summary": "科技新報報道，輝達在華府 GTC 宣布擴大美國本土製造布局，鴻海將率先於德州休士頓生產採用 Nvidia DSX POD 參考設計的模組化 AI 工廠貨櫃，相關產品預計於 2027 年初推出。報道指，DSX POD 把 Vera Rubin 運算平台與網路、供電及液冷整合進標準化貨櫃；在場址已具備電力、冷卻及網路的前提下，輝達先前公布的資訊稱部署時間可由約六個月縮短至最快 14 天。鴻海董事長劉揚偉表示，公司已做好規模化量產及推向市場的準備。",
+      "source": "TechNews 科技新報",
+      "date": "2026年12月1日",
+      "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+      "tickers": [
+        "NVDA"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "市場可能把「模組化貨櫃、美國生產、2027 年初推出」視為 AI 資料中心部署形態的補充選項，對 NVDA 是參考設計與供應鏈落地。實際產能、訂單與 14 天部署前提（場址基礎設施已就緒）仍須後續驗證。",
+      "newbieTake": "可留意 2027 年初產品是否如期推出，以及輝達或鴻海其後有沒有公布休士頓產線進度或首批客戶，而不要把「最快 14 天」理解成任何場地都能立刻上線。唔構成買賣建議。"
+    },
+    {
+      "id": "spcx-spv-gpu-financing-20261201",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "toc": "SpaceX 以 SPV 籌資租用地面 GPU",
+      "summary": "CNBC 12 月 1 日報道，AI 基礎設施借款人除公司債外，愈來愈多用資產擔保或專案融資。報道稱，SpaceX 近日透過特殊目的公司（SPV）Saturn Funding Trust 為地面運算的 GPU 租賃融資，該 SPV 將發行 402 億美元證券，並屬由 Apollo 與高盛牽頭、規模約 440 億美元的更大融資安排的一部分，用以購買輝達 Vera Rubin 晶片。此為融資結構報道，並非 SpaceX 的公司公告。",
       "source": "CNBC Tech",
-      "date": "2026年11月30日",
-      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "date": "2026年12月1日",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "對 SPCX 而言，市場可能關注以 SPV 隔離資產、為地面 GPU 租賃籌資的做法，會如何影響可見負債與後續軌道算力計畫的資金安排；報道描述的是融資途徑，不等於設備已全部交付或軌道資料中心已經升空。",
+      "newbieTake": "可留意後續是否出現正式發債或貸款文件、評級或交割說明，並把 402 億美元理解為報道中的 SPV 證券規模，而不是已經確認入帳的資本開支。唔構成買賣建議。"
+    },
+    {
+      "id": "spcx-ussf380-technews-20261201",
+      "title": "13 小時內二度發射，SpaceX 獵鷹 9 號為美國太空軍執行機密任務 USSF-380",
+      "toc": "SpaceX 獵鷹 9 號為太空軍發射機密任務",
+      "summary": "科技新報引述 Space.com 報道，SpaceX 於美東時間 11 月 29 日晚間 11 時 22 分從加州范登堡太空軍基地發射獵鷹 9 號，執行美國太空軍機密任務 USSF-380。報道指，此任務顯然是為太空軍低軌「太空資料網路」部署衛星，但公開細節不多；第一節推進器其後降落在無人船 Of Course I Still Love You。此為第三方報道。本簡報嘗試開啟 SpaceX 發射頁時回傳 403，未能用公司官網獨立核對。",
+      "source": "TechNews 科技新報",
+      "date": "2026年12月1日",
+      "url": "https://technews.tw/2026/12/01/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader/",
+      "tickers": [
+        "SPCX"
+      ],
+      "origin": "第三方·非公告",
+      "impact": "對 SPCX 而言，這類國安發射與高頻回收有助說明發射節奏與政府任務組合，但機密任務本身不會披露商業條款，不宜直接外推到財務結果。",
+      "newbieTake": "可對照 SpaceX 官方發射說明或美國太空軍後續是否補充 USSF-380 的公開資訊，而不要從單次機密任務推斷合約規模。唔構成買賣建議。"
+    },
+    {
+      "id": "tsmc-asml-larger-euv-mask-20261201",
+      "title": "30 年規格首更新！台積電、ASML 開發大型化光罩，拚 2033 年商用化",
+      "toc": "台積電與 ASML 開發大型化光罩",
+      "summary": "科技新報引述日經報道，ASML 與台積電主導產業合作，開發更大尺寸的 EUV 光罩，以期把單次曝光範圍擴大、使曝光工序生產效率提升至現行的約 2 倍。報道指，目標在 2031 年前建立大型光罩試製生產線，並在 2033 年前實現新型曝光設備實用化。此為第三方轉述，並非相關公司針對此計畫的交易所公告。",
+      "source": "TechNews 科技新報",
+      "date": "2026年12月1日",
+      "url": "https://technews.tw/2026/12/01/asml-tsmc-euv/",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "大型光罩若能提高 EUV 產出效率，市場通常會把它理解為先進製程產能的長期技術選項，但 2031 年試產、2033 年實用化意味這是多年期開發，並不改變近一兩年的即時產能數字。",
+      "newbieTake": "可留意 ASML、台積電或光罩供應商其後有沒有官方時程或設備規格說明，並把 2033 年商用化視為目標年，而不是已經量產的規格。唔構成買賣建議。"
+    },
+    {
+      "id": "dram-3q26-csp-orders-20261201",
+      "title": "北美 CSP 追加訂單驅動，3Q26 DRAM 產業營收季增 24.5%",
+      "toc": "北美雲端追加訂單，第三季 DRAM 營收季增",
+      "summary": "科技新報引述 TrendForce 最新研究，2026 年第三季受一般型 DRAM 合約價格上漲帶動，DRAM 產業營收季增 24.5%，逾 1,926 億美元；北美雲端服務供應商完成多年長約商談後，普遍追加 RDIMM 訂單，成為季合約價上漲的主要驅動力。研調並估第四季一般型 DRAM 合約價將季增 10% 至 15%，計入 HBM 後整體合約價上漲 15% 至 20%。此為研調估計，不是上市公司公告。",
+      "source": "TechNews 科技新報",
+      "date": "2026年12月1日",
+      "url": "https://technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "雲端業者追加伺服器記憶體訂單、合約價上漲，可能被市場視為資料中心需求仍在支撐 DRAM 報價；但第四季展望同時提到長約價格上限與消費電子承受力，意味漲幅與結構會因產品組合而異，不是單一方向的保證。",
+      "newbieTake": "可把這組數字視為研調對已結束季度的回顧與對下季合約價的估計，並對照記憶體廠後續法說或報價是否呼應，而不是當成任何一隻股票的買賣依據。唔構成買賣建議。"
+    },
+    {
+      "id": "msft-outlook-outage-revenue-20261201",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "toc": "微軟主管：Outlook 中斷或影響近 5 億美元營收",
+      "summary": "CNBC 報道，微軟商業業務執行長 Judson Althoff 12 月 1 日在 UBS 全球科技會議上表示，11 月近一天的 Outlook 服務中斷，可能使 Microsoft 365 Commercial Cloud 營收少近 5 億美元，並拖低該類別按年增長 1 至 2 個百分點；按區間低端計算，影響也會超過 2 億美元（未計匯兌）。他說公司會按服務水準協議（SLA）向客戶提供抵免。此為管理層在會議上的說明，並非業績公告中的最終數字。",
+      "source": "CNBC Tech",
+      "date": "2026年12月1日",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
       "tickers": [
         "MSFT"
       ],
       "origin": "第三方·非公告",
-      "impact": "對 Active 觀察名單中的 MSFT 而言，市場可能把這類「為 AI 代理而設計」的文書套件，視為雲端與生產力軟件競爭的新切口，但預覽時程尚早，並不代表企業客戶會大規模遷移。",
-      "newbieTake": "可觀察 12 月 Quick Docs 預覽的實際功能與收費條件，以及微軟是否在正式產品頁更新對應的 AI 文書能力說明。唔構成買賣建議。"
+      "impact": "對 MSFT 而言，市場可能把 SLA 抵免與單一類別增長被拖低，視為雲端生產力業務的一次營運與信任成本，但這是管理層對已發生事件的估計，最終仍要看季度業績如何列示。",
+      "newbieTake": "可把「近 5 億美元、1 至 2 個百分點」記成為管理層在會議上的估計，並對照下次業績或文件是否單獨說明這次中斷的抵免金額，而不要把它當成已經審計的財報數字。唔構成買賣建議。"
     },
     {
-      "id": "dt-google-design-mediatek-hbm-accelerator.h-20261130",
-      "title": "Google could tap MediaTek for custom HBM5 design",
-      "toc": "傳 Google 可能找聯發科設計客製 HBM5 邏輯底座",
-      "summary": "電子時報 11 月 30 日報道，Google 可能委託聯發科，為其第十代張量處理器（TPU）的客製第五代高頻寬記憶體（HBM5）設計邏輯底座（logic base die）；稿件指出這類工作傳統上由記憶體廠商負責。報道屬供應鏈傳述，並非 Google 或聯發科公告。可見內文其後為付費內容。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月30日",
-      "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "若客製 HBM 的邏輯底座改由 IC 設計商協助，市場可能更關注記憶體、封裝與 ASIC 設計之間的分工變化，但單篇「可能委託」並不等于已經量產或改寫既有供應鏈合約。",
-      "newbieTake": "可等待 Google、聯發科或主要記憶體廠是否在後續說明、發表會或供應鏈評論中證實合作範圍。唔構成買賣建議。"
-    },
-    {
-      "id": "tn-mediatek-seeks-1-4-billion-loan-20261130",
-      "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
-      "toc": "傳聯發科洽談約 450 億元聯貸",
-      "summary": "科技新報引述彭博知情人士報道，聯發科正與銀行洽談一筆約新台幣 450 億元的聯貸，預計用於一般營運週轉，協商仍在進行、實際條件可能變動；聯發科拒絕對此事回應。稿件並稱，公司數月前發行 39 億美元零息可轉換債，其中輝達認購 35 億美元。報道亦轉述，聯發科已是 Google 資料中心半導體合作夥伴並開始出貨首款客製化 AI 晶片，以及公司對資料中心與 AI ASIC 業務的營收預期。聯貸本身尚未敲定。",
+      "id": "technews-credentials-leak-20261201",
+      "title": "史上最大規模帳密外洩！近 20 億筆登入資料裸奔網路，Google、Netflix 全上榜",
+      "toc": "近 20 億筆登入資料遭公開資料庫暴露",
+      "summary": "科技新報報道，資安研究員 Jeremiah Fowler 與 ExpressVPN 公布調查，發現一個未經加密、也未設密碼保護的公開資料庫，存放近 20 億筆登入紀錄，內容包括使用者名稱、電郵與密碼，並波及 Google、Amazon、Netflix、PayPal 等服務的登入資料。報道指，目前沒有證據顯示上述企業系統本身被直接入侵，資料推測來自感染使用者裝置的竊資惡意軟件（Infostealer）；近 20 億筆並不代表獨立使用者人數，因為可能包含重複或過期紀錄。",
       "source": "TechNews 科技新報",
-      "date": "2026年11月30日",
-      "url": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "客製化 AI 晶片若進入放量階段，市場可能把大型營運週轉融資理解為應對備料與營運資金的安排，但「洽談中」並不等于貸款條件或用途已經定案。",
-      "newbieTake": "可留意聯發科或往來銀行後續是否就聯貸金額、年期與用途發出正式說明，並把文中的營收預測當成公司或媒體轉述，而非已實現數字。唔構成買賣建議。"
-    },
-    {
-      "id": "tn-ibiden-ai-chip-substrate-capacity-20261130",
-      "title": "高階載板需求夯！揖斐電豪砸 2 兆日圓擴產，2030 年啟用四座新廠",
-      "toc": "揖斐電宣布 2 兆日圓擴產高階 AI 載板",
-      "summary": "科技新報報道，日本基板廠揖斐電（Ibiden）周一宣布計劃在岐阜縣興建 4 棟新廠，擴大 IC 封裝載板產能。日經報道指四廠預計自 2030 年起陸續啟用，總投資預計達 2 兆日圓；社長川島浩二在簽約儀式上表示每棟新廠投資約 5,000 億日圓，但各廠具體時程、產能及個別投資金額尚未敲定。稿件稱揖斐電在 AI 與資料中心高效能 IC 封裝載板的全球市占率超過 50%，客戶包括輝達與英特爾。",
-      "source": "TechNews 科技新報",
-      "date": "2026年11月30日",
-      "url": "https://technews.tw/2026/11/30/ibiden-ai-chip-substrate-capacity/",
-      "tickers": [
-        "NVDA"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "高階載板是 AI 加速器封裝的關鍵材料之一，市場可能把這類長周期擴產，理解為供應鏈對中長期需求的回應；由於啟用目標在 2030 年，且細部產能尚未敲定，短線出貨影響有限。",
-      "newbieTake": "可再對照揖斐電官方新聞或後續資本支出說明，確認四廠時程與投資是否有書面落實。唔構成買賣建議。"
-    },
-    {
-      "id": "dt-micron-dram-capacity-2027.html-20261130",
-      "title": "Micron warns of tighter DRAM supply in 2027 and 2028",
-      "toc": "美光警告 2027–2028 年 DRAM 供給將更緊",
-      "summary": "電子時報引述日經，指美光科技日本事業負責人表示，預期 2027 及 2028 年 DRAM 供給會較 2026 年更緊，且買家今年只爭取到約一半的需求量。此為管理層對日經的談話轉述，並非美光正式產能指引公告。可見內文其後為付費內容。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月30日",
-      "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "若記憶體廠對未來兩年供給的表述偏緊，市場可能繼續關注 AI 伺服器與消費電子在 DRAM／HBM 上的爭用，但單次地區負責人談話，仍須對照公司正式財報或產能說明。",
-      "newbieTake": "可把這則當成觀察線索，等待美光後續財報會或官方針對 2027–2028 年產能與客戶合約的公開更新。唔構成買賣建議。"
-    },
-    {
-      "id": "dt-sk-hynix-dram-fab-usa-manufacturing.html-20261130",
-      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
-      "toc": "傳 SK 海力士爭取年底在俄亥俄啟動 DRAM 廠動工",
-      "summary": "電子時報 11 月 30 日引述韓國《每日經濟新聞》報道，SK 海力士爭取在 2026 年底前，於英特爾位於俄亥俄州 New Albany 的半導體園區啟動 DRAM 廠房動工，以把握美國投資稅務優惠。可見導言之後為付費內容，細節仍應以公司或官方說明為準。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月30日",
-      "url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "記憶體廠若加快在美設廠，市場可能關注美國補貼時程、與英特爾園區的協作，以及後續產能何時真正開出；「爭取年底動工」並不等于已經開工或量產。",
-      "newbieTake": "可留意 SK 海力士或英特爾是否就俄亥俄園區合作與動工日期發出正式新聞稿。唔構成買賣建議。"
-    },
-    {
-      "id": "dt-samsung-galaxy-smartphone-mobile-ai-appl-20261130",
-      "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
-      "toc": "傳三星計畫推出 Galaxy AI 付費訂閱",
-      "summary": "電子時報 11 月 30 日報道，三星電子據傳正考慮為智能手機等流動裝置推出付費「Galaxy AI Premium」訂閱，報導所指初步價格為每月 5 美元，或全年 48 美元。此為市場傳述，並非三星正式資費或產品公告。可見內文其後為付費內容。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月30日",
-      "url": "https://www.digitimes.com/news/a20261130PD231/samsung-galaxy-smartphone-mobile-ai-applications.html",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "手機品牌若把部分 AI 功能改為訂閱制，市場可能討論軟體服務收入與用戶接受度，但在官方方案公布前，價格與功能範圍都仍可能調整。",
-      "newbieTake": "可等待三星新聞室、系統更新說明或下一場發表會，確認是否真有付費方案及涵蓋哪些功能。唔構成買賣建議。"
-    },
-    {
-      "id": "dt-china-ai-chip-gpu-subsidies-us-china-tra-20261130",
-      "title": "US shuts China's Singapore-Malaysia GPU route; provinces offer up to 40% subsidies for homegrown AI compute",
-      "toc": "美國收緊第三國遠端算力路徑，中國傳加碼國產算力補貼",
-      "summary": "電子時報 11 月 30 日報道，美國再次收緊先進 AI 晶片出口管制，並把監管延伸至海外資料中心，目的包括阻止中國企業經第三國遠端使用大規模算力。報道標題並指中國各省為國產 AI 算力提供最高約四成補貼。可見導言之後為付費內容；東南亞轉運與遠端租用的討論此前已有，此篇屬後續產業觀察，並非監管機構或輝達的新公告。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026年11月30日",
-      "url": "https://www.digitimes.com/news/a20261130PD221/china-ai-chip-gpu-subsidies-us-china-trade-war.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "origin": "第三方·非公告",
-      "impact": "市場可能把「海外資料中心也被納入監管」與「國產算力補貼」並列觀察：一邊是跨境租用路徑可能更窄，一邊是中國本地替代方案是否加速。標題中的補貼幅度仍應以完整報道或官方文件核對。",
-      "newbieTake": "可對照美國商務部規則原文，以及中國地方政府是否刊出對應的算力補貼辦法，避免只依標題解讀。唔構成買賣建議。"
-    },
-    {
-      "id": "ithome-180900-20261130",
-      "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
-      "toc": "Linux NFS2Root 重大漏洞影響近 12 年核心",
-      "summary": "iThome 報道，資安公司 OpenSec 揭露 Linux 核心重大漏洞 NFS2Root（CVE-2026-99362），位於 NFS 伺服器元件 nfsd。攻擊者若能連線至目標伺服器 TCP 2049 埠，有機會在無需帳號密碼的情況下觸發核心堆積緩衝區溢位並取得 root 權限，稿件引述 CVSS 評為 9.8。弱點自 2014 年 Linux 3.16 引入，至今年才修復，近 12 年核心版本可能受影響。漏洞由法國 ANSSI 研究員於 8 月通報並提交修補；OpenSec 呼籲儘速更新，若無法升級應限制 2049 埠來源，或停用 NFS v4.1／v4.2。",
-      "source": "iThome",
-      "date": "2026年11月30日",
-      "url": "https://www.ithome.com.tw/news/180900",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "對外開放 NFS 服務的機房、企業檔案伺服器與部分雲端映像，可能需要優先盤點暴露面。這是作業系統層的資安風險，並非某一家上市公司的業績公告。",
-      "newbieTake": "可留意本身發行版或雲端供應商是否已釋出核心更新，以及官方公告是否建議先關閉對外 NFS 埠。唔構成買賣建議。"
-    },
-    {
-      "id": "ithome-180893-20261130",
-      "title": "Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未經驗證遠端執行程式碼",
-      "toc": "Mandiant：ASP.NET 防 CSRF 函式庫漏洞已遭利用",
-      "summary": "iThome 報道，Google 旗下 Mandiant 揭露 ASP.NET 防跨站請求偽造（CSRF）函式庫 Idunno.AntiCsrf 存在重大漏洞 CVE-2026-131914，CVSS 4.0 評分 9.3，攻擊者可在未經驗證、無需有效 CSRF 權杖的情況下，於 IIS 工作處理程序執行任意程式碼。受影響版本為 0.9.1.0 及 0.9.1 Beta。Mandiant 表示已觀察到實際利用；CISA 亦於 11 月 24 日將此漏洞列入已知遭利用漏洞（KEV）清單。該專案最後更新於 2008 年 12 月、已無人維護且無官方修補，Mandiant 建議停用並移除該模組，改用受支援的防護機制。",
-      "source": "iThome",
-      "date": "2026年11月30日",
-      "url": "https://www.ithome.com.tw/news/180893",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "仍在舊式 ASP.NET WebForms 環境載入此第三方模組的單位，面臨的是「已遭利用、又無官方補丁」的情況，優先處置可能是移除元件而非等待更新。此為應用程式安全風險，不是單一科技股公告。",
-      "newbieTake": "若有相關系統，可依 Mandiant 建議檢查 Web.config 與 bin 目錄是否載入該函式庫，並對照 CISA KEV 清單的後續說明。唔構成買賣建議。"
-    },
-    {
-      "id": "ithome-180884-20261130",
-      "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
-      "toc": "SAP 證實 GitHub 開發環境出現可疑活動",
-      "summary": "iThome 引述德國《明鏡週刊》報道，SAP 正調查 GitHub 遭駭事故，指攻擊者疑似針對其在 GitHub 代管的開發環境、竊取員工驗證權杖並企圖複製或修改原始碼。SAP 證實偵測到可疑活動，稱已採取措施保護客戶與服務，迄今未發現未經授權存取客戶商業資料的跡象，但未詳述攻擊細節與受影響範圍。當地媒體並指公司已限制 GitHub 存取、暫停部分自動化流程，並輪替用於驗證軟件完整性的簽章金鑰。報道提及攻擊可能涉及 AI 輔助，仍屬第三方轉述。",
-      "source": "iThome",
-      "date": "2026年11月30日",
-      "url": "https://www.ithome.com.tw/news/180884",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "企業軟件供應商的開發環境若被入侵，市場通常會關注原始碼完整性、簽章金鑰輪替與客戶資料是否受影響。目前公司只證實可疑活動，並稱未發現客戶商業資料被擅自存取，事件範圍仍待後續說明。",
-      "newbieTake": "可留意 SAP 官方安全公告或客戶通知，是否補充影響範圍、需要更換的憑證或修補建議。唔構成買賣建議。"
-    },
-    {
-      "id": "ithome-180886-20261130",
-      "title": "10國採用的開源電子政務平臺DIGIT爆重大漏洞",
-      "toc": "10 國使用的 DIGIT 電子政務平臺爆 SQL 注入",
-      "summary": "iThome 報道，印度電腦緊急應變小組（CERT-In）於 11 月 25 日公告，開源電子政務平臺 DIGIT 的使用者與存取控制服務存在高風險 SQL 注入漏洞 CVE-2026-136706（CVSS 4.0 評 9.3，屬重大級），允許未經身分驗證的遠端攻擊者執行任意 SQL 查詢。DIGIT 由 eGov Foundation 維護；據 The Register，印度各邦及聯邦屬地均已採用，並被引進其他 9 國，合共 10 國、超過 1,000 個運作中部署。公告建議升級至 2.9.3 版；CERT-In 並未透露是否已有實際攻擊案例。",
-      "source": "iThome",
-      "date": "2026年11月30日",
-      "url": "https://www.ithome.com.tw/news/180886",
-      "tickers": [],
-      "origin": "第三方·非公告",
-      "impact": "電子政務系統若存在未驗證的資料庫查詢漏洞，受影響的可能是公共服務與民眾資料，而不是某一隻科技股票的業績。部署數量若如報道所述遍及多國，修補進度會是觀察重點。",
-      "newbieTake": "可對照 CERT-In 公告與 eGov Foundation 的升級說明，確認 2.9.3 是否已涵蓋有關元件，以及後續有沒有實際利用報告。唔構成買賣建議。"
-    },
-    {
-      "id": "tb-tsmc-texas-2nm-20261201",
-      "title": "台積電擬在德州投建 226 億美元 2 奈米晶圓廠！預計 2027 年動工",
-      "toc": "台積電德州 2 奈米廠傳 2027 年動工",
-      "summary": "T客邦 12 月 1 日報道，台積電擬斥資 226 億美元，於德州布拉索斯縣興建先進晶圓廠，預計 2027 年動工，並鎖定 2 奈米技術。此為媒體報道，並非台積電正式公告全文的逐字轉載。",
-      "source": "T客邦",
       "date": "2026年12月1日",
-      "url": "https://www.techbang.com/posts/135143-tsmc-texas-22-billion-2nm-fab-2027",
+      "url": "https://technews.tw/2026/12/01/largest-ever-account-credentials-leak/",
       "tickers": [],
       "origin": "第三方·非公告",
-      "impact": "市場可能把在美新建 2 奈米產能，理解為先進製程供應向美國擴展的又一則線索；「擬斥資、預計 2027 年動工」仍屬規劃階段，並不等于已經開工或量產。",
-      "newbieTake": "可再對照台積電新聞室或後續法定披露，確認投資金額、地點與動工時程是否有書面落實。唔構成買賣建議。"
+      "impact": "這類大規模憑證彙集通常會提高帳戶接管與釣魚風險，屬廣泛的網路安全事件，而不是單一上市公司系統被攻破的公告。重點是使用者裝置與憑證衞生，而不是某隻科技股的營運數據。",
+      "newbieTake": "若有相關服務帳戶，宜按報道建議更換密碼、檢查登入裝置與工作階段，並留意官方是否有後續說明；不要把「近 20 億筆」理解成 20 億名獨立受害人。唔構成買賣建議。"
     },
     {
-      "id": "futu-kr-exports-chips-20261201",
-      "title": "韓國出口額首次突破 1 萬億美元，芯片出貨激增",
-      "toc": "韓國出口破 1 萬億美元",
-      "summary": "富途快訊轉述，由於人工智能芯片需求推動 11 月芯片出貨再度激增，韓國今年出口額首次突破 1 萬億美元。快訊引述周二公布的初步數據稱，韓國 11 月出口額同比增長一倍至 1,216.0 億美元，前 11 個月出口總額為 1.052 萬億美元；11 月芯片出貨額同比增至上年同期的逾三倍，達到創紀錄的 629.8 億美元。此為快訊轉述的初步貿易數據，並非半導體公司公告。",
-      "source": "富途快訊",
+      "id": "ithome-react2shell-20261201",
+      "title": "React2Shell 漏洞被用於 AI 協助的自動化攻擊，駭客竊得逾 5 萬組憑證",
+      "toc": "React2Shell 遭自動化攻擊，竊得逾 5 萬組憑證",
+      "summary": "iThome 報道，資安公司 CloudSEK 於 11 月 30 日揭露名為 React2Keys 的自動化憑證竊取活動，攻擊者利用一年前揭露、影響 React Server Components 的重大漏洞 React2Shell（CVE-2025-55182），入侵使用 Next.js Server Actions 且暴露於網際網路的伺服器。CloudSEK 統計，這波攻擊涉及全球超過 1.9 萬名受害者、400 多個組織，並竊取超過 5 萬組憑證；攻擊流程還會把 SSH 公鑰寫入受害主機的 authorized_keys，即使已修補漏洞仍可能留下後門。",
+      "source": "iThome",
       "date": "2026年12月1日",
-      "url": "https://news.futunn.com/flash/1006025083/south-korea-s-exports-surpass-1-trillion-for-the-first",
+      "url": "https://www.ithome.com.tw/news/180932",
       "tickers": [],
       "origin": "第三方·非公告",
-      "impact": "若官方確認芯片出貨大幅增長，市場可能把它當成觀察 AI 相關記憶體與邏輯芯片需求的宏觀線索；單月初步數據仍應對照韓國官方貿易統計全文。",
-      "newbieTake": "可再對照韓國產業通商資源部或海關公布的 11 月貿易統計原文，核對出口與芯片出貨數字。唔構成買賣建議。"
+      "impact": "對仍未修補或未檢查後門的 Next.js／RSC 對外服務而言，這是「舊漏洞被自動化、規模化利用」的實務風險，重點在補丁、憑證輪替與是否已遭植入持續存取，而不是某一家消費科技公司的產品公告。",
+      "newbieTake": "若有對外的 Next.js 或 React Server Components 服務，可對照 CloudSEK 與原廠修補說明，檢查是否已更新，並同時輪替可能外洩的金鑰、檢查 authorized_keys，而不是只打補丁便結束。唔構成買賣建議。"
     },
     {
-      "id": "futu-xpeng-nov-deliveries-20261201",
-      "title": "小鵬汽車 11 月創下單月交付新高，交付量達 60,041 輛，同比增長 63%",
-      "toc": "小鵬 11 月交付 60,041 輛",
-      "summary": "富途快訊轉述，小鵬集團公布 2026 年 11 月車輛交付數據：單月交付 60,041 輛，按年增長 63%、按月增長 20%，並稱單月交付量首次突破 60,000 輛，連續第二個月刷新紀錄；截至 2026 年 11 月 30 日，累計全球汽車交付量已突破 140 萬輛。此為快訊轉述，截稿時未逐一核對公司新聞室原文。",
-      "source": "富途快訊",
+      "id": "ithome-cisa-kev-20261201",
+      "title": "美國 CISA 警告 Rejetto HFS、TYPO3 CMS 漏洞遭積極利用",
+      "toc": "CISA：Rejetto HFS 與 TYPO3 漏洞已遭利用",
+      "summary": "iThome 報道，美國網路安全與基礎設施安全局（CISA）11 月 30 日把兩個已遭利用的漏洞列入已知遭利用漏洞（KEV）清單，分別影響檔案伺服器 Rejetto HTTP File Server（HFS）的 CVE-2026-61500，以及內容管理系統 TYPO3 CMS 的 CVE-2026-125160，並要求美國聯邦民事行政部門分別在 12 月 3 日及 12 月 14 日前完成修補。",
+      "source": "iThome",
       "date": "2026年12月1日",
-      "url": "https://news.futunn.com/flash/1006025255/xpeng-motors-set-a-new-single-month-delivery-record-in",
+      "url": "https://www.ithome.com.tw/news/180918",
       "tickers": [],
       "origin": "第三方·非公告",
-      "impact": "電動車月度交付是觀察需求節奏的常用資料，但快訊數字仍應以公司自己刊出的交付說明為準，也不能直接外推到未公布的利潤。",
-      "newbieTake": "可到小鵬投資者關係或官方新聞稿核對 11 月交付原文，再對照其他車企同期交付。唔構成買賣建議。"
+      "impact": "漏洞被列入 KEV，通常代表已有實際利用證據，受影響的是仍在運行舊版 HFS 或 TYPO3 的單位，屬於系統維護與限期修補議題，而不是消費市場或單一股票的公告。",
+      "newbieTake": "若環境中有 Rejetto HFS 或 TYPO3，可對照 CISA KEV 與廠商公告，確認是否已在各自期限前完成修補或緩解。唔構成買賣建議。"
+    },
+    {
+      "id": "ithome-cht-raffle-data-20261201",
+      "title": "中華電信遭駭客利用 AI 攻擊，4.6 萬筆抽獎個資疑遭未經授權存取",
+      "toc": "中華電信：約 4.6 萬筆抽獎個資疑遭未授權存取",
+      "summary": "iThome 報道，中華電信 11 月 30 日在公開資訊觀測站發布重大訊息，指經主動監測發現旗下非關鍵基礎設施系統遭外部駭客利用 AI 攻擊；經第三方鑑識，初步評估約 4.6 萬筆過往年度抽獎及贈獎資料疑遭未授權存取，可能涉及姓名、身分證字號及聯絡電話，但不涉及本年度活動名單，亦未涉及客戶帳號密碼、信用卡號或其他付款資訊。公司稱目前尚無具體事證顯示資料已遭外洩或不當利用，將以簡訊通知可能受影響客戶。",
+      "source": "iThome",
+      "date": "2026年12月1日",
+      "url": "https://www.ithome.com.tw/news/180911",
+      "tickers": [],
+      "origin": "第三方·非公告",
+      "impact": "事件屬電信業者的資安與個資通報，影響範圍目前被描述為過往行銷活動資料，而非核心電信服務或付款系統。是否構成更大規模外洩，仍要看後續鑑識與通知結果，不宜直接外推到營運中斷。",
+      "newbieTake": "若曾參加中華電信過往抽獎或贈獎活動，可留意是否收到官方簡訊或客服通知，並提防冒充的詐騙訊息；細節以公司重大訊息與後續說明為準。唔構成買賣建議。"
     }
   ]
 }

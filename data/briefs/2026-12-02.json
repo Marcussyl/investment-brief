@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "id": "macro-etf-tuesday-closes-yields",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：美股週二收市，標普500收 7,404.20 點、約升 0.81%；十年期美債孳息回升至 5.056%；新華社寫恒指跌 0.44%",
+      "summary": "昨日（12月1日，星期二）兩邊市場均已有官方收市。Yahoo Finance 歷史日線顯示，標普500收 7,404.20 點（較周一 7,344.73 點約升 0.81%）、道指收 50,935.33 點（約升 0.22%，升 111.60 點）、納斯達克綜合指數收 24,800.05 點（約升 1.31%）。持倉 ETF 方面，SPYM 收 87.00 美元（前收 86.15，約 +0.99%），VEU 收 79.07 美元（前收 78.45，約 +0.79%）。研究名單上，輝達收 156.67 美元（約 +2.70%），微軟收 475.46 美元（約 −2.41%）；工商銀行 H 股收 7.80 港元（前收 7.69，約 +1.43%），與新華社所列升幅一致。恒生指數方面，Yahoo Finance 的 1 日歷史序列截稿時仍未寫入 12 月 1 日柱，最近一筆仍是 11 月 30 日收 22,902.43 點；新華社 12 月 1 日報道恒指跌 101.54 點或 0.44%，收報 22,800.89 點，恒生科技指數跌 2.31%，收報 3,587.07 點。未採用期貨或今日盤前報價作為收市。CNBC 報道，十年期美債孳息週二回升 13 個基點至 5.056%，兩年期升逾 10 個基點至 4.843%，三十年期升 11 個基點至 5.412%；並寫聯邦基金利率目標區間現為 3.75% 至 4%，市場普遍預期 12 月 9 日會議結束時上調 0.25 個百分點。這是市場定價與媒體轉述，不是聯儲已經作出的決定。聯儲理事會行事曆確認下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要）。金管局每日貨幣統計最新一筆為 12 月 1 日 18:30：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 2.74%（11 月 30 日為 3.96%），香港銀行公會一個月期 HIBOR 定價 3.54857%（11 月 30 日為 3.27441%），開市總結餘 56,172 百萬港元，收市總結餘 54,114 百萬港元，當日貼現窗退還拆出資金 −2,058 百萬港元。公開搜尋未見工商銀行在此期間的新港交所公告。今日港股將於上午 9:30 開市，美股於今晚開市，截稿時尚未有 12 月 2 日的官方收市。",
+      "whyItMatters": "昨天已經有兩邊完整交易日的官方收市，可以對照周一的數字。指數連續上升只是對已發生收市價的描述，同一天裡微軟下跌、輝達上升，說明指數升勢並不代表每隻大型科技股同向。孳息上升通常與已發行債券價格反向，也會成為黃金和貸款成本的參考，但期貨或媒體所寫的加息概率不是官方決定。港元兌換保證和隔夜拆息是聯匯制度下可以核對的官方數字，隔夜 HIBOR 較前一日明顯回落，與一個月期定價上升可以同時出現。",
+      "whatToWatch": "今日港股、美股的官方收市，以及 12 月 8 至 9 日 FOMC 聲明與經濟預測摘要。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and Active ETF daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-01",
+          "title": "港股1日跌0.44% 收报22800.89点",
+          "url": "https://www.news.cn/gangao/20261201/6909f7fec67b4112b1c3cf484d4d5550/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "10-year Treasury yield moves back above 5%",
+          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-01",
+          "title": "Daily Monetary Statistics (as of 18:30, 01/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-02",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "spcx-kyber-galaxy-spv-financing",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）：週二收 137.50 美元、約跌 0.30%；輝達新聞室宣布合設軌道運算架構 Kyber Galaxy；CNBC 報道地面 GPU 租賃 SPV 將發行 402 億美元證券——仍非 SpaceX 自身 IR",
+      "summary": "Yahoo Finance 顯示 SPCX 週二收 137.50 美元，較周一 137.92 美元約跌 0.30%。輝達 12 月 1 日在華府 GTC 的新聞室宣布推出 NVIDIA Space Computing，並與 SpaceX 共同設計軌道資料中心基礎設施 Kyber Galaxy，把 Vera Rubin NVL72 做成太空合格、更緊凑的系統：新聞稿寫該系統連接 72 顆 Rubin GPU 與 36 顆 Vera CPU，採用 NVLink，體積約為地面對等系統的三分之一，規劃以太陽能供電、輻射散熱，處理軌道推論與地球觀測資料。這是輝達的公司公告；本簡報嘗試開啟 SpaceX 發射與動態頁時回傳 403，截稿時未能在 SpaceX IR 找到對等聲明。CNBC 另引述輝達表示該系統設計於明年與 SpaceX 一併送入軌道——時程來自第三方報道，新聞稿本身以平台與參考架構為主。CNBC 同日另稿報道，SpaceX 近日透過特殊目的公司（SPV）為地面運算的 GPU 租賃融資，該 SPV（Saturn Funding Trust）將發行 402 億美元證券，並屬由 Apollo 與高盛牽頭、規模約 440 億美元的更大融資安排的一部分，用以購買輝達 Vera Rubin 晶片；稿件並引述穆迪與 Kroll，指其中計劃包括 272 億美元 A 級優先擔保票據及 24 億美元 B 級擔保票據。同一篇報道亦提到 CoreWeave 正籌備另一筆融資，該公司並非今日 Active 觀察名單名字。CNBC 市況稿另引述彭博，指 SpaceX 計劃在德州主要基地以 Bloom Energy 燃料電池為超級運算設施供電、容量約 4.3 吉瓦，但同時寫明相關文件並未確認已有訂單，項目時間及定價亦未披露。上述融資與燃料電池報道均為第三方轉述，不是 SpaceX 自己刊出的 IR 公告。",
+      "whyItMatters": "輝達新聞室把「共同設計參考架構」寫進公司公告，說明雙方在軌道算力上有公開的技術合作，但這仍不是一份已公布發射日期、衛星數量與合約金額的成交說明。SPV 融資是籌資途徑的媒體報道，402 億或 440 億美元都不是已經入帳的資本開支，也不等于軌道資料中心已經升空。燃料電池供電計畫同樣尚未確認訂單。",
+      "whatToWatch": "SpaceX IR 或官方發射頁是否就 Kyber Galaxy、地面 GPU 租賃融資或德州供電計畫刊出聲明或發債文件；輝達或 SpaceX 其後有沒有公布首批發射窗口。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "SPCX historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-12-01",
+          "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "Nvidia Kyber Galaxy space AI system to launch with SpaceX",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "SpaceX, CoreWeave turn to new AI financing",
+          "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading (Bloom Energy item)",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "gld-tuesday-close-yields",
+      "ticker": "GLD",
+      "title": "黃金ETF（GLD）：週二收 330.62 美元、約跌 0.46%；Kitco 寫現貨金回落至約 3,605.40 美元",
+      "summary": "Yahoo Finance 顯示 GLD 週二收 330.62 美元，較周一 332.15 美元約跌 0.46%。Kitco 當日收市報道寫，現貨金在美國時段後段回落，報約每盎司 3,605.40 美元，跌 20.40 美元或 0.56%，當日波幅介乎 3,587.20 至 3,677.20 美元；白銀報約 43.040 美元，升 0.180 美元或 0.43%。報道把金價回落與較強美元、美債孳息上升，以及市場對聯儲繼續收緊的預期連在一起。CNBC 同日寫十年期美債孳息回升 13 個基點至 5.056%。下次 FOMC 仍為 12 月 8 至 9 日（附經濟預測摘要）。未採用現貨或盤前報價作為基金收市。",
+      "whyItMatters": "GLD 跟隨黃金價格，但只有交易所的官方收市才是基金可對照的收市價。孳息上升的交易日，金價與黃金 ETF 常見短期聯動，但並非每次孳息上升金價都一定下跌，也不能用來推斷 12 月議息結果。",
+      "whatToWatch": "今日美股時段後的官方收市，以及 12 月 8 至 9 日 FOMC。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "GLD historical daily close",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Kitco",
+          "date": "2026-12-01",
+          "title": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report",
+          "url": "https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "10-year Treasury yield moves back above 5%",
+          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-02",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-price-hikes-second-down-day",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK）：週二收 25.66 港元、約跌 3.97%，連續第二個交易日下跌；香港經濟日報報道 18 Fold 與 YU7 GT 調價——並非聯交所公告",
+      "summary": "Yahoo Finance 顯示小米週二收 25.66 港元，較周一 26.72 港元跌 1.06 港元或約 3.97%，為連續第二個交易日下跌（周一約跌 3.88%）。香港經濟日報報道，摺疊屏手機小米 18 Fold 全系列上調人民幣 1,000 元，起售價由 10,999 元升至 11,999 元；調整後各版本為 12GB+256GB 售 11,999 元、12GB+512GB 售 12,999 元、16GB+512GB 售 13,999 元、16GB+1TB 售 15,999 元。汽車方面，報道稱小米汽車宣布 YU7 GT 將於 2027 年 1 月 1 日零時起加價 2 萬元，起售價上調至 40.99 萬元。稿件並引述總裁盧偉冰較早前在電話會上提到，手機業務面臨存儲成本在高位持續上漲的壓力，汽車與 AIoT 則面對內需不足與行業競爭加劇。此為第三方報道，並非聯交所公告。本簡報嘗試開啟公司投資者關係與港交所標題搜尋頁時分別回傳 403 與 404，截稿時未能在該些頁面獨立核對是否有新的公司公告。",
+      "whyItMatters": "連續兩日下跌只是對已經發生價格的描述，不能自動寫成調價消息已經被公司用公告確認，也不能用來推斷銷量或利潤一定改善。調價若屬實，後續仍要看官方標價生效時間，以及之後的交付或業績會否提到訂單與成本。",
+      "whatToWatch": "小米商城或小米汽車官方頁面的標價與生效時間，以及公司新聞室或港交所是否出現對應公告。今日港股將於上午 9:30 開市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "1810.HK historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "香港經濟日報",
+          "date": "2026-12-01",
+          "title": "【1810】小米摺機18 Fold全系列上調1000人幣、YU7 GT明年貴兩萬",
+          "url": "https://inews.hket.com/article/4233973/"
+        }
+      ]
+    },
+    {
+      "id": "nvda-ir-congress-cco",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA）：週二收 156.67 美元、約升 2.70%；新聞室公布 AWS 上架、Cerebras 合作及與 SpaceX 的太空運算平台；黃仁勳已作閉門問話，周四將出席參議院公開聽證",
+      "summary": "Yahoo Finance 顯示輝達週二收 156.67 美元，較周一 152.55 美元升 4.12 美元或約 2.70%。公司 12 月 1 日同日刊出多則新聞室或部落格稿：一是 NVIDIA 與 AWS 宣布，採用 Vera Rubin 平台的 Amazon EC2 P7 UltraServers 與執行個體（包括 Vera Rubin NVL72）已正式上市，稿件稱 P7-VeraRubin UltraServers 的 GPU 運算能力為上一代 P6e-GB300 UltraServers 的 2.3 倍，P7-Rubin 執行個體則為上一代 P6-B300 的 2.6 倍，並提到雙方較早公布、計畫於 2027 至 2028 年在 AWS 基礎設施額外部署 200 萬顆輝達 GPU 的合作。二是與 Cerebras Systems 宣布多年期策略合作，初期以 GB300 NVL72 處理提示（prefill）、Cerebras CS-3 負責生成 token（decode），由 Dynamo 協調；稿件稱方案今年內將於 Cerebras Cloud 提供，客戶資料中心部署亦已開始，2027 年路線圖包括 Vera Rubin NVL72 與 CS-4、CS-5。三是與 SpaceX 共同設計 Kyber Galaxy 太空運算平台（詳見 SPCX 一則）。CNBC 報道，黃仁勳 12 月 1 日在眾議院外交事務委員會與中國事務特別委員會閉門問話前發表書面開場聲明，並預訂 12 月 3 日（周四）出席參議院銀行委員會公開場。CNBC 另報道公司將增設首席合規官，負責包括出口管制及貿易合規在內的工作，向黃仁勳及董事會匯報，該職位仍在物色外部人選；首席安全官及新設立的全球情報副總裁亦將向黃仁勳匯報。科技新報另報道，馬來西亞貿易部長在國會促請美方與輝達提供在馬進口 AI 晶片的買家名單，以便建立監管登記；此為政府取態的第三方報道，並不是輝達已同意交名單或已被裁定違法的公告。Semafor／CNBC 等另有「美國政府入股輝達」構想的傳聞，截稿時未見公司確認，不宜當成已提出或已落地的方案。",
+      "whyItMatters": "新聞室稿是公司自己刊出的產品與合作安排，但「正式上市」「部署已經開始」「2027–2028 年 200 萬顆 GPU」都不是已經鎖定的短期出貨或本季業績。閉門問話與書面聲明是程序與立場陳述，不等于調查結束或新的出口許可。首席合規官仍在物色人選，架構消息也不能用來推斷芯片需求。",
+      "whatToWatch": "12 月 3 日參議院銀行委員會公開聽證的官方議程、書面證詞或直播；公司是否公布首席合規官人選；AWS 是否補充 P7 實例的區域供應。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "NVDA historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Blog",
+          "date": "2026-12-01",
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-12-01",
+          "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-12-01",
+          "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "Huang testimony: Nvidia CEO didn't think Megaspeed exec. was spy",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "TechNews 科技新報",
+          "date": "2026-12-01",
+          "title": "馬來西亞促美方與輝達交出買家名單，加強追查高階 AI 晶片流向",
+          "url": "https://technews.tw/2026/12/01/malaysia-urges-us-chip-manufacturers-provide-lists-plug-transshipment-loopholes/"
+        }
+      ]
+    },
+    {
+      "id": "msft-outlook-outage-sla",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT）：週二收 475.46 美元、約跌 2.41%；商業業務執行長稱 11 月 Outlook 中斷或令 Microsoft 365 商業雲營收少近 5 億美元",
+      "summary": "Yahoo Finance 顯示微軟週二收 475.46 美元，較周一 487.20 美元跌 11.74 美元或約 2.41%。CNBC 報道，微軟商業業務執行長 Judson Althoff 12 月 1 日在 UBS 全球科技會議上表示，11 月近一天的 Outlook 服務中斷，可能使 Microsoft 365 Commercial Cloud 營收少近 5 億美元，並拖低該類別按年增長 1 至 2 個百分點；按區間低端計算，影響也會超過 2 億美元（未計匯兌）。他說公司會按服務水準協議（SLA）向客戶提供抵免，並形容「這不是微軟光彩的一刻」，指網路韌性出現問題，歐洲與亞洲的體驗更差。報道並指，微軟當日為道瓊斯指數表現最弱的成分股；執行長納德拉 11 月已就中斷公開致歉。此為管理層在會議上的說明，並非業績公告中的最終數字。微軟新聞室最近一則與今日議題直接相關的產品或業績稿並未就此次中斷金額作對等公告。",
+      "whyItMatters": "新手容易把「近 5 億美元」看成已經審計入帳的財報數字。它其實是管理層對已發生中斷的估計，途徑是 SLA 抵免和單一類別增長被拖低，最終仍要看季度業績如何列示。股價單日跌幅是當日盤勢，不是對後市的預測，也不能單獨用來判斷雲端業務的長期需求。",
+      "whatToWatch": "下次業績或公司文件是否單獨說明這次中斷的抵免金額與對 Microsoft 365 Commercial Cloud 增長的影響。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-01",
+          "title": "MSFT historical daily close",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-01",
+          "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+          "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sla-service-level-agreement",
+      "title": "服務水準協議（SLA／service-level agreement）",
+      "titleEn": "Service-level agreement (SLA)",
+      "what": "服務水準協議（service-level agreement，簡稱 SLA）是服務供應商與客戶之間，事先寫明「服務要有多穩定、中斷了怎麼補償」的合約條款。常見內容包括可用性百分比（例如在一段期間內，服務要達到多少時間可用），以及當實際表現低於這個標準時，客戶可以獲得的服務抵免（service credits）——通常是扣減後續賬單，而不是立刻付一筆罰款現金。",
+      "whyItMatters": "當上市公司發生雲端或電郵服務中斷，媒體有時會出現「或損失數億美元營收」的數字。對新手來說，這個數字往往不是某筆已經審計入帳的「罰款」，而是管理層按 SLA 估計要給客戶的抵免，再加上這次事件可能拖低某一類別的收入增長。最終金額要等到季度業績或公司文件列示，才比較接近已確認的數字。把會議上的估計直接當成財報，容易高估或低估實際影響。",
+      "whereToday": "CNBC 12 月 1 日報道，微軟商業業務執行長 Judson Althoff 在 UBS 全球科技會議上表示，11 月近一天的 Outlook 服務中斷，可能使 Microsoft 365 Commercial Cloud 營收少近 5 億美元，並拖低該類別按年增長 1 至 2 個百分點；按區間低端計算，影響也會超過 2 億美元（未計匯兌）。他明確提到，公司會按服務水準協議向客戶提供抵免。微軟（MSFT）是今日簡報 Active 觀察名單上的研究名字。這是管理層在會議上的說明，並非業績公告中的最終數字。",
+      "watchNext": "可對照微軟下次業績或相關文件，是否單獨說明這次中斷的抵免金額，以及對 Microsoft 365 Commercial Cloud 增長的影響。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42a99f70bc5681cb9e57ebbb888331d6",
+      "relatedTickers": [
+        "MSFT"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Invest in the Next Generation of Americans",
+        "date": "2026-11-25",
+        "url": "https://ir.spacex.com/update"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "根據2023年股份計劃授出獎勵及根據2024年小米香港股份計劃授出小米香港購股權",
+        "date": "2026-11-25",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501216_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure",
+        "date": "2026-11-18",
+        "url": "https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+        "date": "2026-12-01",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於贖回2021年無固定期限資本債券（第二期）的公告",
+        "date": "2026-11-27",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701221_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-02.mp3",
+  "audioScriptChars": 3483,
+  "audioVoice": "gTTS-zh-TW"
+}
