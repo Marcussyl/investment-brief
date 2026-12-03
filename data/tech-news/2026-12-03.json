@@ -1,0 +1,196 @@
+{
+  "updated": "2026-12-03T08:35:02+08:00",
+  "itemCount": 18,
+  "items": [
+    {
+      "title": "NVIDIA 宣布與美光、台積電、鴻海、緯創等夥伴擴大美國製造規模",
+      "summary": "科技新報轉述經濟日報：輝達 12 月 1 日宣布與供應鏈夥伴擴大在美國的運算系統及零組件生產，並與大學推出培訓計畫。文中引述，輝達及合作夥伴計劃在美國生產價值高達 5,000 億美元的先進運算基礎設施；鴻海將率先在德州休斯頓採用 DSX POD 模組化 AI 工廠參考設計生產貨櫃，整合及測試以 Vera Rubin 為基礎的基礎設施，DSX POD 預計 2027 年初推出。第三方·非公告。",
+      "source": "科技新報",
+      "date": "2026-12-03",
+      "url": "https://finance.technews.tw/2026/12/03/nvidia-expands-us-manufacturing-micron-tsmc-foxconn-wistron/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "若上述產能與貨櫃化部署時程按公司規劃推進，市場可能更關注美國本土組裝與夥伴分工，而不是只看單一晶片出貨數字。文中工作機會與投資金額來自轉述，仍待對照輝達 12 月 1 日相關官方網誌。",
+      "newbieTake": "可把「計劃在美國生產的基礎設施金額」和「DSX POD 預計推出時點」記下來，下次對照公司新聞室有沒有更新，而不是把轉述數字當成已完成的業績。"
+    },
+    {
+      "title": "黃仁勳現身華盛頓特區 GTC，自嘲「大概有兩個星期沒見到輝達」",
+      "summary": "科技新報轉述中央社／CNBC：輝達執行長黃仁勳 12 月 2 日在公司於華盛頓特區舉辦的 GTC 講台上，調侃自己被撤職後「大概有兩個星期沒見到輝達了」，並提到將發射至太空的 Kyber Galaxy。報道寫他稍早仍在國會山莊，前一日因眾議院閉門作證而缺席大會首日主題演講。第三方·非公告。",
+      "source": "科技新報",
+      "date": "2026-12-03",
+      "url": "https://technews.tw/2026/12/03/huang-jokes-about-his-ouster-on-stage-from-gtc-dc/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "活動現身與產品回顧可能影響短期輿論，但不能單獨解釋收市價；國會問詢與公司大會是兩條并行的公開事件。",
+      "newbieTake": "可對照輝達同日官方網誌的座談紀錄，把玩笑、產品重提和國會行程分開看。"
+    },
+    {
+      "title": "AWS 推出高頻版 Graviton5 執行個體 X9gdz 預覽，鎖定 EDA 與資料庫等單核心負載",
+      "summary": "科技新報報道，AWS 推出搭載 Arm 架構 Graviton5 的 Amazon EC2 X9gdz 執行個體預覽版，主打更高處理器運作頻率，對象包括電子設計自動化、資料庫、即時分析和模擬。AWS 並指，AI 代理除了要用 AI 晶片做推論，還需靠 CPU 處理資料、搜尋、呼叫工具和執行程式碼。第三方·非公告。",
+      "source": "科技新報",
+      "date": "2026-12-02",
+      "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
+      "tickers": [],
+      "impact": "雲端業者若把更多代理工作負載放到自研 CPU 實例，市場可能同時關注 GPU 與高頻 CPU 的搭配，而不是只看訓練晶片。",
+      "newbieTake": "可留意 X9gdz 何時結束預覽、正式開放區域，以及 AWS 有沒有公布可核對的效能對照數字。"
+    },
+    {
+      "title": "DeepSeek 開源可在華為昇騰上運行模型的推理程式碼",
+      "summary": "科技新報標題與分類寫，DeepSeek 開源昇騰推理程式碼，報道把它放在中國 AI 轉向本土算力的脈絡下，時點為 12 月 2 日。第三方·非公告。本文僅按該則標題與刊出資訊摘錄，未另外核對程式碼倉庫內容。",
+      "source": "科技新報",
+      "date": "2026-12-02",
+      "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/",
+      "tickers": [],
+      "impact": "若開源工具確實降低在非美系加速器上部署模型的門檻，市場可能更關注軟體棧是否跟上硬體，而不是只看晶片能否買到。",
+      "newbieTake": "可等待官方程式碼說明或後續技術驗證，再判斷這是展示還是已可廣泛使用的工具鏈。"
+    },
+    {
+      "title": "報道：Claude Mythos 5.2 開放美國政府雲端使用，四個月找出 12.9 萬個漏洞",
+      "summary": "科技新報轉述 Unwire HK：Claude Mythos 5.2 已開放美國政府雲端使用，並寫四個月找出 12.9 萬個漏洞。第三方·非公告。漏洞數量與使用範圍以該報道為準，未見同步的政府或 Anthropic 官方新聞室對照。",
+      "source": "科技新報",
+      "date": "2026-12-03",
+      "url": "https://infosecu.technews.tw/2026/12/03/claude-mythos-deployed-in-us-government-uncovers-129000-vulnerabilities/",
+      "tickers": [],
+      "impact": "若政府雲端擴大使用模型做漏洞排查，市場可能關注資安工作流程的自動化，以及數字如何被定義與複核。",
+      "newbieTake": "可留意 Anthropic 或相關政府單位有沒有正式說明「12.9 萬」如何計算，避免只記住標題數字。"
+    },
+    {
+      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.",
+      "summary": "輝達官方網誌寫，創辦人兼執行長黃仁勳 12 月 2 日在華盛頓特區 GTC 參加代理安全與資安座談，與 Hugging Face、CrowdStrike、Palantir 及美國國防部人士同台。他說安全與能力不是取捨，並回顧將前往太空、以太陽能供電及輻射器散熱的 Kyber Galaxy，以及為代理設置最低權限與持續監控。公司新聞室／IR。",
+      "source": "NVIDIA Newsroom",
+      "date": "2026-12-02",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "公司把代理安全放在公開大會討論，市場可能把它視為產品與合規敘事的一部分，但仍不是新的財務指引。",
+      "newbieTake": "可把這則網誌與前一日已發布的 Kyber Galaxy 新聞室稿對讀，分辨哪些是新宣布、哪些只是重提。"
+    },
+    {
+      "title": "DOE Genesis Mission 滿一年：聯盟承諾 25 億美元資源，輝達稱參與逾 170 個第一階段項目",
+      "summary": "輝達官方網誌寫，美國能源部 Genesis Mission 從行政命令走到數以百計項目；能源部科學次長 Gil 與輝達 Ian Buck 在 GTC 回顧。報道寫，70 家合作夥伴（包括輝達）已承諾 25 億美元的算力、模型使用權及其他資源；Buck 說輝達參與超過 170 個第一階段項目及全部 14 個第二階段重大挑戰，並建立在 7 月承諾、分五年交付的 10 億美元算力、人力與專業之上。公司新聞室／IR。",
+      "source": "NVIDIA Newsroom",
+      "date": "2026-12-02",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "公開的是承諾資源與參與項目數量，不是已確認的營收認列；市場可能把它視為科學超算與開源模型合作的進度更新。",
+      "newbieTake": "可記下 25 億美元是聯盟承諾、10 億美元是輝達 7 月起分五年交付的承諾，兩者不要加總成同一筆已經入帳的收入。"
+    },
+    {
+      "title": "CISA 警告駭客利用 AI 代理工具攻擊美國政府機關",
+      "summary": "iThome 12 月 2 日報道，美國資安機關 CISA 警告駭客利用 AI 代理工具攻擊美國政府機關。屬資安／漏洞動向報道。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-02",
+      "url": "https://www.ithome.com.tw/news/180946",
+      "tickers": [],
+      "impact": "若官方預警屬實，市場可能更關注代理工具被濫用的防禦，而不只是企業提高代理生產力的敘事。",
+      "newbieTake": "可跟進 CISA 原文建議與受影響系統的修補或設定指引，而不是只看標題。"
+    },
+    {
+      "title": "Cacti 漏洞 4HTTP2Shell 遭嘗試利用，4 天出現逾 1,800 次攻擊",
+      "summary": "iThome 12 月 2 日報道，Cacti 漏洞「4HTTP2Shell」已遭嘗試利用，並寫 4 天內出現逾 1,800 次攻擊。第三方·非公告。攻擊次數以該報道為準。",
+      "source": "iThome",
+      "date": "2026-12-02",
+      "url": "https://www.ithome.com.tw/news/180962",
+      "tickers": [],
+      "impact": "監控軟體若被用作入侵入口，可能牽動企業網路觀測與修補時程，屬資安事件而非產品發表。",
+      "newbieTake": "若有相關系統，下一步是核對官方漏洞編號與修補版本，而不是只記住攻擊次數。"
+    },
+    {
+      "title": "React2Shell 漏洞被用於 AI 協助的自動化攻擊，報道稱竊得逾 5 萬組憑證",
+      "summary": "iThome 12 月 1 日報道，React2Shell 漏洞被用於有 AI 協助的自動化攻擊，並寫駭客竊得逾 5 萬組憑證。第三方·非公告。憑證數量以該報道為準。",
+      "source": "iThome",
+      "date": "2026-12-01",
+      "url": "https://www.ithome.com.tw/news/180932",
+      "tickers": [],
+      "impact": "熱門網頁框架漏洞一旦被自動化利用，影響面可能擴大得很快，市場會關注修補進度與是否波及大型網站。",
+      "newbieTake": "可核對官方諮詢是否列出受影響版本與修補方式，並把「逾 5 萬組」視為報道數字、等待進一步確認。"
+    },
+    {
+      "title": "Amazon 推出 1.1 兆參數開放權重模型 Ergo，鎖定軟體開發及 AI 代理人",
+      "summary": "iThome 12 月 2 日報道，Amazon 推出 1.1 兆參數的開放權重模型 Ergo，應用方向包括軟體開發及 AI 代理人。第三方·非公告，細節以原文為準。",
+      "source": "iThome",
+      "date": "2026-12-02",
+      "url": "https://www.ithome.com.tw/news/180937",
+      "tickers": [],
+      "impact": "大型雲端業者再推開放權重模型，市場可能比較其授權條款、部署成本和既有閉源模型的替代關係。",
+      "newbieTake": "可看 Amazon 官方模型卡或新聞室有沒有寫參數、授權與適用場景，再對照這則轉述。"
+    },
+    {
+      "title": "DigiTimes：AMD 稱已取得 2027 年伺服器增長所需記憶體與封裝，但短缺仍可能限制進一步成長",
+      "summary": "電子時報 12 月 2 日公開導言寫，AMD 已取得支持其 2027 年伺服器增長預測所需的記憶體、基板與先進封裝供應，但持續的記憶體短缺仍可能限制伺服器業務進一步成長。其後全文需訂閱，本文只採用公開導言。第三方·非公告。",
+      "source": "DigiTimes",
+      "date": "2026-12-02",
+      "url": "https://www.digitimes.com/news/a20261202VL236/amd-growth-2027-revenue-dram.html",
+      "tickers": [],
+      "impact": "若記憶體供應成為伺服器出貨的約束，市場可能同時關注 GPU 需求與 DRAM／封裝產能，而不是只看處理器訂單。",
+      "newbieTake": "可等待 AMD 自己的業績會或供應鏈說明，核對「已取得供應」和「仍可能被短缺限制」分別指哪一段產能。"
+    },
+    {
+      "title": "T客邦：英國 AI 資料中心擴張引發用地、電力與水源爭議，研究提出五項治理建議",
+      "summary": "T客邦 12 月 3 日報道，英國多地因大型資料中心與電力、噪音、用水及景觀問題出現居民抗議，並引述艾希特大學研究提出的五項政策建議，包括全國策略、公眾參與、資訊透明、能源與水資源一併規劃，以及把資料中心列為獨立基礎設施類別。文中引用的用電、用水與碳排放數字來自該報道所引研究與英國媒體，屬第三方。",
+      "source": "T客邦",
+      "date": "2026-12-03",
+      "url": "https://www.techbang.com/posts/135126-ai-data-center-environmental-impact-solutions",
+      "tickers": [],
+      "impact": "資料中心擴張若在選址與電網接入上遇到地方反對，市場可能把「算力需求」和「能否落地建設」分開看。",
+      "newbieTake": "可把報道裡的用電、用水數字當成引述，下一步是看英國官方或開發商有沒有可核對的規劃文件。"
+    },
+    {
+      "title": "車輛中心 T-City AI 智慧載具研測場域市郊聯網測試區啟用",
+      "summary": "T客邦報道，由經濟部科技專案支持、車輛研究測試中心（ARTC）建置的 T-City，於 12 月 1 日正式啟用市郊聯網測試區，天候環境、高架道路及市郊聯網三大測試場域已全部完成。啟用典禮展示自駕電巴高精度靠站、路口避讓，以及救護車接近時以 C-V2X 請求、預留 5 秒後將紅燈切換為綠燈的號誌優先通行。第三方·非公告。",
+      "source": "T客邦",
+      "date": "2026-12-02",
+      "url": "https://www.techbang.com/posts/135328-artc-t-city-ai-smart-vehicle-testing-ground",
+      "tickers": [],
+      "impact": "公開的是測試場域與演示能力，還不是量產車銷量；市場若關注智慧車與車路協同，下一步仍要看標準與商業落地。",
+      "newbieTake": "可留意車輛中心後續是否公布國際驗證或業者進場測試的正式訊息。"
+    },
+    {
+      "title": "CNBC：NSA 呼籲加快加密升級，稱 AI 發現提高安全風險",
+      "summary": "CNBC 12 月 2 日報道，美國國家安全局呼籲企業加快加密升級，並把近期的 AI 相關發現與後量子密碼遷移連在一起。第三方·非公告。細節以原文為準。",
+      "source": "CNBC Tech",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "tickers": [],
+      "impact": "官方若加速後量子加密時程，雲端與通訊供應商可能面臨更早的升級要求，這是資安合規議題而非短期業績指引。",
+      "newbieTake": "可對照 NSA 原文建議與時間表，看它要求的是立即更換還是分階段遷移。"
+    },
+    {
+      "title": "CNBC：Blanche 稱輝達未因非法晶片銷售受調查，總法律顧問同時在國會作證",
+      "summary": "CNBC 12 月 2 日報道標題寫，司法部副部長 Blanche 表示輝達未因非法晶片銷售受到調查，當時公司總法律顧問正在作證。這是第三方轉述，不是公司 8-K。可與其他媒體所寫「以見證人身份收到傳票」並列閱讀，兩者並非同一句話。",
+      "source": "CNBC Tech",
+      "date": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "市場可能對「是否成為調查對象」特別敏感；媒體用詞若不一致，更需要等正式文件或公司聲明再核對。",
+      "newbieTake": "可把「未受調查」和「被要求提供資料的見證人」當成兩個不同表述，等待可引用的官方紀錄。"
+    },
+    {
+      "title": "富途快訊：英國 11 月純電動車新註冊 55,104 輛，同比升 42.2%；當月新車占比 34.3%",
+      "summary": "富途快訊引述英國汽車行業數據：11 月新增純電動汽車註冊量 55,104 輛，同比增長 42.2%；當月新車註冊量中電動汽車占比達 34.3%，並寫這是 2024 年零排放汽車強制令實施以來的最高水平。原文來源：快訊所引行業數據。第三方·非公告。",
+      "source": "富途快訊",
+      "date": "2026-12-03",
+      "url": "https://news.futunn.com/flash/1006305370/according-to-data-from-the-uk-automotive-industry-55104-new",
+      "tickers": [],
+      "impact": "單一市場的月度註冊量上升，可能被用來觀察歐洲電動車需求，但不能外推到其他地區或個別車廠。",
+      "newbieTake": "可對照英國官方或產業機構的原始月報，確認統計口徑是純電車還是所有電動車。"
+    },
+    {
+      "title": "富途快訊：報道稱 Meta 接近達成兩筆價值均達數百億美元的 AI 晶片租賃",
+      "summary": "富途快訊轉述財聯社：AI 算力需求持續火熱，Meta 據稱接近達成兩筆大單，價值均達數百億美元。Moomoo 另一則亦轉述 Market Chatter，指 Meta 接近向 Google-Blackstone 相關事業租用 AI 晶片。原文來源：財聯社／Market Chatter。第三方·非公告，屬未經公司確認的市場傳聞。",
+      "source": "富途快訊",
+      "date": "2026-12-03",
+      "url": "https://news.futunn.com/post/1006306074/demand-for-ai-computing-power-remains-robust-meta-is-reportedly",
+      "tickers": [],
+      "impact": "若最終落實，市場可能把它視為大型雲端與社群平台繼續鎖定算力的訊號；在公司或供應商公告前，金額與對手方都仍未核實。",
+      "newbieTake": "等待 Meta 或相關供應商的正式說明，再看合約是租賃、雲端承諾還是採購，不要把「據稱接近達成」當成已簽署。"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-03",
+  "stories": [
+    {
+      "id": "macro-etf-wednesday-closes-yields",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：美股週三收市，標普500收 7,401.26 點、約跌 0.04%；道指約升 0.63%；納指約跌 0.45%；十年期美債票面孳息 5.07%；新華社寫恒指跌 0.6%",
+      "summary": "昨日（12月2日，星期三）兩邊市場均已有官方收市。Yahoo Finance 歷史日線顯示，標普500收 7,401.26 點（較周二 7,404.20 點下跌 2.94 點，約 −0.04%）、道指收 51,257.32 點（較周二 50,935.33 點上升 321.99 點，約 +0.63%）、納斯達克綜合指數收 24,689.01 點（較周二 24,800.05 點下跌 111.04 點，約 −0.45%）。持倉 ETF 方面，SPYM 收 86.97 美元（前收 87.00，約 −0.03%），VEU 收 79.36 美元（前收 79.07，約 +0.37%）。研究名單上，輝達收 151.72 美元（約 −3.16%），微軟收 476.54 美元（約 +0.23%）；小米收 24.92 港元（前收 25.66，約 −2.88%），工商銀行 H 股收 7.795 港元（前收 7.80，約 −0.06%）。恒生指數方面，截稿時 Yahoo Finance 的 1 日歷史序列仍未寫入 12 月 2 日柱，最近一筆仍是 12 月 1 日收 22,800.89 點；新華社 12 月 2 日報道恒指跌 137.54 點或 0.6%，收報 22,663.35 點，恒生科技指數跌 46.72 點或 1.3%，收報 3,540.35 點，主板成交 1,915.16 億港元；Yahoo Finance 報價頁標題列亦寫同一收市價 22,663.35 點、跌 137.54 點或 0.60%。未採用期貨或今日盤中報價作為收市。美國財政部每日票面孳息曲線顯示，12 月 2 日十年期為 5.07%（12 月 1 日為 5.06%），兩年期為 4.86%（前值 4.84%），三十年期為 5.42%（前值 5.41%）。聯儲理事會行事曆確認下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要）。金管局每日貨幣統計最新一筆為 12 月 2 日 18:30：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 2.65%（12 月 1 日為 2.74%），香港銀行公會一個月期 HIBOR 定價 3.51423%（12 月 1 日為 3.54857%），開市總結餘 54,114 百萬港元，收市總結餘 54,036 百萬港元，外匯基金票據及債券所付利息或新發行量 −79 百萬港元，當日貼現窗運作及退還均為 0。公開搜尋未見工商銀行在此期間的新港交所公告。今日港股於上午 9:30 開市，美股於今晚開市，截稿時尚未有 12 月 3 日的官方收市。",
+      "whyItMatters": "昨天已經有兩邊完整交易日的官方收市，可以對照周二的數字。指數本身接近持平或只升微幅，並不代表每隻成分股同向：同一天裡道指上升、納指下跌，持倉的 SPYM 幾乎持平，VEU 微升，但小米和輝達都下跌超過 2%。十年期票面孳息只比前一日高 1 個基點，仍在 5% 之上；這是已發行債券定價的參考，不是聯儲已經作出的決定。港元兌換保證和拆息是聯匯制度下可以核對的官方數字。",
+      "whatToWatch": "今日港股、美股的官方收市，以及 12 月 8 至 9 日 FOMC 聲明與經濟預測摘要。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and Active ETF daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-02",
+          "title": "港股2日跌0.6% 收报22663.35点",
+          "url": "https://www.news.cn/20261202/b30e6929832144418bec4840d34ab2a4/c.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-02",
+          "title": "Daily Treasury Par Yield Curve Rates (2026) — 10-year 5.07%",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-02",
+          "title": "Daily Monetary Statistics (as of 18:30, 02/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "The Hong Kong Association of Banks",
+          "date": "2026-12-02",
+          "title": "HKD Interest Settlement Rates as at 11:15 a.m. on 2026-12-2",
+          "url": "https://www.hkab.org.hk/en/rates/hibor"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-03",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "gld-wednesday-gold-rebound",
+      "ticker": "GLD",
+      "title": "黃金（GLD）：週三收 335.41 美元、約升 1.45%；CNBC 寫現貨金午後約升 1.3% 至每盎司 3,651.22 美元——孳息仍在 5% 之上",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）週三收 335.41 美元，較周二 330.62 美元上升 4.79 美元，約 +1.45%。這是 ETF 官方收市價，不是現貨金定盤。CNBC 12 月 2 日報道，截至美東時間下午 1:49，現貨金升 1.3% 至每盎司 3,651.22 美元，12 月交割的美國黃金期貨升 1.4% 至 3,665 美元；並把部分漲勢與當日公布的 ADP 私人企業就業人數低於預期連在一起。這是媒體對盤中現貨／期貨的解釋與午間報價，時間點早於美股收市，亦不是倫敦定盤或 GLD 的官方收市。美國財政部票面孳息曲線上，十年期週三為 5.07%，仍高於 5%。金價與孳息通常反向，但不保證同一天一定如此。",
+      "whyItMatters": "持倉的是跟踪金條的 ETF，不是期貨合約。要把 GLD 的收市價，和媒體所寫的現貨／期貨午間報價分開來看。孳息仍在 5% 之上，黃金沒有利息，兩者可以同時出現漲跌，下一步仍要等官方收市和聯儲自己的聲明，而不是把單日反彈寫成趨勢。",
+      "whatToWatch": "今日 GLD 官方收市，以及 12 月 8 至 9 日 FOMC 聲明。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "SPDR Gold Shares (GLD) historical daily close",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-02",
+          "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook",
+          "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-02",
+          "title": "Daily Treasury Par Yield Curve Rates — 10-year 5.07%",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        }
+      ]
+    },
+    {
+      "id": "1810-hkex-nddr-buyback-dec2",
+      "ticker": "1810.HK",
+      "title": "小米（1810）：週三收 24.92 港元、約跌 2.88%；翌日披露報表：當日在聯交所購回 400 萬股 B 類股份，總代價 99,724,032 港元，擬註銷",
+      "summary": "Yahoo Finance 歷史日線顯示，小米集團（01810）週三收 24.92 港元，較周二 25.66 港元下跌 0.74 港元，約 −2.88%。公司 12 月 2 日向港交所提交的翌日披露報表（購回報告）寫：當日在本交易所購回 4,000,000 股 B 類股份，每股最高購回價 25 港元、最低 24.86 港元，付出的價格總額 99,724,032 港元，全部擬註銷、擬持作庫存股份數目為空。B 部把該筆購回的每股成交量加權平均價寫為 24.93 港元，佔有關事件前已發行股份（不包括庫存股份）0.016%；因尚未註銷，12 月 2 日結束時 B 類已發行股份（不包括庫存股份）仍為 21,321,862,691 股。備註寫，於 12 月 1 日已發行股份數目（不包括庫存股份）為 25,741,060,557 股，包括 4,419,197,866 股 A 類普通股及 21,321,862,691 股 B 類普通股。根據購回授權，決議於 2026 年 6 月 2 日通過，可購回總數為 2,583,952,309 股；截至本次披露，已根據授權購回 166,421,000 股，佔決議通過當日已發行股份（不包括庫存股份）0.64%。表格亦寫，本次購回後再進行任何新股發行或庫存股份再出售或轉讓所適用的暫止期截至 2027 年 1 月 1 日。同一系列披露中，12 月 1 日的翌日披露報表另列當日購回 388,000 股，加權平均價 25.65 港元，擬註銷。收市價與當日購回價格區間接近，但購回本身不是對收市漲跌的官方解釋。",
+      "whyItMatters": "這是港交所指定格式的公司披露，不是券商評論。購回股份在註銷完成前，仍計入已發行股份；真正令股本減少，要等到註銷辦妥。暫止期則提醒：公司剛在場內購回之後，一段時間內通常不能隨即再發新股或再出售庫存股份。把「已買回」和「已註銷」分開看，比較不容易誤會股數。",
+      "whatToWatch": "後續翌日披露報表是否寫這 400 萬股已經註銷，以及暫止期至 2027 年 1 月 1 日屆滿前有沒有新的發行或庫存股安排。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "香港交易所披露易",
+          "date": "2026-12-02",
+          "title": "翌日披露報表（股份購回）— 小米集团（01810）",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201503_c.pdf"
+        },
+        {
+          "category": "company",
+          "publisher": "香港交易所披露易",
+          "date": "2026-12-01",
+          "title": "翌日披露報表（股份購回）— 小米集团（01810）12月1日",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102965_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "Xiaomi (1810.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-wednesday-close-no-new-ir",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）：週三收 139.87 美元、約升 1.72%；今早公開頁未見新的公司 IR 公告",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）週三收 139.87 美元，較周二 137.50 美元上升 2.37 美元，約 +1.72%。同一天納斯達克綜合指數收市約跌 0.45%，兩者方向不同，只是對已發生收市價的描述。今早查閱 SpaceX Investor Relations 公開頁，未見較既有 11 月 25 日更新「SpaceX to Invest in the Next Generation of Americans」更新的公司 IR 公告。輝達 12 月 2 日官方網誌在華盛頓特區 GTC 的安全座談上，黃仁勳回顧本週已公布、將前往太空的 Kyber Galaxy 超級電腦，這是重提 12 月 1 日已發布的公司新聞，不是 SpaceX 自身今天的新 IR。分析師目標價、併購傳聞或盤中評述均未採用。",
+      "whyItMatters": "持倉名稱當日收市上升，並不自動等於公司發布了新數字。把價格變動和「有沒有新的公司 IR」分開，比較不容易把舊消息或第三方傳聞當成新公告。",
+      "whatToWatch": "SpaceX IR 或發射／監管的下一次公司更新，以及今日官方收市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "SpaceX (SPCX) historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX Investor Relations",
+          "date": "2026-12-03",
+          "title": "SpaceX Investor Relations (no newer dated update located this morning)",
+          "url": "https://ir.spacex.com/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Blog",
+          "date": "2026-12-02",
+          "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+        }
+      ]
+    },
+    {
+      "id": "msft-quarterly-dividend-098",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT）：週三收 476.54 美元、約升 0.23%；董事會宣布季度股息每股 0.98 美元，2027 年 3 月 11 日派發",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟週三收 476.54 美元，較周二 475.46 美元上升 1.08 美元，約 +0.23%。Microsoft Source 12 月 2 日公司新聞寫：董事會宣布季度股息每股 0.98 美元，將於 2027 年 3 月 11 日派發予 2027 年 2 月 18 日登記在冊的股東，除息日同樣為 2027 年 2 月 18 日。這是公司官方公告，不是業績指引，也沒有在同一則新聞裡公布派息比率或同比增減。Azure 官方網誌同日另寫 Ignite 2026 相關能力，包括 Foundry Local 在 Azure Local 上正式推出，屬公司網誌而非證監會年報數字，此則簡報以派息公告為主。",
+      "whyItMatters": "對新手來說，最容易混淆的是宣布日、除息日、記錄日和派發日：今天只是董事會做出宣布，錢不會在今天入帳。是否有權收取這筆股息，要看除息日／記錄日當時是否持有，而不是只看宣布當日有沒有買入。",
+      "whatToWatch": "除息日與記錄日 2027 年 2 月 18 日，以及派發日 2027 年 3 月 11 日。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "Microsoft Source",
+          "date": "2026-12-02",
+          "title": "Microsoft announces quarterly dividend",
+          "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "Microsoft (MSFT) historical daily close",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    },
+    {
+      "id": "nvda-wednesday-close-gtc-congress",
+      "ticker": "NVDA",
+      "title": "輝達（NVDA）：週三收 151.72 美元、約跌 3.16%；黃仁勳在 GTC 華盛頓特區談代理安全；CNBC 轉述司法部副部長稱公司未因非法晶片銷售受調查——第三方",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達週三收 151.72 美元，較周二 156.67 美元下跌 4.95 美元，約 −3.16%。輝達官方網誌 12 月 2 日寫，創辦人兼執行長黃仁勳在華盛頓特區 GTC 參加名為「Advancing Safety and Security in the Age of Agents」的座談，成員來自輝達、Hugging Face、CrowdStrike、Palantir 及美國國防部；他重申安全與能力不是取捨，並回顧本週已公布、將前往太空、以太陽能供電及輻射器散熱的 Kyber Galaxy 超級電腦。同日另一則官方網誌寫，美國能源部 Genesis Mission 上線一年，Gil 與輝達 Ian Buck 在 GTC 回顧：計畫從行政命令走到數以百計的項目，合作夥伴聯盟 70 家（包括輝達）已承諾 25 億美元的算力、模型使用權及其他資源；Buck 說輝達參與超過 170 個第一階段項目及全部 14 個第二階段重大挑戰，這是建立在 7 月承諾、分五年交付的 10 億美元算力、人力與專業之上。國會問詢方面，黃仁勳已於 12 月 1 日出席眾議院委員會作證，昨日簡報已述及。CNBC 12 月 2 日報道標題寫，司法部副部長 Blanche 表示輝達未因非法晶片銷售受到調查，當時公司總法律顧問正在作證。NBC News（12 月 1 日刊出、12 月 2 日更新）則引述知情人士稱，過去兩至三週司法部向輝達送達傳票，作為一項針對 Megaspeed 可能違反出口管制的調查之見證人，並寫輝達不是該調查對象；輝達發言人向 NBC 表示「We cooperate with all government requests for information。」這兩則都是第三方報道，不是公司 8-K 或新聞室公告，消息來源與措辭並不完全相同，仍屬未由公司文件逐條確認的內容。科技新報轉述中央社／CNBC 寫，黃仁勳在 GTC 講台上自嘲「大概有兩個星期沒見到輝達了」。收市跌幅與上述任何單一報道之間，沒有公司官方的因果說明。",
+      "whyItMatters": "要把公司網誌裡的產品與合作數字，和國會、司法程序的第三方轉述分開。被要求提供資料的見證人，不等於自己就是調查對象；媒體標題也有可能把兩者寫在一起。股價單日下跌，不能單獨用來證明調查結果或產品進度。",
+      "whatToWatch": "公司後續新聞室／證監披露，以及國會相關公開記錄是否有正式文件可核對。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "title": "NVIDIA (NVDA) historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Blog",
+          "date": "2026-12-02",
+          "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.",
+          "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Blog",
+          "date": "2026-12-02",
+          "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-02",
+          "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+        },
+        {
+          "category": "news",
+          "publisher": "NBC News",
+          "date": "2026-12-02",
+          "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed",
+          "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280"
+        },
+        {
+          "category": "news",
+          "publisher": "科技新報",
+          "date": "2026-12-03",
+          "title": "重返 GTC 妙語如珠，黃仁勳自嘲「兩週沒見到輝達」引爆笑聲",
+          "url": "https://technews.tw/2026/12/03/huang-jokes-about-his-ouster-on-stage-from-gtc-dc/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "issuance-moratorium-after-buyback",
+      "title": "購回後暫止期（issuance moratorium after share repurchase）",
+      "titleEn": "Issuance moratorium after share repurchase",
+      "what": "購回後暫止期（issuance moratorium after share repurchase）是香港上市規則裡，和場內股份購回連在一起的一段限制：發行人在購回股份之後的一段時間內，通常不能再發行新股，或再出售、轉讓庫存股份，除非聯交所批准豁免。小米這份翌日披露報表把這段期間稱為「暫止期」，並引用《主板上市規則》第 10.06(3) 條相關註釋。它不是停牌，也不是禁止公司繼續按已有授權買回股份。",
+      "whyItMatters": "新手看購回，通常只會問公司買了多少股、花了多少錢。暫止期提醒另一面：剛在市場買回之後，公司暫時也不能隨便再發新股或把庫存股賣出去。因此，短時間內股本變化的方向，較多是「已買回、待註銷」，而不是「一邊買回、一邊再發新股」。這會影響你對已發行股數的理解，但本身不是買賣訊號。另外，購回股份在註銷完成前，仍計入已發行股份，不要把「已買回」直接當成「股本已經變少」。",
+      "whereToday": "小米（01810）2026 年 12 月 2 日向港交所提交的翌日披露報表寫，公司當日在聯交所購回 4,000,000 股 B 類股份，總代價 99,724,032 港元，擬註銷。同一份表格寫：在該次購回後，再進行任何新股發行或庫存股份再出售或轉讓所適用的暫止期，截至 2027 年 1 月 1 日。這大約對應購回日之後 30 天。因尚未註銷，12 月 2 日結束時 B 類已發行股份（不包括庫存股份）仍為 21,321,862,691 股。小米是今日簡報 Active 觀察名單上的持倉名字。",
+      "watchNext": "可留意後續翌日披露報表有沒有寫這 400 萬股已經註銷，以及暫止期在 2027 年 1 月 1 日屆滿前，公司有沒有新的股份發行或庫存股安排。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42b99f70bc5681d986aac68d31a23219",
+      "relatedTickers": [
+        "1810.HK"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Invest in the Next Generation of Americans",
+        "date": "2026-11-25",
+        "url": "https://ir.spacex.com/update"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表（股份購回）— 於聯交所購回 4,000,000 股 B 類股份",
+        "date": "2026-12-02",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201503_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+        "date": "2026-12-01",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於贖回2021年無固定期限資本債券（第二期）的公告",
+        "date": "2026-11-27",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701221_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-03.mp3",
+  "audioScriptChars": 3439,
+  "audioVoice": "gTTS-zh-TW"
+}
