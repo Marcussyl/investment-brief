@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-04",
+  "stories": [
+    {
+      "id": "macro-etf-thursday-closes-yields",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：美股週四收市，標普500收 7,405.98 點、約升 0.06%；道指約跌 0.20%；納指約升 0.34%；十年期美債票面孳息 5.08%；新華社寫恒指跌 0.56%",
+      "summary": "昨日（12月3日，星期四）兩邊市場均已有官方收市。Yahoo Finance 歷史日線顯示，標普500收 7,405.98 點（較週三 7,401.26 點上升 4.72 點，約 +0.06%）、道指收 51,156.87 點（較週三 51,257.32 點下跌 100.45 點，約 −0.20%）、納斯達克綜合指數收 24,773.02 點（較週三 24,689.01 點上升 84.01 點，約 +0.34%）。持倉 ETF 方面，SPYM 收 87.00 美元（前收 86.97，約 +0.03%），VEU 收 79.62 美元（前收 79.36，約 +0.33%），GLD 收 342.82 美元（前收 335.41，約 +2.21%）。研究及持倉個股方面，微軟收 467.11 美元（約 −1.98%），輝達收 150.57 美元（約 −0.76%），SpaceX 收 138.74 美元（約 −0.81%）；小米收 24.44 港元（前收 24.92，約 −1.93%），工商銀行 H 股收 7.77 港元（前收 7.795，約 −0.32%）。恒生指數方面，截稿時 Yahoo Finance 的 1 日歷史序列仍未寫入 12 月 3 日柱，最近一筆仍是 12 月 2 日收 22,663.35 點；新華社 12 月 3 日報道恒指跌 126.73 點或 0.56%，收報 22,536.62 點，恒生科技指數跌 22.54 點或 0.64%，收報 3,517.81 點，國企指數跌 73.53 點或 0.97%，收報 7,532.38 點，主板成交 1,742.48 億港元；Yahoo Finance 報價頁的即時欄亦寫同一收市價 22,536.62 點（時間戳為香港時間 16:08）。未採用期貨或今日盤中報價作為收市。美國財政部每日票面孳息曲線顯示，12 月 3 日十年期為 5.08%（12 月 2 日為 5.07%），兩年期為 4.86%（與前值相同），三十年期為 5.42%（與前值相同）。聯儲理事會行事曆確認下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要），並列入 12 月 9 日下午 2:30（美東時間）的記者會。金管局每日貨幣統計最新一筆為 12 月 3 日 18:30：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 2.69%（12 月 2 日為 2.65%），香港銀行公會一個月期 HIBOR 定價 3.53000%（12 月 2 日為 3.51423%），開市總結餘與收市總結餘均為 54,036 百萬港元，貨幣市場運作、外匯基金票據及債券所付利息或新發行量、當日貼現窗運作及退還均為 0。微軟週三已宣布季度股息，今早公開搜尋未見週四新的公司 IR 或證監公告；單日收市跌幅不能自動歸因於某一則已公開的舊聞。今日港股於上午 9:30 開市，美股於今晚開市，截稿時尚未有 12 月 4 日的官方收市。",
+      "whyItMatters": "昨天已經有兩邊完整交易日的官方收市，可以對照週三的數字。指數本身接近持平，並不代表每隻成分股同向：同一天裡道指微跌、納指微升，持倉的 SPYM 幾乎持平，VEU 微升，但黃金 ETF 和大部份觀察名單個股的走勢并不相同。十年期票面孳息只比前一日高 1 個基點，仍在 5% 之上；這是已發行債券定價的參考，不是聯儲已經作出的決定。港元兌換保證和拆息是聯匯制度下可以核對的官方數字。",
+      "whatToWatch": "今日港股、美股的官方收市，以及 12 月 8 至 9 日 FOMC 聲明、經濟預測摘要與記者會。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and Active ETF daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-03",
+          "title": "港股3日跌0.56% 收报22536.62点",
+          "url": "https://www.news.cn/gangao/20261203/14db00ea76604a8b8ecf66d66de61045/c.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-03",
+          "title": "Daily Treasury Par Yield Curve Rates (2026) — 10-year 5.08%",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-03",
+          "title": "Daily Monetary Statistics (as of 18:30, 03/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-04",
+          "title": "2026 FOMC Meetings — December 8-9 (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "gld-thursday-gold-rally",
+      "ticker": "GLD",
+      "title": "黃金（GLD）：週四收 342.82 美元、約升 2.21%；路透寫現貨金下午約升 2.6% 至每盎司 3,756 美元——孳息仍在 5% 之上",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）週四收 342.82 美元，較週三 335.41 美元上升 7.41 美元，約 +2.21%。路透社稿件（Investing.com 轉載，12 月 3 日下午 2:07 更新）寫，截至美東時間下午 1:57，現貨金升 2.6% 至每盎司 3,756 美元，為 11 月 18 日以來最高，稍早升幅曾超過 3%；2 月交割的美國黃金期貨結算價升 2.5%，報 3,770.90 美元。現貨盤中報價與 ETF 官方收市不是同一數列，不能互相替換。路透把當日走勢與較弱的就業數據、油價下跌，以及加密貨幣下跌後的避險流向一併討論，這是第三方的解釋，不是黃金 ETF 發行人或財政部、聯儲的官方因果說明。十年期美債票面孳息週四仍為 5.08%，只比前一日高 1 個基點。不把單一交易日的升幅，理解成利率決定已經出爐。",
+      "whyItMatters": "持倉的是黃金 ETF 的收市價，不是現貨或期貨的盤中高位。路透可以用就業、油價或加密貨幣來解釋金價，但那些都不是 GLD 的公司公告，也不是聯儲的決議。孳息仍在 5% 之上，與金價同一天上升，並不互相否定，只是提醒兩者可以同時出現。",
+      "whatToWatch": "今日 GLD 的官方收市，以及 12 月 8 至 9 日 FOMC 聲明與經濟預測摘要。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "SPDR Gold Shares (GLD) historical daily close",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters",
+          "date": "2026-12-03",
+          "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+          "url": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
+        },
+        {
+          "category": "exchange",
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-03",
+          "title": "Daily Treasury Par Yield Curve Rates (2026) — 10-year 5.08%",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        }
+      ]
+    },
+    {
+      "id": "1810-hkex-nddr-buyback-dec3",
+      "ticker": "1810.HK",
+      "title": "小米（1810）：週四收 24.44 港元、約跌 1.93%；翌日披露報表：當日在聯交所購回 400 萬股 B 類股份，總代價 97,995,192 港元，擬註銷",
+      "summary": "Yahoo Finance 歷史日線顯示，小米集團週四收 24.44 港元，較週三 24.92 港元下跌 0.48 港元，約 −1.93%。公司 12 月 3 日向港交所提交的翌日披露報表（股份購回）寫，當日在聯交所購回 4,000,000 股 B 類股份，每股最高購回價 24.58 港元、最低 24.42 港元，付出價格總額 97,995,192 港元；該等股份擬註銷，擬持作庫存股份數目為空白。表格 B 部把該日購回的加權平均價寫為 24.5 港元，並列入「擬註銷但截至期終結存日期尚未註銷」的購回。同一份報表還寫，12 月 3 日因股份計劃向參與人（發行人的董事除外）發行 10,000 股新 B 類股份，每股 2.7 港元；B 類已發行股份（不包括庫存股份）由 12 月 2 日開始時的 21,321,862,691 股，增至 12 月 3 日結束時的 21,321,872,691 股，庫存股份為 0。尚未註銷的購回股份，在註銷完成前仍計入已發行股份。報表寫：在該次購回後，再進行任何新股發行或庫存股份再出售或轉讓所適用的暫止期，截至 2027 年 1 月 2 日。購回授權於 2026 年 6 月 2 日通過，可購回總數 2,583,952,309 股；根據授權已購回 170,421,000 股，佔通過當日已發行股份（不包括庫存股份）的 0.66%。備註寫，於 2026 年 12 月 2 日，已發行股份總數（不包括庫存股份）為 25,741,060,557 股，包括 4,419,197,866 股 A 類及 21,321,862,691 股 B 類。收市價與購回本身沒有公司官方的因果說明。",
+      "whyItMatters": "這是港交所表格裡可以逐項核對的購回與股本變動，不是坊間對股價的解釋。今日又買回 400 萬股，暫止期由昨日報表所寫的 2027 年 1 月 1 日，延至 2027 年 1 月 2 日，對應購回日之後約 30 天。同一天公司也因股份計劃發行了 1 萬股新 B 類股份，數量遠小於購回，但提醒「購回」和「發行」可以出現在同一份翌日披露報表。尚未註銷前，不要把已購回股數直接當成已發行股本已經減少。",
+      "whatToWatch": "後續翌日披露報表有沒有寫這 400 萬股（以及較早前尚未註銷的購回）已經註銷，以及暫止期在 2027 年 1 月 2 日屆滿前有沒有新的股份發行或庫存股安排。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "HKEX",
+          "date": "2026-12-03",
+          "title": "翌日披露報表（股份購回）— 於聯交所購回 4,000,000 股 B 類股份",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301898_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "Xiaomi (1810.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-cfo-wells-fargo-tmt-chorus",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）：週四收 138.74 美元、約跌 0.81%；IR 宣布財務總監 12 月 8 日出席 Wells Fargo TMT 峰會；官網瞄準今日發射 MDA CHORUS",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX 週四收 138.74 美元，較週三 139.87 美元下跌 1.13 美元，約 −0.81%。公司投資者關係頁 12 月 3 日宣布，財務總監 Bret Johnsen 將於 12 月 8 日（星期二）下午 4:30（太平洋時間）參加 Wells Fargo 第 10 屆 TMT 峰會；現場音頻直播及重播將於 https://ir.spacex.com/events 提供。這是行程安排，不是業績或指引公告。公司發射頁寫，正瞄準 12 月 4 日（星期五）從佛羅里達卡納維拉爾角太空軍基地 SLC-40，以 Falcon 9 發射 MDA Space 的 MDA CHORUS 任務，29 分鐘窗口於美東時間上午 7:55 開啟、8:24 結束（香港時間為當日 20:55 至 21:24）；如有需要，12 月 5 日（星期六）有同一時段的備份窗口。同場亦搭載由 ICEYE 安排的 ICEYE-1、ICEYE-2，以及由 SEOPS 安排的 Rose。官網寫，這是支援此次任務的第一級助推器第 15 次飛行，一級分離後計劃在卡納維拉爾角 Landing Zone 40 著陸。截稿時為香港時間上午，尚未進入發射窗口，不能把行程寫成已經升空。公開頁未見與上述峰會或發射頁並行的新一份 8-K。收市跌幅與上述任何一則安排之間，沒有公司官方的因果說明。",
+      "whyItMatters": "對新手來說，要把「已完成的發射或已發布的財務數字」和「即將出席的行業會議、尚未開始的發射窗口」分開。峰會有直播，之後可以聽公司怎麼公開回答，但會議本身不是一份新的業績。發射是否成功，要等窗口過後看公司或官方任務頁的結果，而不是用股價去倒推。",
+      "whatToWatch": "12 月 4 日（若需則 12 月 5 日）MDA CHORUS 窗口過後的官方任務結果，以及 12 月 8 日 TMT 峰會的直播或重播。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "SpaceX (SPCX) historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX Investor Relations",
+          "date": "2026-12-03",
+          "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-12-04",
+          "title": "MDA Space – MDA CHORUS Mission",
+          "url": "https://www.spacex.com/launches/mdachorus"
+        }
+      ]
+    },
+    {
+      "id": "1398-tier2-bond-connect-issued",
+      "ticker": "1398.HK",
+      "title": "工商銀行（01398）：週四收 7.77 港元、約跌 0.32%；港交所公告：2026 年第八期二級資本債券（債券通）發行完畢，規模人民幣 500 億元",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行 H 股週四收 7.77 港元，較週三 7.795 港元下跌 0.025 港元，約 −0.32%；新華社 12 月 3 日港股收市稿亦寫工商銀行跌 0.32%，收報 7.77 港元。公司 12 月 3 日在港交所刊登公告，標題為「關於2026年二級資本債券（第八期）（債券通）發行完畢的公告」。公告寫，經相關監管機構批准，該期債券已於近日在全國銀行間債券市場發行完畢，發行規模為人民幣 500 億元，分為兩個品種：品種一為 10 年期固定利率，在第 5 年末附有條件的發行人贖回權，發行規模人民幣 350 億元，票面利率 1.84%；品種二為 15 年期固定利率，在第 10 年末附有條件的發行人贖回權，發行規模人民幣 150 億元，票面利率 2.05%。募集資金在扣除發行費用後，將依據適用法律和主管部門的批准，補充本行的二級資本。公告日期為中國北京，2026 年 12 月 3 日。這是債務資本工具發行完畢的披露，不是普通股增發，也不是業績。收市價與本次發行之間，沒有公司官方的因果說明。",
+      "whyItMatters": "二級資本債券用來補充銀行的二級資本，和普通股、存款不是同一類東西。債券通是讓境外投資者也可以參與這類在岸銀行間市場發行的安排，所以標題會特別寫「債券通」。票面利率和期限是這次發行的定價結果，不能單憑利率高低判斷 H 股便宜或昂貴。附有條件的發行人贖回權，代表銀行在特定時點可以按條款考慮提前贖回，不是保證一定贖回。",
+      "whatToWatch": "後續港交所公告有沒有新的資本工具發行或贖回安排，以及公司定期報告如何呈列資本充足率。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "HKEX",
+          "date": "2026-12-03",
+          "title": "關於2026年二級資本債券（第八期）（債券通）發行完畢的公告",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301113_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "ICBC (1398.HK) historical daily close",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-03",
+          "title": "港股3日跌0.56% 收报22536.62点",
+          "url": "https://www.news.cn/gangao/20261203/14db00ea76604a8b8ecf66d66de61045/c.html"
+        }
+      ]
+    },
+    {
+      "id": "nvda-thursday-senate-gtc",
+      "ticker": "NVDA",
+      "title": "輝達（NVDA）：週四收 150.57 美元、約跌 0.76%；CNBC 寫黃仁勳出席參議院銀行委員會公開聽證約三個半小時——第三方；公司網誌續報 GTC",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達週四收 150.57 美元，較週三 151.72 美元下跌 1.15 美元，約 −0.76%。CNBC 12 月 3 日現場報道（當日下午 5:13 美東時間更新）寫，執行長黃仁勳當日在參議院銀行委員會接受公開質詢，聽證長約三個半小時，議員追問公司如何防止先進半導體在違反美國出口管制的情況下轉運至中國等問題。CNBC 並寫，這是他 11 月 23 日獲重新委任為執行長後首次公開作證；眾議院議員已於週二閉門詢問近 12 小時，公司總法律顧問週三接受質詢。CNBC 還寫，商務部長 Lutnick 定於 12 月 17 日出席該委員會作證，委員會已授權若其未出席可發出傳票。以上均為第三方報道，不是公司 8-K 或新聞室對聽證結果的逐條確認；報道中有關個人行為的提問與轉述，同樣未經公司文件核對，本簡報不以之為已證實事實。另，輝達新聞室 12 月 1 日（GTC 華盛頓特區）宣布將推出 Nemotron 4 開源模型家族，其中 Nemotron 4 Super 預計 2027 年初亮相，並推出 Model Risk Bench；該基準寫明有微軟及更廣泛生態系的貢獻。公司網誌 12 月 3 日續報 GTC 專題，包括網絡把機櫃連成「一台電腦」，以及資料中心用電可更像調光器、與電網協調。收市跌幅與上述任何一則報道或網誌之間，沒有公司官方的因果說明。",
+      "whyItMatters": "要把公司新聞室裡的產品時程，和國會聽證的第三方轉述分開。公開聽證是可以核對時間、場合和後續證人日程的，但媒體對提問內容、個人事項或調查走向的描述，仍不是已經定案的監管結論。股價單日微跌，不能用來證明聽證結果。",
+      "whatToWatch": "12 月 17 日商務部長是否按 CNBC 所寫出席作證，以及公司後續新聞室或證監披露有沒有正式文件可核對。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-03",
+          "title": "NVIDIA (NVDA) historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-03",
+          "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Newsroom",
+          "date": "2026-12-01",
+          "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "category": "company",
+          "publisher": "NVIDIA Blog",
+          "date": "2026-12-03",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "bond-connect",
+      "title": "債券通（Bond Connect）",
+      "titleEn": "Bond Connect",
+      "what": "債券通（Bond Connect）是一項市場互聯安排，讓符合資格的境外投資者，可以透過香港的基礎設施，參與中國内地銀行間債券市場的發行與交易，而不必自己在内地開立完整的銀行間市場帳戶。工商銀行這次公告把本期二級資本債券標明為「債券通」，意思是這次在全國銀行間債券市場的發行，也開放給這套互聯機制下的境外投資者認購。它不是港交所主板的普通股買賣，也不是股票通。",
+      "whyItMatters": "新手看到「銀行又發債」，容易把它和增發股票混在一起。債券通要分開兩層來看：第一，公司發的是債券，用來補充二級資本，不是發行新的 H 股；第二，加上「債券通」只是說明發行管道允許境外資金參與在岸銀行間市場，並不改變這是債務工具的本質。因此，你在港股報價頁看到的 H 股價格，不會因為標題寫了債券通就自動變成這次債券的價格。",
+      "whereToday": "工商銀行 2026 年 12 月 3 日在港交所刊登「關於2026年二級資本債券（第八期）（債券通）發行完畢的公告」，寫本期債券已在全國銀行間債券市場發行完畢，規模人民幣 500 億元，並分為 10 年期（第 5 年末可贖回）人民幣 350 億元、票面利率 1.84%，以及 15 年期（第 10 年末可贖回）人民幣 150 億元、票面利率 2.05%。工商銀行是今日簡報 Active 觀察名單上的研究名字。",
+      "watchNext": "可留意後續港交所公告有沒有新的資本工具發行或贖回，以及定期報告如何呈列資本充足率。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42c99f70bc568103ab5ac293ea6c3b22",
+      "relatedTickers": [
+        "1398.HK"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+        "date": "2026-12-03",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表（股份購回）— 於聯交所購回 4,000,000 股 B 類股份",
+        "date": "2026-12-03",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301898_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+        "date": "2026-12-01",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於2026年二級資本債券（第八期）（債券通）發行完畢的公告",
+        "date": "2026-12-03",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301113_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-04.mp3",
+  "audioScriptChars": 3495,
+  "audioVoice": "gTTS-zh-TW"
+}
