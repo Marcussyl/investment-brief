@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "id": "macro-etf-friday-closes-yields",
+      "ticker": "SPYM",
+      "title": "宏觀／ETF：美股週五收市，標普500收 7,297.07 點、約跌 1.47%；道指約跌 0.77%；納指約跌 2.37%；十年期美債票面孳息回落至 5.01%；新華社寫恒指跌 1.17%",
+      "summary": "昨日（12月4日，星期五）兩邊市場均已有官方收市，今日星期六休市。Yahoo Finance 歷史日線顯示，標普500收 7,297.07 點（較週四 7,405.98 點下跌 108.91 點，約 −1.47%）、道指收 50,760.79 點（較週四 51,156.87 點下跌 396.08 點，約 −0.77%）、納斯達克綜合指數收 24,186.78 點（較週四 24,773.02 點下跌 586.24 點，約 −2.37%）。持倉 ETF 方面，SPYM 收 85.71 美元（前收 87.00，約 −1.48%），VEU 收 78.85 美元（前收 79.62，約 −0.97%），GLD 收 346.91 美元（前收 342.82，約 +1.19%）。研究及持倉個股方面，微軟收 450.00 美元（約 −3.66%），輝達收 138.81 美元（約 −7.81%），SpaceX 收 132.01 美元（約 −4.85%）；小米收 24.02 港元（前收 24.44，約 −1.72%），工商銀行 H 股收 7.775 港元（前收 7.77，約 +0.06%）。恒生指數方面，截稿時 Yahoo Finance 的 1 日歷史序列仍未寫入 12 月 4 日柱，最近一筆仍是 12 月 3 日收 22,536.62 點；新華社 12 月 4 日報道恒指跌 264.1 點或 1.17%，收報 22,272.52 點，恒生科技指數跌 48.67 點或 1.38%，收報 3,469.14 點，國企指數跌 73.26 點或 0.97%，收報 7,459.12 點，主板成交 2,554.31 億港元。未採用期貨或週末盤後報價作為收市。美國財政部每日票面孳息曲線顯示，12 月 4 日十年期為 5.01%（12 月 3 日為 5.08%），兩年期為 4.79%（12 月 3 日為 4.86%），三十年期為 5.37%（12 月 3 日為 5.42%）。聯儲理事會行事曆確認下次 FOMC 為 12 月 8 至 9 日（附經濟預測摘要）。金管局每日貨幣統計（API，12 月 4 日）顯示：兌換保證仍為 7.75–7.85，基本利率 4.25%，隔夜 HIBOR 2.77%（12 月 3 日為 2.69%），一個月期 HIBOR 定價 3.53%（欄位顯示至兩位小數，12 月 3 日同為 3.53%），開市總結餘與收市總結餘均為 54,036 百萬港元，貨幣市場運作、外匯基金票據及債券所付利息或新發行量、當日貼現窗運作及退還均為 0。今日港股、美股均休市，下一個完整交易日為 12 月 7 日星期一。",
+      "whyItMatters": "星期五已經有兩邊完整交易日的官方收市，適合作為週末對照的基準。指數下跌並不代表每隻成分股或每隻持倉 ETF 同向：同一天裡納指跌幅大於道指，持倉的 SPYM、VEU 下跌，但黃金 ETF 上升；觀察名單裡輝達、微軟、SpaceX 的單日跌幅也明顯大於指數。十年期票面孳息由 5.08% 回落至 5.01%，這是已發行債券定價的參考，不是聯儲已經作出的決定。下週二至週三就是附經濟預測摘要的 FOMC。港元兌換保證和拆息是聯匯制度下可以核對的官方數字。",
+      "whatToWatch": "12 月 7 日港股、美股開市後的官方收市，以及 12 月 8 至 9 日 FOMC 聲明、經濟預測摘要與記者會。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "S&P 500 (^GSPC), Dow (^DJI), Nasdaq Composite (^IXIC) and Active ETF/stock daily closes",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-04",
+          "title": "港股4日跌1.17% 收报22272.52点",
+          "url": "https://www.news.cn/20261204/ad599064d6834b60849020f1c065548a/c.html"
+        },
+        {
+          "category": "exchange",
+          "publisher": "U.S. Department of the Treasury",
+          "date": "2026-12-04",
+          "title": "Daily Treasury Par Yield Curve Rates (2026) — 10-year 5.01%",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-04",
+          "title": "Daily Monetary Statistics (as of 04/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/2026/12/ms-20261204/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-05",
+          "title": "Meeting calendars and information — December 8-9, 2026 FOMC (Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "nvda-nt10q-form-12b-25",
+      "ticker": "NVDA",
+      "title": "NVIDIA：向證監會提交 NT 10-Q（Form 12b-25），指未能按原到期日提交截至 2026 年 10 月 25 日季度的 10-Q，並披露財務報告內部控制存在重大缺陷",
+      "summary": "NVIDIA 於 2026 年 12 月 4 日向美國證監會提交表格 NT 10-Q（即 Form 12b-25「遲到申報通知」），受理時間為美東時間 16:45:13。文件寫明，公司未能在原定到期日、在不造成不合理努力或開支的情況下，提交截至 2026 年 10 月 25 日季度的 Form 10-Q。董事會在 11 月 8 日、於媒體報道之後，就總裁兼行政總裁黃仁勳與 Megaspeed International Pte. Ltd. 一名前行政人員的關係，以及該關係是否違反美國法律或公司政策（包括行為守則及利益衝突政策）展開獨立調查；獨立董事已聘請外部律師，調查仍在進行。調查亦涵蓋黃仁勳與 NVIDIA 僱員關係是否違反公司政策，以及前全球業務營運執行副總裁 Ajay K. Puri 與 Super Micro Computer, Inc. 一名前銷售主管的關係；另外亦正在檢視是否存在出口管制規則違規。公司在上述事項中識別出財務報告內部控制（ICFR）的重大缺陷，包括高級管理層未建立適當的高層基調，以及未按行為守則及利益衝突政策申報關係，因而未能維持有效控制，以及時把相關資訊傳達給負責財務報告及披露的人員，也包括對舉報熱線報告的評估與上報。文件寫明，這些重大缺陷並未導致已發布的歷史合併財務報表出現錯報，但有合理可能令未來年度或中期報表的重大錯報未能被及時防止或發現。經與審計委員會討論後，公司在 12 月 3 日釐定：截至 2026 年 1 月 25 日財政年度 Form 10-K 中管理層對 ICFR 有效性的結論，以及羅兵咸永道就該日 ICFR 有效性的報告，均不應再被依賴；10-K 以及截至 2026 年 4 月 26 日、7 月 26 日季度 10-Q 中有關披露控制及程序有效性的管理層結論，亦不應再被依賴。公司另正重新評估若干在台灣付運的受管制產品是否符合美國法規，以及相關會計、財務報告與控制影響，並因應近期美國國會委員會聽證會重新檢視披露。公司表示打算在規則 12b-25 容許的延期內提交該份 10-Q（季報延期為原到期日後第五個曆日）。文件第 IV 部分把業績比較指向 11 月 17 日已向證監會提供的 Form 8-K 附件。Yahoo Finance 顯示 NVIDIA 週五收 138.81 美元，較前收 150.57 美元下跌 11.76 美元，約 −7.81%。單日收市跌幅是市場報價，文件本身沒有把股價變動寫成結論。",
+      "whyItMatters": "對新手來說，這份文件首先要分開兩件事：公司較早前已在 11 月 17 日用 8-K 公布過該季業績數字；今天遲到的是較完整的季度報告 10-Q，不是說那些業績從來沒有公布過。NT 10-Q 是向證監會說明無法按原到期日提交、並請求規則 12b-25 延期的正式通知。文件同時寫出「重大缺陷」：意思是內部控制存在缺失，有合理可能無法及時防止或發現重大錯報；NVIDIA 亦寫明，已發布的歷史報表並未因此出現錯報，但管理層及核數師先前關於內部控制、披露控制有效性的結論不再被依賴。調查仍在進行，出口管制與台灣付運的重新評估結果也尚未在這份通知裡寫成最終結論。",
+      "whatToWatch": "可留意公司是否在規則 12b-25 的延期內提交 Form 10-Q，以及後續 8-K 或 10-Q 會否更新獨立調查、重大缺陷整改，或受管制產品重新評估的結果。CNBC 另引述委員會消息稱黃仁勳將於 12 月 10 日出席眾議院情報委員會閉門聽證，屬第三方報道，需以委員會或公司後續說明為準。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission / NVIDIA Corporation",
+          "date": "2026-12-04",
+          "title": "Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-04",
+          "title": "EDGAR filing detail 0001045810-26-000095 (accepted 2026-12-04 16:45:13 ET)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "NVIDIA Corporation (NVDA) daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "msft-openai-wsj-thirdparty",
+      "ticker": "MSFT",
+      "title": "微軟：週五收 450.00 美元、約跌 3.66%；華爾街日報報道 OpenAI 11 月底年化收入約 500 億美元、未達內部季度目標（第三方·非公告）",
+      "summary": "Yahoo Finance 顯示微軟週五收 450.00 美元，較前收 467.11 美元下跌 17.11 美元，約 −3.66%。截稿時未見微軟投資者關係就週五股價或 OpenAI 收入另發公司公告。TechCrunch 12 月 4 日引述《華爾街日報》消息人士報道，OpenAI 截至 11 月底的年化收入約 500 億美元，與兩個月前大致持平，低於該季度的內部預測；TechCrunch 寫公司當時未即時回應置評請求。CNBC 同日亦有報道指《華爾街日報》寫 OpenAI 第四季內部收入目標落後，並以此討論芯片及所謂新雲股份的波動。上述收入數字來自第三方報道，並非 OpenAI 或微軟的公司申報，亦未經兩家公司在公開文件中確認，應標為「第三方·非公告／未核實公司數字」。單日收市跌幅是市場報價，不能自動等同已核實的公司業績修正。",
+      "whyItMatters": "微軟是 OpenAI 的重要商業夥伴，也是今日簡報 Active 觀察名單上的研究名字，所以市場會把有關 OpenAI 增長節奏的報道，當作可能影響雲端與人工智能叙事的消息來討論。對新手來說，重點是來源層級：這不是微軟 10-Q 或新聞稿裡的已審計數字，而是報紙引述消息人士的內部目標對照。年化收入也只是把某一時點的收入節奏換算成年率，並不等於該日已經入賬了 500 億美元的全年業績。",
+      "whatToWatch": "可留意微軟或 OpenAI 後續是否在公開文件、業績會或官方聲明中回應相關報道，以及微軟下一份定期報告如何呈列智能雲與人工智能相關進展。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Microsoft Corporation (MSFT) daily close",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "TechCrunch",
+          "date": "2026-12-04",
+          "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        }
+      ]
+    },
+    {
+      "id": "spcx-friday-close",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：週五收 132.01 美元，約跌 4.85%；今早未見新的公司 IR 公告解釋當日收市",
+      "summary": "Yahoo Finance 顯示 SpaceX（NASDAQ: SPCX）週五收 132.01 美元，較前收 138.74 美元下跌 6.73 美元，約 −4.85%。該股與標普500、納指同日下跌，但單日跌幅大於上述指數。今早公開搜尋未見 SpaceX 投資者關係就 12 月 4 日收市另發業績、指引或業務更新；最近一份仍可核對的公司更新，是 12 月 3 日宣布將參加 Wells Fargo 第 10 屆 TMT 峰會。單日收市不應自動歸因於某一則未核實的傳聞，亦未採用週末盤後報價作為官方收市。",
+      "whyItMatters": "SpaceX 是觀察名單上的持倉名字，權重高於研究股。週末沒有新的官方收市，星期五的收市價會是下星期一開市前最完整的交易日基準。沒有公司公告時，價格波動本身只說明市場成交結果，不能當成已核實的業務消息。",
+      "whatToWatch": "可留意 12 月 7 日開市後的官方收市，以及公司 IR 是否就峰會或後續業務更新刊發新公告。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Space Exploration Technologies Corp. (SPCX) daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX Investor Relations",
+          "date": "2026-12-03",
+          "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-friday-close",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：週五收 24.02 港元，約跌 1.72%；今早未見 12 月 4 日新的翌日披露報表，最近一份購回仍是 12 月 3 日公告",
+      "summary": "Yahoo Finance 顯示小米（HKEX: 1810）週五收 24.02 港元，較前收 24.44 港元下跌 0.42 港元，約 −1.72%。新華社報道恒指同日跌 1.17%、恒生科技指數跌 1.38%，小米當日收市跌幅略大於恒指。今早公開搜尋未見公司就 12 月 4 日交易日提交新的翌日披露報表；最近一份可核對的購回文件，仍是 12 月 3 日在港交所提交的翌日披露報表：於聯交所以每股 24.42 至 24.58 港元購回 4,000,000 股 B 類股份，合計支付 97,995,192 港元，作註銷用途。該份購回發生在 12 月 3 日，已在昨日簡報列為當時的最新公告，並非今日新印的文件。",
+      "whyItMatters": "小米是持倉名字。週末港股休市，星期五收市是下星期一開市前的官方基準。把指數收市、個股收市和公司公告分開看：指數下跌只說明大市成交，購回細節要以港交所文件為準，而且 12 月 3 日的購回不應被寫成 12 月 4 日的新事件。",
+      "whatToWatch": "可留意 12 月 7 日開市後是否出現新的翌日披露報表，以及官方收市。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Xiaomi Corporation (1810.HK) daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEX / Xiaomi Corporation",
+          "date": "2026-12-03",
+          "title": "Next Day Disclosure Return — repurchase of 4,000,000 Class B shares on the Exchange",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301897.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-04",
+          "title": "港股4日跌1.17% 收报22272.52点",
+          "url": "https://www.news.cn/20261204/ad599064d6834b60849020f1c065548a/c.html"
+        }
+      ]
+    },
+    {
+      "id": "icbc-friday-close",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：週五 H 股收 7.775 港元，約升 0.06%；新華社寫收報 7.78 港元、升 0.06%",
+      "summary": "Yahoo Finance 顯示工商銀行 H 股（HKEX: 1398）週五收 7.775 港元，較前收 7.77 港元上升 0.005 港元，約 +0.06%。新華社 12 月 4 日報道中資金融股時，寫工商銀行升 0.06%，收報 7.78 港元，與 Yahoo 歷史日線的四位小數收市相容（四捨五入至兩位小數）。同日恒指跌 1.17%、國企指數跌 0.97%，工商銀行 H 股接近持平。前一日（12 月 3 日）公司已在港交所刊登「關於2026年二級資本債券（第八期）（債券通）發行完畢的公告」；今早未把該則已見報的發行完畢公告當成今日新印的主軸。",
+      "whyItMatters": "工商銀行是研究名字，不是已確認持倉。把個股收市和指數收市分開看，有助理解同一日裡金融股與大市不必同向。債券通發行完畢已在昨日簡報說明，週末沒有新的官方收市，星期五數字是下週開市前的基準。",
+      "whatToWatch": "可留意 12 月 7 日的官方收市，以及港交所是否出現新的資本工具或定期報告公告。唔構成買賣建議。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Industrial and Commercial Bank of China Limited (1398.HK) daily close",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社",
+          "date": "2026-12-04",
+          "title": "港股4日跌1.17% 收报22272.52点",
+          "url": "https://www.news.cn/20261204/ad599064d6834b60849020f1c065548a/c.html"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEX / Industrial and Commercial Bank of China Limited",
+          "date": "2026-12-03",
+          "title": "關於2026年二級資本債券（第八期）（債券通）發行完畢的公告",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301113_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nt-10q-form-12b-25",
+      "title": "遲到申報通知（NT 10-Q／Form 12b-25）",
+      "titleEn": "Notification of Late Filing (NT 10-Q / Form 12b-25)",
+      "what": "遲到申報通知（Notification of Late Filing）是美國上市公司向證券交易委員會提交的表格 Form 12b-25。若無法按原定到期日提交的是季度報告 Form 10-Q，文件標題會顯示為 NT 10-Q。它主要用來說明遲到原因，並在符合規則 12b-25 的條件下，為季報爭取原到期日後第五個曆日的延期，而不是一份完整的季度財務報告本身。",
+      "whyItMatters": "新手在新聞標題看到「遲交 10-Q」，容易以為公司從來沒公布過該季業績，或以為數字已被全部推翻。其實許多公司會先用 8-K 公布業績摘要，10-Q 才是較完整的季度報告；NT 10-Q 只是遲到通知。讀這類文件時，要另外看公司有沒有同時寫出內部控制重大缺陷、哪些先前結論不再被依賴，以及調查或重估是否仍未完成。它不是買賣建議，也不是監管機構已經對事件作出裁決。",
+      "whereToday": "NVIDIA 在 2026 年 12 月 4 日提交 NT 10-Q，說明未能按原到期日提交截至 10 月 25 日季度的 Form 10-Q，並披露財務報告內部控制存在重大缺陷、相關管理層及核數師結論不再被依賴，同時表示打算在規則 12b-25 容許的延期內提交 10-Q。NVIDIA 是今日簡報 Active 觀察名單上的研究名字。",
+      "watchNext": "可留意公司是否在延期內提交 Form 10-Q，以及後續文件如何更新調查與內部控制整改。唔構成買賣建議。",
+      "notionUrl": "https://app.notion.com/p/42d99f70bc568163823bcf3f656d7030",
+      "relatedTickers": [
+        "NVDA"
+      ]
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+        "date": "2026-12-03",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表（股份購回）— 於聯交所購回 4,000,000 股 B 類股份",
+        "date": "2026-12-03",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301897.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於2026年二級資本債券（第八期）（債券通）發行完畢的公告",
+        "date": "2026-12-03",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301113_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-05.mp3",
+  "audioScriptChars": 3407,
+  "audioVoice": "gTTS-zh-TW"
+}

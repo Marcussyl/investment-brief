@@ -1,174 +1,220 @@
 {
-  "updated": "2026-12-04T08:35:00+08:00",
-  "itemCount": 16,
+  "updated": "2026-12-05",
+  "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
   "items": [
     {
-      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
-      "summary": "科技新報轉述日經新聞：瑞薩電子傳出將收購鴻海轉投資夏普的龜山第 2 液晶工廠，收購額預估約 700 億日圓，計劃改為半導體前段工廠，生產 AI 伺服器周邊用的電源管理 IC 及記憶體相關半導體，中長期亦考慮實體 AI 及電動車用半導體。第三方·非公告。",
-      "source": "科技新報",
+      "title": "NVIDIA 向證監會提交 NT 10-Q，指未能按原到期日提交截至 10 月 25 日季度的 10-Q，並披露內部控制重大缺陷",
+      "summary": "CNBC 報道，NVIDIA 在提交予美國證監會的文件中表明，無法按時提交該季度 Form 10-Q。公司在 NT 10-Q 中披露財務報告內部控制存在重大缺陷，獨立調查仍在進行，並表示打算在規則 12b-25 容許的延期內提交 10-Q。第三方報道，完整內容以公司向證監會提交的原文為準。",
+      "source": "CNBC",
       "date": "2026-12-04",
-      "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/",
-      "tickers": [],
-      "impact": "若報道屬實，市場可能更關注部分 fab-lite 業者是否因先進製程代工產能被高毛利訂單佔用，而改為回購或自建成熟製程產能，而不是只看單一 AI GPU 供應商。金額與用途仍待公司正式確認。",
-      "newbieTake": "可把「日經報道的收購方針」和「瑞薩或夏普有沒有自己發公告」分開記，不要把轉述的估價當成已經完成的交易。"
-    },
-    {
-      "title": "imec、Great Sky 合作開發超導 AI 晶片",
-      "summary": "科技新報報道，深度科技 AI 硬體新創 Great Sky 宣布與半導體研究中心 imec 結盟，整合超導電路與商用 CMOS 技術，合作開發超導 AI 晶片。第三方·非公告，細節以公司後續說明為準。",
-      "source": "科技新報",
-      "date": "2026-12-04",
-      "url": "https://technews.tw/2026/12/04/great-sky-imec-superconducting-ai-chips/",
-      "tickers": [],
-      "impact": "市場可能把這類合作視為長期的另類算力路徑，與現有 GPU 產線並不是同一階段的量產消息。目前仍屬研發合作層級。",
-      "newbieTake": "可留意後續有沒有可驗證的原型、製程節點或量產時程，而不是只看「AI 晶片」這個標題。"
-    },
-    {
-      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺",
-      "summary": "科技新報寫，隨 AI 晶片與 HBM 整合需求上升，台積電正推進由圓形晶圓基板走向方形面板的 CoPoS（Chip on Panel on Substrate）封裝；文中引述富士軟片電子材料在新竹新廠的技術說明，包括狹縫式塗佈、低溫固化與乾膜聚醯亞胺。第三方·非公告。",
-      "source": "科技新報",
-      "date": "2026-12-04",
-      "url": "https://finance.technews.tw/2026/12/04/tsmc-copos-packaging-trends/",
-      "tickers": [],
-      "impact": "若面板級封裝進入驗證與量產，市場可能更關注材料、塗佈、壓合與檢測設備的導入進度，而不只是 CoWoS 既有產能數字。文中提到的台系設備商機會仍屬供應鏈推演，不是已公布訂單。",
-      "newbieTake": "可把 CoPoS 記成「用方形面板做先進封裝」的下一階段方向，並對照台積電後續是否自己說明量產時程。"
-    },
-    {
-      "title": "行政院核定龍潭科學園區三期，目標 2028 年底取得用地",
-      "summary": "科技新報報道，行政院已正式核定龍潭科學園區擴建計畫（龍科三期），新竹科學園區管理局表示將在園區東側約 104.65 公頃土地擴建，並以 2028 年底陸續取得用地為目標，預估終期每年可創造 5,500 億元營業額、帶動約 4,500 個就業機會。文中指計畫也將為台積電及其他半導體業者提供新用地。第三方轉述官方計畫，並非台積電廠房動工公告。",
-      "source": "科技新報",
-      "date": "2026-12-03",
-      "url": "https://technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
-      "tickers": [],
-      "impact": "用地核定只是擴廠長周期的前段；市場若關注先進製程產能，仍要看土地取得、環評、水電和實際建廠進度，而不是把預估營業額當成已實現營收。",
-      "newbieTake": "可把 2028 年底取得用地記成官方目標時點，之後對照有沒有實際取得土地或廠商進駐的後續公告。"
-    },
-    {
-      "title": "報道：特斯拉傳因記憶體頻寬問題取消車用 AI4.5 晶片",
-      "summary": "科技新報轉述《The Information》：特斯拉在開發車用 AI4.5 晶片時遇到記憶體頻寬問題，馬斯克已決定放棄該晶片，並考慮把原為機器人與資料中心設計的 AI5、AI6 改用於車輛；文中亦引述馬斯克 11 月曾稱已將 AI4.5 記憶體由 32GB 減為 24GB。報道寫特斯拉尚未決定最終方案，非上班時間未能即時回應置評。第三方·非公告。",
-      "source": "科技新報",
-      "date": "2026-12-03",
-      "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/",
-      "tickers": [],
-      "impact": "若報道屬實，市場可能把汽車 AI 晶片進度與記憶體頻寬、成本限制連在一起看，但這仍不是公司已發布的產品時程變更。特斯拉並非今日 Active 觀察名單名字。",
-      "newbieTake": "可等待特斯拉後續正式說明車輛會用哪一代晶片，不要把轉述的「可能改用 AI5／AI6」當成已經量產的規格。"
-    },
-    {
-      "title": "T客邦：Google 推出 Gemini 4 Live 與即時翻譯雙模型，將用於即將發布的智慧眼鏡",
-      "summary": "T客邦報道，Google 推出 Gemini 4 Live 與即時翻譯雙模型，稱語音延遲大幅縮短，並將搭載於即將發布的智慧眼鏡。第三方·非公告，細節以 Google 官方說明為準。",
-      "source": "T客邦",
-      "date": "2026-12-03",
-      "url": "https://www.techbang.com/posts/135340-google-gemini-4-live-and-translate-announcement",
-      "tickers": [],
-      "impact": "市場可能關注語音代理人與終端裝置能否縮短延遲，但「即將發布」並不等於已經上市或已經貢獻營收。",
-      "newbieTake": "可對照 Google 官方產品頁或發表會，確認型號、地區與推出時間，而不是只看轉述標題。"
-    },
-    {
-      "title": "T客邦：豐田、本田等 7 大日系車廠擬明年起統一部分零件規格",
-      "summary": "T客邦報道，豐田、本田等 7 大日系車廠將聯手，擬於明年起統一部分零件規格，以應對中國電動車競爭。第三方·非公告，實際範圍與生效時間仍待車廠正式說明。",
-      "source": "T客邦",
-      "date": "2026-12-04",
-      "url": "https://www.techbang.com/posts/135094-japan-carmakers-unify-parts-standards-vs-china",
-      "tickers": [],
-      "impact": "若標準化落實，市場可能討論日系供應鏈的成本與共通化，而不是單一車款的短期銷量。目前仍屬報道中的產業協調，不是已經上路的法規。",
-      "newbieTake": "可留意車廠或業界團體有沒有正式聯合聲明，確認是哪些零件、何時開始實施。"
-    },
-    {
-      "title": "T客邦：OpenAI 擴大開放 Dots 代理，支援 CarPlay 通話與行動版入口",
-      "summary": "T客邦報道，OpenAI 擴大開放 Dots 代理，支援 CarPlay 通話，並新增行動版專屬入口。第三方·非公告，功能範圍以 OpenAI 官方說明為準。",
-      "source": "T客邦",
-      "date": "2026-12-04",
-      "url": "https://www.techbang.com/posts/135360-openai-expands-dots-agent-carplay-mobile",
-      "tickers": [],
-      "impact": "市場可能把代理人從手機延伸到車機，視為使用場景擴張，但這仍屬產品功能報道，不是財報數字。",
-      "newbieTake": "可對照 OpenAI 官方更新，確認地區可用性與需要哪些訂閱或權限。"
-    },
-    {
-      "title": "GitHub Actions 安全新制生效，公開儲存庫高權限 PR 工作流程須明確授權",
-      "summary": "iThome 報道，GitHub 自 12 月 2 日起實施 GitHub Actions 安全新制：在未設定適用事件政策的公開儲存庫中，預設封鎖由 pull_request_target 觸發的工作流程，管理者仍可透過政策明確允許，以降低外部惡意程式碼在高權限環境執行、導致憑證外洩或供應鏈入侵的風險。",
-      "source": "iThome",
-      "date": "2026-12-03",
-      "url": "https://www.ithome.com.tw/news/181006",
-      "tickers": [],
-      "impact": "對使用公開儲存庫自動化建置的團隊，這可能改變既有工作流程是否仍會自動跑；市場若討論軟體供應鏈安全，這是平台規則落地，而不是新的漏洞編號。",
-      "newbieTake": "若你有公開 GitHub 專案，可檢查 Actions 政策與 pull_request_target 工作流程在 12 月 2 日後是否仍按預期執行。"
-    },
-    {
-      "title": "Meta 資安團隊揭露已修補的 iPhone 麥克風權限漏洞 CVE-2026-65339",
-      "summary": "iThome 報道，Meta 所屬 Red Team X 揭露已修補的 iPhone 及 iPad 漏洞 CVE-2026-65339：攻擊者可利用已安裝的 App，在使用者拒絕麥克風權限後仍錄製音訊；漏洞源自 audiomxd 未正確驗證稽核權杖。Apple 已於 8 月 17 日透過 iOS／iPadOS 26.6.1 等更新修補，較舊裝置則於 10 月 26 日以 iOS 18.7.11 等版本修正。研究人員稱安裝更新是唯一解決方案。",
-      "source": "iThome",
-      "date": "2026-12-03",
-      "url": "https://www.ithome.com.tw/news/181007",
-      "tickers": [],
-      "impact": "這是已修補漏洞的技術揭露，不是新的未修復零時差；市場關注點較多在權限模型與系統更新覆蓋，而不是新的攻擊正在大規模發生。文中未寫已確認的在野利用規模。",
-      "newbieTake": "可先核對裝置是否已更新到上述版本；不要把「已修補漏洞被公開細節」理解成現在仍無解。"
-    },
-    {
-      "title": "DigiTimes：日韓電池業者把產能轉向 AI 資料中心備用與高功率電池",
-      "summary": "DigiTimes 報道，隨電動車需求增長放緩、AI 資料中心對備用電源及高功率電池需求上升，Panasonic Energy 以及三星 SDI、LG Energy Solution 正調整或擴充既有電池產線，加強 AI 資料中心相關業務。第三方·非公告。",
-      "source": "DigiTimes",
-      "date": "2026-12-03",
-      "url": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html",
-      "tickers": [],
-      "impact": "市場可能把電池產能從車用轉向資料中心，視為 AI 基建對電力與備援的延伸需求，但各廠實際產能切換幅度仍待公司自己說明。",
-      "newbieTake": "可對照這些電池廠後續法說或新聞稿，有沒有量化的資料中心訂單或產線轉換時程。"
-    },
-    {
-      "title": "DigiTimes：Amazon Leo 加速製造，但仍面對 SpaceX 垂直整合優勢",
-      "summary": "DigiTimes 報道，Amazon Leo 正提升製造規模，但認為 SpaceX 的垂直整合仍是低軌衛星領域難以忽視的優勢。第三方·非公告，並非 SpaceX 公司 IR。",
-      "source": "DigiTimes",
-      "date": "2026-12-03",
-      "url": "https://www.digitimes.com/news/a20261203VL225/amazon-manufacturing-spacex-vertical-integration-leo.html",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
       "tickers": [
-        "SPCX"
+        "NVDA"
       ],
-      "impact": "市場可能把低軌衛星競爭看成製造節奏與垂直整合的對照，但這篇是產業評論，不能當成 SpaceX 或 Amazon 的新一份發射或財報。",
-      "newbieTake": "可把這篇與 SpaceX 自己的發射或 IR 頁分開，只把它當作第三方對競爭格局的描述。"
+      "impact": "市場可能會把遲到的 10-Q 與內部控制披露，一併放進人工智能硬件供應商的治理與合規討論裡，尤其是在調查與重新評估尚未寫成最終結論之前。這並不自動等於已公布的歷史業績數字被推翻。",
+      "newbieTake": "可把公司 NT 10-Q 原文和稍後是否在延期內提交 10-Q 分開看，而不必把標題裡的「遲交」理解成該季業績從未公布。"
     },
     {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "summary": "輝達官方網誌寫，網絡資深副總裁 Gilad Shainer 12 月 3 日在華盛頓特區 GTC 專題中表示，超級智能工廠裡的伺服器、CPU、GPU、LPU、DPU、網卡與交換器，應被視為單一運算單元，網絡則是把它們連成超級電腦的連接組織，並提到公司已發展五套網絡。公司新聞室／網誌。",
+      "title": "CNBC：委員會稱黃仁勳將於 12 月 10 日出席眾議院情報委員會閉門聽證",
+      "summary": "CNBC 報道，美國眾議院情報委員會表示，NVIDIA 行政總裁黃仁勳將於 12 月 10 日出席閉門聽證。該則為第三方新聞，並非公司新聞室公告，細節需以委員會或公司後續說明為準。",
+      "source": "CNBC",
+      "date": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "在公司剛提交遲到申報通知、並寫明會因應國會聽證會重新檢視披露的背景下，市場可能持續關注後續作證日程與官方紀錄，而不是把單一標題當成已完成的調查結論。",
+      "newbieTake": "可留意 12 月 10 日前後委員會或公司有沒有公開說明，並與已提交的 NT 10-Q 內容互相對照。"
+    },
+    {
+      "title": "華爾街日報消息：OpenAI 11 月底年化收入約 500 億美元，低於內部季度目標",
+      "summary": "TechCrunch 引述《華爾街日報》消息人士報道，OpenAI 截至 11 月底的年化收入約 500 億美元，與兩個月前大致持平，並低於該季度內部預測；TechCrunch 寫公司當時未即時回應置評請求。此為第三方報道，並非 OpenAI 或微軟的公司申報。",
+      "source": "TechCrunch",
+      "date": "2026-12-04",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "由於微軟是 OpenAI 的重要商業夥伴，市場可能把有關 OpenAI 增長節奏的未確認報道，放進雲端與人工智能相關股份的風險偏好討論中，但這仍不是已核實的公司數字。",
+      "newbieTake": "可等待微軟或 OpenAI 是否在公開文件或官方聲明中回應，而不要把報紙引述的內部目標當成已申報業績。"
+    },
+    {
+      "title": "台積電亞利桑那州新廠動土，川普出席並稱讚魏哲家",
+      "summary": "科技新報報道，台積電在亞利桑那州為新廠舉行動土典禮，美國總統川普出席並稱讚董事長魏哲家。報道亦寫到蘋果、超微、博通及高通等行政總裁有出席，外界原先預期可能到場的 NVIDIA 行政總裁黃仁勳則未現身。第三方報道。",
+      "source": "科技新報",
+      "date": "2026-12-05",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/",
+      "tickers": [],
+      "impact": "先進製程產能在美國落地的進度，可能被市場用來討論供應鏈地理配置與客戶產能規劃，但不應把典禮出席名單直接等同訂單或出貨數字。",
+      "newbieTake": "可留意台積電後續官方說明如何描述亞利桑那廠區的建設與量產時程，而不是只看典禮現場的政治或業界排場。"
+    },
+    {
+      "title": "記憶體現貨價 3 週跌逾兩成，報道指原廠與模組廠獲利節奏開始分岔",
+      "summary": "科技新報轉述《今周刊》報道，集邦科技指出儲存型快閃記憶體現貨價格在約 3 週內跌逾兩成；同時部分台灣記憶體原廠第三季獲利仍創高，合約價與現貨價的差異成為討論重點。報道引用業者對年底調整庫存的說法。第三方報道。",
+      "source": "科技新報",
+      "date": "2026-12-05",
+      "url": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/",
+      "tickers": [],
+      "impact": "若現貨價與合約價走勢進一步分開，市場可能更留意記憶體供應鏈不同環節的庫存與報價節奏，尤其是與人工智能伺服器相關的需求能否延續。這不是對單一股票的結論。",
+      "newbieTake": "可把現貨價、合約價和公司已公布的月營收或季報分開看，並等待後續原廠或研調機構的更新。"
+    },
+    {
+      "title": "華邦電公布 11 月合併營收 305.20 億元，續創單月新高",
+      "summary": "科技新報報道，華邦電公布 11 月（含新唐科技等子公司）合併營收達新台幣 305.20 億元，月增 3.95%、年增 253.67%，首度跨越 300 億元，並續創單月新高；今年 1 至 11 月合併營收 2,403.08 億元，年增 201.76%。報道並引述董事長對記憶體漲價節奏的看法。",
+      "source": "科技新報",
+      "date": "2026-12-04",
+      "url": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/",
+      "tickers": [],
+      "impact": "單月營收創新高可能被視為記憶體需求仍然暢旺的訊號，但同時也有管理層公開討論漲價是否已接近高位，市場或會把「營收強」和「價格周期位置」放在同一組材料裡觀察。",
+      "newbieTake": "可把月營收數字和後續季報、合約價更新對照，而不要把單月新高自動理解成利潤率會繼續上升。"
+    },
+    {
+      "title": "神盾宣布以換股加現金收購創星電路設計 95% 股權",
+      "summary": "科技新報報道，神盾將以換股加現金方式收購創星電路設計 95% 股權，並以人工智能與智慧記憶體作為交易背景。細節以公司後續正式公告為準，本文為第三方報道。",
+      "source": "科技新報",
+      "date": "2026-12-04",
+      "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
+      "tickers": [],
+      "impact": "若交易完成，市場可能把它看作設計公司靠併購補齊人工智能與記憶體相關能力的例子，但估值、整合進度與財務影響仍要等正式文件。",
+      "newbieTake": "可留意公司向交易所提交的正式公告，核對對價、完成條件與交割時間。"
+    },
+    {
+      "title": "T客邦：台積電推出人工智能設計套件，稱可將 1.4 奈米晶片開發週期縮短三分之一",
+      "summary": "T客邦報道，台積電推出新的人工智能設計套件，首發支援 1.4 奈米製程，並稱可將開發週期縮短三分之一，透過自然語言驅動自動化布局。此為第三方報道，具體功能與時程應以台積電官方說明為準。",
+      "source": "T客邦",
+      "date": "2026-12-05",
+      "url": "https://www.techbang.com/posts/135344-tsmc-ai-design-suite-1-4nm-chips",
+      "tickers": [],
+      "impact": "設計工具若能縮短先進製程開發時間，可能被市場理解為代工廠想綁緊客戶生態系的一步，但實際週期能否達到報道所述，仍要看客戶採用情況。",
+      "newbieTake": "可等待台積電或主要客戶是否在正式場合補充這套設計工具的適用範圍與時程。"
+    },
+    {
+      "title": "T客邦：攻擊活動 TrojanPony 利用 Agent Skills 傳播 MopsStealer 木馬",
+      "summary": "T客邦報道，名為 TrojanPony 的攻擊活動正利用 Agent Skills 擴散，並鎖定開源專案進行供應鏈投毒；攻擊偽裝成熱門 Agent Skills，入侵數百個開源儲存庫，相關木馬甚至被指可繞過 Windows Defender。此為第三方資安報道，嚴重程度與影響範圍應以原研究或廠商諮詢為準。",
+      "source": "T客邦",
+      "date": "2026-12-05",
+      "url": "https://www.techbang.com/posts/135380-trojanpony-attack-targets-ai-agent-skills",
+      "tickers": [],
+      "impact": "隨著開發者更常安裝現成的代理人技能包，供應鏈投毒可能成為人工智能工具鏈的新風險點，企業資安與開源維護者或會提高對第三方技能來源的檢查。",
+      "newbieTake": "可留意後續資安廠商或開源平台有沒有出具技術報告與緩解建議，而不要只根據標題判斷影響範圍。"
+    },
+    {
+      "title": "T客邦：多家科技公司與美方合作，加速導入後量子加密",
+      "summary": "T客邦報道，因應超智慧模型對加密系統的潛在衝擊，Cloudflare、Google、OpenAI、Apple 等公司與美方合作，推動後量子密碼學標準的遷移，以強化數位系統韌性。此為第三方報道。",
+      "source": "T客邦",
+      "date": "2026-12-04",
+      "url": "https://www.techbang.com/posts/135396-us-tech-giants-ai-post-quantum-encryption",
+      "tickers": [],
+      "impact": "後量子加密遷移若加快，可能影響雲端、瀏覽器與企業通訊產品的升級時程，但這仍屬標準與部署議題，不應直接推成特定公司的短期業績結論。",
+      "newbieTake": "可留意各國標準機構或大型雲端業者後續公布的遷移時間表與產品支援說明。"
+    },
+    {
+      "title": "電子時報：川普與多家科技業高管出席台積電亞利桑那擴建典禮",
+      "summary": "電子時報報道，12 月 4 日台積電啟動亞利桑那擴建的下一階段，美國總統川普與多家美國大型芯片設計公司代表出席。報道把典禮解讀為先進芯片製造在美國擴張的象徵性節點。第三方報道。",
+      "source": "電子時報",
+      "date": "2026-12-04",
+      "url": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html",
+      "tickers": [],
+      "impact": "同類典禮報道可能強化「先進製程產能繼續在美國擴張」的叙事，但產能何時真正貢獻出貨，仍要看後續官方建設與量產更新。",
+      "newbieTake": "可把典禮新聞和台積電正式的資本支出或廠區進度說明分開核對。"
+    },
+    {
+      "title": "電子時報：長電科技推出 XDIPE，稱已出貨 3.2T CPO 光學引擎",
+      "summary": "電子時報報道，中國封測廠長電科技（JCET）公布名為 XDIPE 的光電共同封裝平台，並稱已出貨 3.2T CPO 光學引擎，被寫成與台積電 COUPE 路線競爭的封裝方案。第三方報道，出貨與客戶細節應以公司說明為準。",
+      "source": "電子時報",
+      "date": "2026-12-04",
+      "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+      "tickers": [],
+      "impact": "共同封裝光學是人工智能資料中心互連的熱門題材，新平台與出貨聲稱可能被用來討論封測廠的技術競爭，但實際規模與良率仍需更多可核對資料。",
+      "newbieTake": "可留意公司後續是否提供客戶、產能或認證進度等可核對細節。"
+    },
+    {
+      "title": "電子時報：黃仁勳參議院聽證後，NVIDIA 據報要求客戶接受芯片位置軟件與實地庫存檢查",
+      "summary": "電子時報報道，NVIDIA 在行政總裁黃仁勳向美國參議院說明後，正把出口合規檢查延伸到直接客戶以外，並要求伺服器製造商及資料中心營運商接受芯片位置軟件與實地庫存檢查。此為第三方報道，具體要求範圍應以公司或監管文件為準。",
+      "source": "電子時報",
+      "date": "2026-12-04",
+      "url": "https://www.digitimes.com/news/a20261204VL235/nvidia-jensen-huang-policy-chips-software.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "若合規檢查延伸到系統廠與資料中心營運商，市場可能討論出貨流程、交期與客戶摩擦，尤其是在出口管制相關調查仍未結束的時候。",
+      "newbieTake": "可把這則報道和 NVIDIA 在 NT 10-Q 中關於重新評估受管制產品付運的表述對照，並等待公司正式文件確認。"
+    },
+    {
+      "title": "電子時報：美國收緊人工智能芯片管制後，中國雲端業者據報轉向更多在地採購",
+      "summary": "電子時報報道，美國商務部 11 月 16 日有關先進半導體遠端存取的過渡規則實施後，中國雲端服務供應商與人工智能公司正轉向更多在地採購。第三方報道。",
+      "source": "電子時報",
+      "date": "2026-12-04",
+      "url": "https://www.digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-capacity.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "出口管制若改變中國雲端業者的採購路徑，可能影響相關芯片與伺服器供應鏈的地區分布，但轉換速度與替代方案成熟度仍待後續訂單與官方規則來核對。",
+      "newbieTake": "可留意商務部規則的後續說明，以及主要雲端業者是否在公開場合描述採購調整。"
+    },
+    {
+      "title": "電子時報：CoreWeave 據報獲得 34.5 億美元貸款，以 Meta 合約下的芯片作為支持",
+      "summary": "電子時報報道，CoreWeave 據報獲得 34.5 億美元投資級貸款，需求旺盛；報道指該融資部分以 Meta 合約相關的人工智能芯片作為支持。此為第三方報道，條款應以公司或貸款文件為準。",
+      "source": "電子時報",
+      "date": "2026-12-04",
+      "url": "https://www.digitimes.com/news/a20261204VL236/loan-meta-chips-demand-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "以芯片或客戶合約支持的大型貸款，可能被市場用來觀察人工智能基礎設施業者的融資能力，同時也會讓人重新討論債務與資產抵押結構的風險。",
+      "newbieTake": "可等待公司是否發布正式融資公告，核對金額、抵押與用途，而不只看報道標題。"
+    },
+    {
+      "title": "英特爾：9 倍光罩尺寸 EMIB-T 封裝已開始初期生產，並展望超過 40 倍光罩尺寸封裝",
+      "summary": "iThome 報道，英特爾在先進封裝技術說明會上宣布，約 9 倍光罩尺寸的 EMIB-T 封裝已開始初期生產，預計 2027 年擴大生產，未來還將挑戰超過 40 倍光罩尺寸、整合逾 200 個矽橋的超大型封裝。報道引述英特爾對人工智能加速器在記憶體、供電與散熱上的挑戰。",
+      "source": "iThome",
+      "date": "2026-12-04",
+      "url": "https://www.ithome.com.tw/news/181044",
+      "tickers": [],
+      "impact": "封裝尺寸與互連密度的提升，可能被視為人工智能加速器繼續靠系統級封裝擴展效能的線索，真正影響仍取決於客戶產品量產與良率。",
+      "newbieTake": "可留意英特爾後續是否公布客戶產品量產時間，以及同業在共同封裝或矽橋技術上的對照進度。"
+    },
+    {
+      "title": "歐洲資料中心調查：人工智能機房接電平均要等 6.1 年",
+      "summary": "iThome 報道一項歐洲資料中心調查，指人工智能資料中心爭奪電力，接入歐洲電網平均要等待 6.1 年。報道把供電等待時間視為制約新產能的因素之一。",
+      "source": "iThome",
+      "date": "2026-12-04",
+      "url": "https://www.ithome.com.tw/news/181033",
+      "tickers": [],
+      "impact": "若電網接駁時程明顯長於芯片或伺服器交付，市場可能更關注電力與土地，而不只是芯片本身，作為人工智能基礎設施擴張的限制條件。",
+      "newbieTake": "可留意後續官方或行業機構有沒有更新各國電網排隊與批准時程的數據。"
+    },
+    {
+      "title": "Linux 被披露存在近 21 年的 IPv6 防火牆繞過漏洞 CVE-2026-139281",
+      "summary": "iThome 報道，Linux 核心 Netfilter 連線追蹤子系統被揭露重大漏洞 CVE-2026-139281，攻擊者可透過特製 IPv6 封包觸發整數溢位並繞過防火牆規則。報道寫 Red Hat 將其列為重大漏洞、CVSS 為 9.1，Canonical 評估為 6.9，Debian 確認 12 及 13 受影響但尚未公布評分。不同發行版的評分並不一致，不宜只取單一數字。",
+      "source": "iThome",
+      "date": "2026-12-04",
+      "url": "https://www.ithome.com.tw/news/181021",
+      "tickers": [],
+      "impact": "由於影響層面是核心網路過濾，雲端、電信與企業資安團隊可能需要加快核對發行版修補進度；嚴重程度評分的分歧，也說明同一漏洞在不同環境的風險判斷可以不同。",
+      "newbieTake": "可留意所用 Linux 發行版的官方安全公告與修補版本，而不是只看最高的 CVSS 數字。"
+    },
+    {
+      "title": "台灣上市櫃公司資安管控指引大幅修訂，新增代理人式人工智能安全管理",
+      "summary": "iThome 報道，上市櫃公司資安管控指引大幅修訂，新增代理人式人工智能的安全管控要求，並把微分段、零信任及 EDR 等措施納入。此屬監管與治理層面的更新，實施細節以主管機關文本為準。",
+      "source": "iThome",
+      "date": "2026-12-04",
+      "url": "https://www.ithome.com.tw/news/181043",
+      "tickers": [],
+      "impact": "規範若提高人工智能代理人與資安控管的門檻，科技與金融上市公司可能需要增加相關投入與揭露，但這不一定會在短期營收上立即看出變化。",
+      "newbieTake": "可直接閱讀主管機關公布的指引修訂文本，確認適用對象與生效安排。"
+    },
+    {
+      "title": "NVIDIA 新聞室：Gilad Shainer 談如何把一排伺服器連成「一部電腦」",
+      "summary": "NVIDIA 官方博客刊出 Gilad Shainer 在華府 GTC 的訪談，討論網絡如何把一架架伺服器連成可視為一部電腦的系統。此為公司新聞室／博客內容，屬技術說明而非財務公告。",
       "source": "NVIDIA Newsroom",
       "date": "2026-12-03",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "tickers": [
         "NVDA"
       ],
-      "impact": "公司把網絡說成 AI 工廠的關鍵層，市場可能更關注完整機櫃互連，而不只是單顆 GPU。這是會議上的產品敘事，不是一份新的財報。",
-      "newbieTake": "可把「一台電腦」的說法記成公司對網絡角色的定義，之後對照有沒有新的產品或客戶部署公告。"
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA on Data Centers That Work With the Grid",
-      "summary": "輝達官方網誌寫，Warren Barkley 與 Vladimir Troy 12 月 3 日在 GTC 指出，傳統資料中心用電像電燈開關，下一代可更像調光器，在電網吃緊時降低需求、電力較充裕時提高運算，並說明 NVIDIA DSX 如何讓這件事成為可能。公司新聞室／網誌。",
-      "source": "NVIDIA Newsroom",
-      "date": "2026-12-03",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "若資料中心用電需與電網協調，市場可能把電力彈性視為 AI 工廠能否擴建的條件之一。目前仍是公司在論壇上的方案說明，不是電網或監管機構的新規定。",
-      "newbieTake": "可留意後續有沒有實際採用 DSX、與公用事業或園區的可核對案例，而不是只看比喻。"
-    },
-    {
-      "title": "CNBC：美國加強中國遠端使用輝達算力的規則，供應鏈正重新安置產能",
-      "summary": "CNBC 12 月 3 日報道，美國 Restrict 中國公司遠端使用先進輝達算力的規則，正促使買家與雲端業者重新評估客戶與產能安排；文中引述先前消息稱，部分原擬租予中國公司的 GPU 與資料中心產能被重新推向市場。輝達向 CNBC 指向黃仁勳提交參議院的書面證詞，其中寫他相信公司未曾向其認為會把受限晶片轉運至中國的客戶出售受限晶片。第三方·非公告。",
-      "source": "CNBC Tech",
-      "date": "2026-12-03",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "市場可能把合規、客戶盡職調查與出貨延遲，視為近月出口管制討論的延續，而不是單一產品發表。報道中的產能重售來自消息來源，仍待公司或監管文件逐條確認。",
-      "newbieTake": "可把「遠端使用規則」和「實體晶片出口許可」分開看，並對照公司書面證詞與後續正式披露，而不是只看標題。"
-    },
-    {
-      "title": "富途快訊：MiniMax 發布原生多模態模型 M4",
-      "summary": "富途快訊引述 MiniMax 12 月 3 日晚宣布發布 M4，稱其為擁有 2.74 萬億參數、單 Token 激活 660 億參數、支援百萬 Token 上下文的原生多模態模型，並列出國內外 API 報價。原文來源：MiniMax 宣布／快訊轉述。第三方·非公告。",
-      "source": "富途快訊",
-      "date": "2026-12-03",
-      "url": "https://news.futunn.com/flash/1006434769/minimax-releases-its-native-multimodal-model-m4",
-      "tickers": [],
-      "impact": "開源或開放 API 的大型多模態模型可能影響開發者選用哪一家的介面與價格，但參數與報價仍須對照公司自己的技術博客或定價頁。",
-      "newbieTake": "可到 MiniMax 官方說明核對參數、上下文長度與價目，不要只憑快訊裡的數字下結論。"
+      "impact": "公司繼續強調機櫃級網絡與系統整合，可能被用來理解其資料中心產品叙事，但博客訪談本身不含新的財務數字。",
+      "newbieTake": "可把它視為產品與架構說明，並與後續正式財務或產品公告分開看待。"
     }
   ]
 }
