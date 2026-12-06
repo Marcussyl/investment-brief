@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "id": "macro-weekend-quiet-fomc-week",
+      "ticker": "SPYM",
+      "title": "周末休市：美股及港股現金市場星期六、日均休市，最近官方收市仍是週五；本週將舉行聯儲局 12 月 8 至 9 日會議（附 SEP）",
+      "summary": "今日星期日，美國及香港現金市場均休市，持倉 ETF 與個股都沒有新的官方收市價，最近一筆仍是 12 月 4 日（星期五）。Yahoo Finance 歷史日線顯示，標普 500 收 7,297.07 點（較週四 7,405.98 點下跌 108.91 點，約 −1.47%）、道指收 50,760.79 點（較週四 51,156.87 點下跌 396.08 點，約 −0.77%）、納斯達克綜合指數收 24,186.78 點（較週四 24,773.02 點下跌 586.24 點，約 −2.37%）。持倉 ETF 方面，SPYM 收 85.71 美元（前收 87.00，約 −1.48%），VEU 收 78.85 美元（前收 79.62，約 −0.97%），GLD 收 346.91 美元（前收 342.82，約 +1.19%）。恒生指數 Yahoo 日線已寫入週五柱，收 22,272.52 點（前收 22,536.62，約 −1.17%），與昨日簡報引述的新華社週五收市一致。Yahoo 的十年期美債孳息指標（^TNX）週五收 5.022%（前收 5.076%）。未採用期貨或週末場外報價作為收市。金管局每日貨幣統計（2026 年 12 月 4 日 18:30）顯示，收市總結餘 540.36 億港元、基本利率 4.25%、隔夜香港銀行同業拆息 2.77%、香港銀行公會一個月期拆息定價 3.53000%，港匯指數 100.8（升 0.1）；強方／弱方兌換保證仍為 7.75／7.85，當日統計未顯示兌換保證被觸發。金管局同日公布 10 月 26 日外匯基金諮詢委員會貨幣發行委員會會議紀錄（審閱期 6 月 23 日至 10 月 14 日）：期內港元兌美元在 7.8370 至 7.8481 之間上落，兌換保證未觸發，總結餘約穩定在 540 億港元左右。",
+      "whyItMatters": "新手容易把週末新聞或黃金現貨、外匯盤當成「已經收市」。股票及上市 ETF 的官方收市要等星期一開市後才會更新。本週是聯儲局議息週，而且是附帶經濟預測摘要（SEP／點陣圖）的會議，決定及記者會可能影響美債息、金價（GLD）及追蹤美股／海外股票的 ETF（SPYM、VEU），並透過聯繫匯率影響港元拆息。",
+      "whatToWatch": "聯儲局官方日曆列明 12 月 8 至 9 日舉行會議（附 SEP）；12 月新聞行事曆列 9 日東部時間下午 2 時的會議相關發布、下午 2 時 30 分主席記者會，換算香港時間為 12 月 10 日（星期四）上午 3 時及 3 時 30 分。港股將於星期一（12 月 7 日）開市；美國現金市場亦於星期一同日開市。續看金管局下一筆工作日的每日貨幣統計，以及星期一開市後的官方收市，而不是週末場外報價。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Historical daily closes: S&P 500, Dow, Nasdaq, SPYM, VEU, GLD, HSI, ^TNX",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-04",
+          "title": "Daily Monetary Statistics (18:30, 04/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "company",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-04",
+          "title": "Record of Discussion of the Meeting of the Exchange Fund Advisory Committee Currency Board Sub-Committee held on 26 October 2026",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261204-3/"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-06",
+          "title": "FOMC meeting calendars — December 8-9, 2026 (meeting associated with a Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-06",
+          "title": "Federal Reserve Board calendar: December 2026 (FOMC meeting December 8-9; press conference 2:30 p.m. on the 9th)",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ]
+    },
+    {
+      "id": "nvda-10q-still-pending",
+      "ticker": "NVDA",
+      "title": "NVIDIA：週五收 138.81 美元、約跌 7.81%；今早查證監會 EDGAR 仍未見 10-Q，最近一份仍是 12 月 4 日的 NT 10-Q",
+      "summary": "NVIDIA 週五收 138.81 美元（前收 150.57，約 −7.81%）。公司於 12 月 4 日向美國證監會提交 Form 12b-25（NT 10-Q），指未能按原到期日提交截至 2026 年 10 月 25 日季度的 10-Q，並披露財務報告內部控制存在重大缺陷。今早（12 月 6 日）查證監會公司提交紀錄，最近一份仍是該份 NT 10-Q，尚未見到 10-Q 正文。表格第二部分勾選了規則 12b-25，即季度報告將於原到期日後第五個曆日或之前提交；CNBC 12 月 4 日報道引述公司表示，該季度文件應可在星期三前（12 月 9 日）提交（第三方・非公告）。",
+      "whyItMatters": "NT 10-Q 不是 10-Q 本身，只是遲到通知。新手要分清：公司已經公布過的業績稿，與隨後才提交、通常有更多附註及內控陳述的 10-Q，並不是同一份文件。在 10-Q 尚未出現在 EDGAR 之前，不應把延長申請當成已經完成申報。",
+      "whatToWatch": "持續查證監會 EDGAR，看 10-Q 會否在規則 12b-25 的五日寬限內出現。CNBC 另引述眾議院情報委員會主席稱，黃仁勳已同意於 12 月 10 日出席該委員會閉門聽證（第三方・非公告），屬公司新聞室以外的國會行程，須以委員會或公司後續說明為準。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-04",
+          "title": "NVIDIA Corp. Form 12b-25 / NT 10-Q (period ended October 25, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission (EDGAR submissions API)",
+          "date": "2026-12-06",
+          "title": "NVIDIA CORP recent filings — latest remains NT 10-Q filed 2026-12-04",
+          "url": "https://data.sec.gov/submissions/CIK0001045810.json"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief relationship",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+        }
+      ]
+    },
+    {
+      "id": "msft-weekend-quiet",
+      "ticker": "MSFT",
+      "title": "微軟：週五收 450.00 美元、約跌 3.66%；周末未見新的公司 IR 公告",
+      "summary": "微軟週五收 450.00 美元（前收 467.11，約 −3.66%）。今早查 Microsoft Source 新聞室，周末未見新的投資者關係公告；最近一份公司公告仍是 12 月 2 日公布季度股息。週五市場圍繞第三方報道中 OpenAI 收入進度的討論（華爾街日報／CNBC 等，非公司公告），微軟官方並未在周末就該報道發表新的量化說明。",
+      "whyItMatters": "微軟是研究名單，不是已確認持倉。週末沒有新收市，也不宜把第三方對 OpenAI 收入的估計，直接當成微軟自己的業績或指引。雲端及人工智能資本開支的下一筆公司數字，仍要等正式業績或 10-Q／8-K。",
+      "whatToWatch": "星期一美股開市後的官方收市，以及微軟新聞室或證監會是否出現新的 8-K。第三方 OpenAI 收入數字若要核對，應等待 OpenAI 或微軟自己的披露，而不是把報章估計當作已申報數字。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "MSFT historical daily close",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "Microsoft Source",
+          "date": "2026-12-02",
+          "title": "Microsoft announces quarterly dividend",
+          "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "title": "OpenAI trails Q4 revenue target, WSJ reports",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        }
+      ]
+    },
+    {
+      "id": "spcx-weekend-no-ir",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：週五收 132.01 美元，約跌 4.85%；今早未見新的公司 IR 公告解釋當日收市",
+      "summary": "持倉 SpaceX（NASDAQ: SPCX）週五收 132.01 美元（前收 138.74，約 −4.85%）。今早未見新的投資者關係公告解釋該日跌幅；最近一份公司 IR 仍是 12 月 3 日公布將參加 Wells Fargo 第 10 屆 TMT 峰會。周末有第三方網站及發射場直播報道，稱 Ship 43 於 12 月 5 日進行靜態點火測試，並有未獲公司確認的 Flight 16「不早於 12 月 16 日」規劃日期——以上並非 SpaceX 投資者關係公告，屬第三方・非公告，發射窗口亦尚未見官方公布。",
+      "whyItMatters": "SpaceX 是持倉，週末價格不會在交易所更新。把未核實的發射日程或測試細節當成已公告事實，容易誤判「公司已經定了日期」。靜態點火是發射前常見地面測試，本身也不等於已經取得發射許可或公布窗口。",
+      "whatToWatch": "星期一開市後的官方收市，以及 ir.spacex.com 或證監會是否出現新公告。Flight 16 若有官方窗口、載荷或發射場說明，應以公司或美國聯邦航空管理局等官方文件為準，而不是第三方追蹤網站的「不早於」估計。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "SPCX historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX Investor Relations",
+          "date": "2026-12-03",
+          "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Starship Desk",
+          "date": "2026-12-05",
+          "title": "Starship Flight 16: NET 16 Dec 2026 (unconfirmed), B23 + S43 — Ship 43 static fires reported 5 Dec",
+          "url": "https://starshipdesk.com/flights/F16/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-nov-monthly-return",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：週五收 24.02 港元，約跌 1.72%；12 月 4 日提交截至 11 月 30 日的證券變動月報表",
+      "summary": "持倉小米（HKEX: 1810）週五收 24.02 港元（前收 24.44，約 −1.72%）。港股周末休市，今日未見新的翌日披露報表。公司於 12 月 4 日向聯交所提交截至 2026 年 11 月 30 日止的證券變動月報表：已發行 B 類股份（不包括庫存股份）由上月底 21,367,083,129 股減至 21,321,862,691 股，淨減少 45,220,438 股；已發行 A 類股份由 4,429,236,628 股減至 4,419,197,866 股，淨減少 10,038,762 股。月內變動主要包括：行使首次公開發售前僱員股份獎勵計劃購股權發行 3,213,800 股新 B 類股份（所得資金 867,097 美元）；於 11 月 17 日註銷較早前（2026 年 7 月 21 日至 10 月 22 日）在聯交所購回的 58,473,000 股 B 類股份；以及同日按一換一把 10,038,762 股 A 類股份轉換為 B 類，以符合不同投票權比例規定。公司確認截至 11 月底已符合適用公眾持股量要求。此月報表只反映截至 11 月 30 日的結存，並不包括 12 月 1 至 3 日已刊發的翌日披露報表（例如 12 月 3 日購回 4,000,000 股 B 類股份）。",
+      "whyItMatters": "月報表把一個曆月的期權行使、購回註銷及 A／B 類轉換彙總在同一份文件，方便核對「這個月底實際流通了多少股」。它跟翌日披露報表不同：後者是發生變動後下一個交易日披露，前者是月底快照，不會自動包含下一個月頭的購回。",
+      "whatToWatch": "星期一港股開市後，若有新的場內購回，應留意下一份翌日披露報表。把 11 月底月報表的 B 類結存 21,321,862,691 股，與 12 月已刊發的翌日披露報表對讀，即可看到 12 月上旬的後續變動。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "HKEX",
+          "date": "2026-12-04",
+          "title": "股份發行人的證券變動月報表（小米集团，截至 2026 年 11 月 30 日）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401851_c.pdf"
+        },
+        {
+          "category": "exchange",
+          "publisher": "HKEX",
+          "date": "2026-12-03",
+          "title": "翌日披露報表 — 於聯交所購回 4,000,000 股 B 類股份",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301897.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "1810.HK historical daily close",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-nov-monthly-return",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：週五 H 股收 7.775 港元，約升 0.06%；12 月 4 日刊發 11 月證券變動月報表，普通股數目無變動",
+      "summary": "研究名單工商銀行 H 股（HKEX: 01398）週五收 7.775 港元（前收 7.77，約 +0.06%）。公司於 12 月 4 日刊發 2026 年 11 月「每月證券變動確認」：H 股已發行股份（不包括庫存股份）期初及期末均為 86,794,044,550 股；A 股（上交所 601398）已發行股份期初及期末均為 269,612,212,539 股；本月底法定／註冊股本總額為人民幣 471,406,257,089 元。境內優先股「工行優1」「工行優2」數目亦無變動。周末未見更新的公司公告。12 月 3 日已公布的 2026 年二級資本債券（第八期）（債券通）發行完畢，總規模人民幣 500 億元，並非今日新刊發。",
+      "whyItMatters": "對銀行股新手來說，月報表若顯示普通股數目不變，代表該月沒有新的供股、轉換或回購改變股本；這與前一日的二級資本債券發行是兩件不同的事——債券補充的是二級資本，不一定會即時改變普通股數目。",
+      "whatToWatch": "繼續以聯交所及公司網站的公告為準。若有新的資本工具發行、贖回或 A 股定向發行後續文件，會另以公告披露，而不是只出現在月報表的「無變動」一行。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "HKEX",
+          "date": "2026-12-04",
+          "title": "股份發行人證券變動的月報表（工商銀行，2026 年 11 月）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401402_c.pdf"
+        },
+        {
+          "category": "exchange",
+          "publisher": "HKEX",
+          "date": "2026-12-03",
+          "title": "關於2026年二級資本債券（第八期）（債券通）發行完畢的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301113_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "1398.HK historical daily close",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "monthly-return-equity-issuer",
+      "title": "股份發行人的證券變動月報表",
+      "titleEn": "Monthly Return of Equity Issuer",
+      "what": "香港上市發行人須按月向聯交所提交「證券變動月報表」（Monthly Return），彙總截至該曆月底的已發行股份、庫存股份，以及期內購回、註銷、期權行使或股份轉換等變動。它是月底快照，不是每一筆交易日的即時公告。",
+      "whyItMatters": "新手若只看單日的翌日披露報表，未必看得出一個月內「加了多少、註銷了多少、又轉換了多少」。月報表把這些加減一次列明，並要求確認是否仍符合公眾持股量。",
+      "whereToday": "小米於 12 月 4 日提交截至 11 月 30 日的月報表，列明 B 類已發行股份淨減 45,220,438 股、A 類淨減 10,038,762 股；工商銀行同日刊發的 11 月月報表則顯示 H 股及 A 股普通股數目均無變動。",
+      "whatToWatch": "把月底結存與之後的翌日披露報表對讀，即可看到下一個月初的後續購回或發行；不要把月報表當成已經包含了報告期結束之後的交易。",
+      "relatedTickers": [
+        "1810.HK",
+        "1398.HK"
+      ],
+      "notionUrl": "https://app.notion.com/p/42e99f70bc568176869cf06d5113d509"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "SpaceX to Participate in the Wells Fargo 10th Annual TMT Summit",
+        "date": "2026-12-03",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "股份發行人的證券變動月報表（截至 2026 年 11 月 30 日）",
+        "date": "2026-12-04",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401851_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "股份發行人證券變動的月報表（2026 年 11 月）",
+        "date": "2026-12-04",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401402_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-06.mp3",
+  "audioScriptChars": 3455,
+  "audioVoice": "gTTS-zh-TW"
+}
