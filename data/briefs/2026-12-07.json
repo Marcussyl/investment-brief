@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "id": "macro-fomc-week-monday-open",
+      "ticker": "SPYM",
+      "title": "聯儲局本週最後一次議息（8 至 9 日，附 SEP）；最近官方收市仍是週五，港股今日 9:30 開市",
+      "summary": "今日星期一早上，港股尚未開市；美國常規時段仍是星期日晚上。Yahoo Finance 歷史日線顯示，最近一筆官方現金收市仍是 12 月 4 日（星期五）：標普 500 收 7,297.07 點（前收 7,405.98，約 −1.47%）、道指收 50,760.79 點（前收 51,156.87，約 −0.77%）、納斯達克綜合指數收 24,186.78 點（前收 24,773.02，約 −2.37%）。持倉 ETF 方面，SPYM 收 85.71 美元（前收 87.00，約 −1.48%），VEU 收 78.85 美元（前收 79.62，約 −0.97%），GLD 收 346.91 美元（前收 342.82，約 +1.19%）。恒生指數 Yahoo 日線週五收 22,272.52 點（前收 22,536.62，約 −1.17%）。十年期美債孳息指標（^TNX）週五收 5.022%（前收 5.076%）。未採用期貨或隔夜報價作為收市。聯儲局官方月曆列明，FOMC 將於 12 月 8 至 9 日舉行會議，並附經濟預測摘要（SEP）；12 月新聞行事曆列 9 日東部時間下午 2 時的會議相關發布、下午 2 時 30 分主席記者會，換算香港時間為 12 月 10 日上午 3 時及 3 時 30 分。官方理事頁面現把 Kevin Warsh 列為主席。公開市場操作頁列明，現行聯邦基金利率目標區間自 2026 年 9 月 17 日上調 25 個基點後，為 3.75%–4.00%。CNBC 12 月 6 日（美東）期貨稿引述 CME FedWatch，指市場定價本次將加息四分一厘，若落實會把目標區間上調至 4.00%–4.25%；這是第三方對期貨隱含定價的轉述，不是聯儲局已公布的決定。金管局每日貨幣統計最新仍為 12 月 4 日 18:30（週末及今日開市前尚未例行更新）：兌換保證賣出價 7.85、買入價 7.75，基本利率 4.25%，當日隔夜拆息 2.77%，香港銀行公會一個月期拆息定價 3.53000%，收市總結餘 540.36 億港元，港匯指數 100.8（+0.1）；對 12 月 7、8 日的外匯交易預測項均記為 0。",
+      "whyItMatters": "議息週的重點往往不只是「會否加息四分一厘」這一已被期貨定價的決定，還包括聲明措辭、SEP／點陣圖，以及主席記者會對 2027 年路徑的描述，這些可能影響美股指數基金（SPYM）、海外股票基金（VEU）與無息的黃金相關基金（GLD），並透過聯繫匯率成為港元拆息的背景。新手容易把週日期貨當成已經收市；官方收市要等常規時段結束後才會更新。以沿用水平計，金管局基本利率較聯邦基金利率目標區間下限高 50 個基點；若聯儲局把下限上調，市場通常會關注金管局會否按慣例調整基本利率，但這並非已經公布的決定。",
+      "whatToWatch": "12 月 9 日東部時間下午 2 時決議與聲明、2 時 30 分記者會（香港時間 10 日上午 3 時及 3 時 30 分）。續看金管局下一筆工作日的每日貨幣統計，以及今日 9:30 港股開市後的官方收市，而不是週日期貨。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "Historical daily closes: S&P 500, Dow, Nasdaq, SPYM, VEU, GLD, HSI, ^TNX",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-07",
+          "title": "FOMC meeting calendars — December 8-9, 2026 (meeting associated with a Summary of Economic Projections)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-07",
+          "title": "Federal Reserve Board calendar: December 2026 (FOMC meeting December 8-9; press conference 2:30 p.m. on the 9th)",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-07",
+          "title": "Board Members — Kevin Warsh, Chairman",
+          "url": "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-07",
+          "title": "Open market operations — federal funds target range 3.75%–4.00% effective September 17, 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-04",
+          "title": "Daily Monetary Statistics (18:30, 04/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-06",
+          "title": "Stock market futures today live (FedWatch pricing a quarter-point hike)",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "spcx-lockup-dec8",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：招股章程列明，180 日禁售期剩餘股份可於 12 月 8 日起轉讓",
+      "summary": "Space Exploration Technologies Corp.（SPCX）於 2026 年 6 月 11 日刊發的 Form 424B4 招股章程，在「未來可出售股份」時間表寫：12 月 8 日（章程日期後第 180 日），若「額外釋放股份」（Additional Release Shares）已在「首次業績發布日」釋放，則最多約 3.284 億股 A 類普通股可轉讓；若當時並未釋放，則最多約 7.976 億股。兩者都是指仍受該 180 日禁售期約束的剩餘股份。章程另一處就同一 180 日安排寫，在 12 月 8 日或之後，「所有該等股份均可轉讓」（all of the shares may be Transferred）。章程亦列明部分股份另受較 180 日更長的「延長禁售期」約束，例如在公布截至 2026 年 12 月 31 日季度業績後的第二個完整交易日，最多約 3.519 億股（延長禁售期中、不包括馬斯克所持部分的 20%）可轉讓，其後還有 2027 年 3 月 18 日（章程日期後第 280 日）等日期。換言之，12 月 8 日標誌主要 180 日禁售期剩餘股份變得可以轉讓，並不自動等於全部已發行股份都在當日進入市場。本輪未獨立核實「額外釋放股份」是否已在首次業績發布日釋放，故兩個上限不宜任擇其一當成已確定的解禁規模。是否有股東在可轉讓之後實際出售，招股章程並沒有預告。Yahoo 週五收 132.01 美元，約跌 4.85%。",
+      "whyItMatters": "禁售期屆滿只表示相關股份在合約限制上變得可以轉讓，並不等於這些股份一定會被賣出；關係人還可能受到 Rule 144 等轉售規則限制。把「可以賣」和「已經賣」分開，是閱讀這類文件最重要的一步。市場有時會在屆滿前因「可能增加供應」的預期而波動，這種預期本身也不等於已經出現大量賣盤。",
+      "whatToWatch": "12 月 8 日後的實際成交與後續持股披露（如有）；章程列明的延長禁售期後續日期。不要把今日或明日的價格波動，直接理解成已經出現大量賣盤。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-06-11",
+          "title": "Space Exploration Technologies Corp. Form 424B4 — Shares Eligible for Future Sale; lock-up releases on December 8, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "SPCX historical daily close",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        }
+      ]
+    },
+    {
+      "id": "hstech-expansion-effective",
+      "ticker": "1810.HK",
+      "title": "恒生科技指數今起由 30 隻擴至 50 隻成份股；恒指成份股不變",
+      "summary": "恒生指數公司 11 月 20 日公布截至 2026 年 9 月 30 日的季度檢討結果：恒生科技指數成份股由 30 隻增加至 50 隻，新聞稿加入名單列 20 家公司、沒有列剔除；有關變動於 12 月 4 日（星期五）收市後實施，並於 12 月 7 日（星期一）起生效。同一新聞稿寫，恒生指數成份股沒有變動，數目維持 95 隻。新聞稿附件的模擬權重顯示：小米集團（1810）在恒生指數的比重由 3.42% 變為 3.29%；工商銀行（01398，H 股）由 4.18% 變為 4.02%。在恒生科技指數附件，小米的模擬比重由 10.36% 變為 8.00%，註明騰訊控股、小米集團、網易、阿里巴巴和美團之比重被調整至 8% 上限。恒生指數公司 11 月 23 日《指數快訊》寫，變動或帶動被動式追蹤科指的產品調整約 12% 的持倉，並把小米列為擴容後科指首位、模擬權重 10.3%——與新聞稿附件「變動後 8.00%」的口徑不同，宜對讀原文，不宜把單一數字當成今日開市的實際權重。新聞稿又寫，截至 2026 年 9 月底，被動式追蹤恒生指數系列的產品資產管理總值約為 1,055 億美元（此為整個指數系列，不是單指科指）。小米原已是科指成份股，並不在今次 20 隻新加入名單之中。Yahoo 週五：小米收 24.02 港元，約跌 1.72%；工商銀行 H 股收 7.775 港元，約升 0.06%。",
+      "whyItMatters": "指數在星期一生效，意味追蹤恒生科技指數的 ETF 及相關被動資金，可能按新名單及權重調整持倉。這種被動調整不是基金經理對單一公司的看法，也不是對股價的預測。模擬權重是參考值，真正生效日的比重會隨市價變化。要把「恒生指數」（今次成份股不變）和「恒生科技指數」（由 30 隻擴至 50 隻）分開來看。",
+      "whatToWatch": "今日港股 9:30 開市後，追蹤科指的產品如何調整持倉，以及指數公司後續公布的正式權重。不要把模擬權重或「約 12%」的持倉調整估算，理解成對小米或工商銀行股價的預測。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "Hang Seng Indexes Company",
+          "date": "2026-11-20",
+          "title": "恒生指數公司宣佈指數檢討結果（科指 30 改 50，12 月 7 日起生效）",
+          "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_hk/press_releases/content/20261120T174500.pdf"
+        },
+        {
+          "category": "company",
+          "publisher": "Hang Seng Indexes Company",
+          "date": "2026-11-23",
+          "title": "指數快訊：科指變動或帶動被動基金調整約 12% 持倉",
+          "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_hk/index_flash/content/20261123T000000.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "1810.HK and 1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-lin-bin-sale",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：董事林斌 12 月 4 日披露出售 1.52 億股，持股由 8.87% 降至 8.15%",
+      "summary": "香港交易所披露權益 Form 3A（編號 DA20261204E00352）顯示，小米集團董事林斌（Lin Bin）的有關事件日期為 2026 年 12 月 4 日，股票代號 01810。表格寫，其好倉因「完成出售股份」而減少，涉及 152,000,000 股，場外平均代價每股 24.92 港元，代價方式為現金；持有身份為「所控制法團的權益」。好倉在事件前為 1,890,694,472 股（8.87%），事件後為 1,738,694,472 股（8.15%）。表格所列該類已發行股份數目為 21,321,872,691。這是董事持股披露，不是公司本身的購回或業績公告，也不等於公司在市場買回該批股份。",
+      "whyItMatters": "董事減持披露讓新手看到內部人持股變了多少，但單日出售不等於公司基本面已經改變，也不自動是買賣訊號。要與公司自己的購回、翌日披露報表分開來看。",
+      "whatToWatch": "後續是否有更多董事或主要股東披露；公司翌日披露報表中的購回是否繼續。不要把場外平均代價直接當成今日開市價。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "Hong Kong Exchanges and Clearing",
+          "date": "2026-12-04",
+          "title": "Form 3A — Director/Chief Executive Notice, Lin Bin (DA20261204E00352)",
+          "url": "https://di.hkex.com.hk/di/NSForm3A.aspx?fn=DA20261204E00352"
+        }
+      ]
+    },
+    {
+      "id": "nvda-blanche-10q-pending",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：司法部長週日稱目前未掌握犯罪證據，同時指調查仍在進行；今早仍未見 10-Q",
+      "summary": "CNBC 12 月 6 日報道，美國司法部長 Todd Blanche 當日分別接受 CBS《Face the Nation》及 ABC《This Week》訪問。CNBC 引述他指，聯邦執法部門一直在查探受限制的輝達處理器是否可能被轉運至中國；他又說，司法部對「可能違反出口法規」的各類公司有「多項調查」，並指輝達正在配合。稿件引述他說，若發現輝達任何人——不論是行政總裁或較低層級人員——犯罪，將會被起訴，但他和司法部的檢察官目前沒有這樣的資料。在 ABC 節目中，他說對黃仁勳所在公司的調查，並非因為已掌握他們可能已犯的罪行，而是因為「他們是誰，以及他們往來的其他公司」。這是執法部門首長在政論節目上的公開表態，不是起訴書，也不是調查結案聲明。美國證監會公司提交索引（data.sec.gov submissions）顯示，輝達最近一份季報相關文件仍是 12 月 4 日的 Form NT 10-Q／12b-25，本輪未見已提交的 10-Q 正文。Yahoo 週五收 138.81 美元，約跌 7.81%。",
+      "whyItMatters": "把「電視訪問中的現況描述」「公司向證監會提交的遲到通知」和「國會聽證」分開來看會較穩妥。「正在配合調查」不等於有罪或無罪，也不是調查已經結束。一方面目前未掌握犯罪證據，另一方面出口相關調查仍在進行，兩句需要一起讀。",
+      "whatToWatch": "10-Q 是否在規則准許的延期內（原定限期後第 5 個曆日或之前，即 12 月 9 日）出現在證監會系統；後續是否有正式起訴或結案文件，而不是只看訪問片段。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-06",
+          "title": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-04",
+          "title": "NVIDIA submissions index — latest quarterly-related filing remains Form NT 10-Q dated 2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-04",
+          "title": "NVDA historical daily close",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-235-session-starts",
+      "ticker": "SPYM",
+      "title": "納斯達克 23/5 隔夜時段今早 10 時（香港時間）開始；週日期貨不是正式收市",
+      "summary": "納斯達克 Equity Trader Alert #2026-77（2026 年 12 月 4 日）提醒，自 2026 年 12 月 6 日（星期日）起，納斯達克將美股交易擴至一週五日、每日 23 小時：交易於星期日晚上 9 時（美東時間）開始，至星期五晚上 8 時結束，每日晚上 8 時至 9 時暫停一小時。換算香港時間，新時段於星期一上午 10 時開始。CNBC 12 月 6 日（美東）期貨稿寫，標普 500 期貨大致持平，納斯達克 100 期貨升 0.4%，道指期貨升 60 點；同一稿亦提到納斯達克與紐約證交所 Arca 將於星期日晚上 9 時（美東）開始 23/5 交易。持倉名單上在納斯達克上市的股份（例如 SPCX、MSFT、NVDA），以及在紐約證交所 Arca 上市的基金（例如 GLD、SPYM、VEU），理論上可能在新時段出現報價；實際能否下單，取決於券商是否接通該時段，以及該證券是否被納入隔夜交易。隔夜成交價及股指期貨都不是取代常規時段的正式收市價。微軟方面，公司 IR／SEC 列表在 12 月 5 至 7 日未見新的 8-K 或業績公告，最近一份公司相關文件仍是 12 月 1 日的 Form 4。",
+      "whyItMatters": "對香港投資者而言，新時段開始時已是星期一上午，看起來像「日間可交易美股」，但這仍屬於對方市場的隔夜或延長時段，不是港股開市，也不等於正式收市價已經產生。星期日期貨流動性通常較薄，不能等同星期一美東早上的正式開市。",
+      "whatToWatch": "券商是否提供該時段；美國常規時段開市後的官方收市。不要把週日期貨或隔夜成交當成週五收市的更新。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "Nasdaq",
+          "date": "2026-12-04",
+          "title": "Equity Trader Alert #2026-77 — The Nasdaq Stock Market Moves to 23/5 Trading on December 6",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-06",
+          "title": "Stock market futures today live (S&P futures flat; 23/5 at 9 p.m. ET Sunday)",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "index-rebalancing",
+      "title": "指數再平衡",
+      "titleEn": "Index rebalancing",
+      "what": "指數再平衡是指指數編制機構在定期檢討或規則變更之後，增減成份股、或調整各成份股的權重，使指數重新符合編制方法。追蹤該指數的 ETF 及其他被動式產品，通常要按接近新比重的方式調整持倉，這種買賣稱為被動調整。有些指數還設有單一成份股的權重上限。",
+      "whyItMatters": "新手看到「某隻股票被加入指數」或「權重下降」，容易以為那是有人在看好或看淡這家公司。其實被動基金調整持倉，是為了跟上指數規則，不一定代表基金經理對該公司有新的看法，更不是對股價的預測。模擬權重只是參考值，真正生效日的比重會隨市價變化。",
+      "whereToday": "恒生科技指數由 30 隻擴至 50 隻，於今日起生效；恒生指數成份股不變。新聞稿附件的模擬權重顯示，小米在恒指由 3.42% 變為 3.29%、在科指由 10.36% 變為 8.00%（若干成份股被調整至 8% 上限）；11 月 23 日指數快訊另列小米為科指首位、模擬權重 10.3%，與附件口徑不同，宜對讀原文。",
+      "whatToWatch": "今日港股開市後，追蹤恒生科技指數的產品如何調整持倉，以及指數公司後續公布的正式權重。不要把模擬權重或「約 12%」的持倉調整估算，理解成對小米或工商銀行股價的預測。",
+      "relatedTickers": [
+        "1810.HK",
+        "1398.HK"
+      ],
+      "notionUrl": "https://app.notion.com/p/42f99f70bc568141a102f88ca782a544"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 8-K — Master Equipment Lease Agreement with Apollo affiliate (filed December 4, 2026)",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "Form 3A — 董事林斌披露出售 152,000,000 股（事件日期 2026-12-04）",
+        "date": "2026-12-04",
+        "url": "https://di.hkex.com.hk/di/NSForm3A.aspx?fn=DA20261204E00352"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "股份發行人證券變動的月報表（2026 年 11 月）",
+        "date": "2026-12-04",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401402_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-07.mp3",
+  "audioScriptChars": 2955,
+  "audioVoice": "gTTS-zh-TW"
+}
