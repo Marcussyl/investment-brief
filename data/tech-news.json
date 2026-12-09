@@ -1,201 +1,214 @@
 {
- "updated": "2026-12-08",
- "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
- "items": [
-  {
-   "title": "科技新報：輝達、微軟、OpenAI 正籌組聯盟，推動 AI 代理之間的資料互通",
-   "summary": "科技新報引述彭博報道，輝達、微軟與 OpenAI 正籌組新聯盟，聯同生產力工具新創 Notion，致力擴大支援新的與現有標準，讓不同 AI 代理（AI agent）能共享資料及背景資訊；它們已發信邀請其他業者加入。輝達企業生成式 AI 軟體副總裁 Kari Briski 表示，要讓 AI 代理運作，必須有共通的方法判斷哪些內容值得信任。",
-   "source": "科技新報",
-   "date": "2026-12-08",
-   "url": "https://technews.tw/2026/12/08/nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/",
-   "tickers": [
-    "NVDA",
-    "MSFT"
-   ],
-   "impact": "可能／市場關注：若 AI 代理的資料與背景資訊能跨平台互通，企業導入多個 AI 代理的門檻可能降低；這是籌組中的聯盟，尚未公布具體標準或時間表。",
-   "newbieTake": "可留意聯盟其後有沒有公布標準細節、成員名單，以及微軟、輝達有沒有在官方渠道說明參與方式。"
-  },
-  {
-   "title": "科技新報：中國擬將 3D NAND 與 DRAM 設計技術納入出口管制草案，或影響韓廠專利授權布局",
-   "summary": "科技新報報道，中國近期公布出口管制新規草案，擬將 3D NAND 與 DRAM 設計技術納入出口管制範圍，主要鎖定設計知識、技術資料及智慧財產權，而非 NAND 晶片或 SSD 實體產品；草案提出晶圓鍵合技術等三項門檻，符合任一條件即可能納入。報道指，長江存儲傳出與三星、SK 海力士洽談部分專利交叉授權，若新規正式實施，相關技術授權及跨境移轉恐面臨新的合規障礙。",
-   "source": "科技新報",
-   "date": "2026-12-08",
-   "url": "https://finance.technews.tw/2026/12/08/china-plans-to-regulate-core-3d-nand-technology/",
-   "tickers": [],
-   "impact": "可能／市場關注：記憶體技術的跨境授權若受管制，可能影響全球 NAND 技術合作與專利布局；目前仍屬草案階段。",
-   "newbieTake": "可留意草案會否正式定案、過渡措施如何執行，以及三星、SK 海力士或長江存儲有沒有就專利授權作公開說明。"
-  },
-  {
-   "title": "科技新報：韓國 LG 能源解決方案遭網路攻擊，已暫停國內外所有工廠生產",
-   "summary": "科技新報轉述中央社，韓國電池製造商 LG 能源解決方案表示，遭網路攻擊後已暫停國內外所有工廠生產，正全力搶修。路透報道，公司在監管申報中稱前一天清晨偵測到外部網路攻擊，並預防性關閉網路系統；公司稱已取得處理方案並在所有系統部署，但截至當天尚未訂出恢復生產的時間表。",
-   "source": "科技新報",
-   "date": "2026-12-07",
-   "url": "https://finance.technews.tw/2026/12/07/lg-energy-solution-hit-by-cyberattack-halting-global-production/",
-   "tickers": [],
-   "impact": "可能／市場關注：電池廠全面停產若持續，可能影響電動車與儲能客戶的交期；這是資安事件引致的營運中斷，復產時間仍未公布。",
-   "newbieTake": "可留意公司後續有沒有公布復產進度，以及汽車客戶有沒有說明電池供應是否受影響。"
-  },
-  {
-   "title": "T客邦：美光證實已淡出手機 NAND 市場，產能轉向 AI 資料中心",
-   "summary": "T客邦報道，美光執行長 Sanjay Mehrotra 在 UBS 全球科技與人工智慧會議上證實，公司已在 2026 年弱化行動 NAND 業務，目前基本上已淡出手機 NAND 市場，不再向消費類裝置製造商供應手機與平板電腦用快閃記憶體，產能已重新分配給伺服器與資料中心客戶。",
-   "source": "T客邦",
-   "date": "2026-12-07",
-   "url": "https://www.techbang.com/posts/135431-micron-exits-mobile-nand-market-shifts-to-ai",
-   "tickers": [
-    "1810.HK"
-   ],
-   "impact": "可能／市場關注：記憶體產能若持續轉向 AI 與資料中心，手機儲存供應商數量減少，可能加劇消費電子儲存成本壓力；小米總裁盧偉冰同日亦表示記憶體漲價遠未結束。",
-   "newbieTake": "可留意其他 NAND 供應商有沒有調整手機用供給，以及 12 月 10 日小米 18 發布會上有沒有再談到成本或定價。"
-  },
-  {
-   "title": "T客邦：Intel 說明先進封裝優勢，稱 2028 年挑戰 12 倍光罩面積",
-   "summary": "T客邦報道，Intel 在先進封裝技術線上媒體說明會上，由 Intel Foundry 執行副總裁李錫熙與先進封裝副總裁 Mark Gardner 介紹 EMIB、Foveros 等技術及未來路線，包括擴大封裝尺寸、玻璃基板與共同封裝光學（CPO）；文章提到先進封裝可把多顆小晶片整合於單一封裝，突破光罩尺寸限制。",
-   "source": "T客邦",
-   "date": "2026-12-07",
-   "url": "https://www.techbang.com/posts/135410-intel-foundry-advanced-packaging",
-   "tickers": [],
-   "impact": "可能／市場關注：先進封裝被視為 AI 晶片的關鍵環節之一，Intel 說明路線圖可能影響市場對封裝供給來源的討論；路線圖不等於已量產的產能。",
-   "newbieTake": "可留意 Intel 後續有沒有披露封裝客戶與產能進度，以及同業對先進封裝交期的說法。"
-  },
-  {
-   "title": "電子時報：威剛 11 月營收按年升 180.2%，預期 DRAM 供應短缺將持續至 2027 年全年",
-   "summary": "電子時報報道，記憶體模組廠威剛（Adata）2026 年 11 月合併營收為新台幣 156.9 億元（約 4.7639 億美元），按年升 180.2%；標題指威剛預期 DRAM 供應將於 2027 年全年維持短缺，NAND 則於 2027 年第二季恢復。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com/news/a20261207PD237/adata-dram-nand-flash-revenue-2027.html",
-   "tickers": [],
-   "impact": "可能／市場關注：記憶體模組廠的營收與供應展望，常被用來觀察記憶體價格週期；這是單一廠商的看法，不等於整個行業的定論。",
-   "newbieTake": "可對照其他記憶體廠的月營收與展望，把「營收按年大增」與「出貨量」分開看，因為價格上升也會推高營收。"
-  },
-  {
-   "title": "電子時報：SK 海力士加強日本業務、擴大台灣研發，爭取客製化 HBM",
-   "summary": "電子時報報道，隨著大型科技公司尋求為其 AI 晶片度身訂造的高頻寬記憶體（HBM），SK 海力士正加強在日本的業務，並擴大在台灣的研發，以與材料供應商、晶圓代工廠及晶片設計公司更緊密合作。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
-   "tickers": [],
-   "impact": "可能／市場關注：客製化 HBM 若成為趨勢，記憶體廠與晶圓代工、封裝夥伴的合作關係可能更受關注。",
-   "newbieTake": "可留意 SK 海力士後續有沒有公布客製化 HBM 的客戶或量產時間。"
-  },
-  {
-   "title": "電子時報：SK 海力士擬於 2027 年暫停生產 24GB 手機 DRAM",
-   "summary": "電子時報引述韓國《每日經濟新聞》報道，SK 海力士計劃在 2027 年暫停生產 24GB LPDDR5X 手機 DRAM 封裝，原因是零件成本上升，智能手機廠商已放棄推出配備這麼多記憶體的手機計劃。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com/news/a20261207VL224/sk-hynix-2027-production-mobile-dram-shipments.html",
-   "tickers": [
-    "1810.HK"
-   ],
-   "impact": "可能／市場關注：手機記憶體成本上升，可能令品牌調整旗艦機的記憶體配置；對手機廠而言，成本與售價之間的平衡是市場關注點之一。",
-   "newbieTake": "可留意手機品牌新機發布時的記憶體配置與售價，例如 12 月 10 日小米 18 發布會。"
-  },
-  {
-   "title": "電子時報：報道指 Meta 接近落實租用建基於 Google TPU 的算力，並準備與 Google Cloud 簽訂規模相若的協議",
-   "summary": "電子時報報道，Meta 據報接近與 Crux AI 落實一項算力租賃，其基礎設施建基於 Google TPU；Meta 同時準備與 Google Cloud 簽訂一項規模相若的協議。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com/news/a20261207PD229/meta-google-tpu-asic-capacity.html",
-   "tickers": [],
-   "impact": "可能／市場關注：大型雲端客戶若同時租用自研 ASIC 算力，市場可能討論 AI 算力供應來源的多元化；目前仍屬報道中的洽談。",
-   "newbieTake": "可等待相關公司有沒有正式公告，以及協議金額與期限會否被披露。"
-  },
-  {
-   "title": "電子時報：AI 手機遇上記憶體缺貨，2026 年手機全年出貨量預估將跌 15% 至 20%",
-   "summary": "電子時報報道，手機記憶體價格飆漲，業者縮減中低階手機新品及調漲手機售價等結果，已讓 2026 年手機全年出貨量預估出現 15% 至 20% 的跌幅；報道指，考慮到記憶體短缺情況將延續，同時手機更須滿足執行 AI 功能所需，半導體供應鏈已開始研擬提高儲存與運算效率的新晶片架構方案。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777121_NZQ25YWQ1AL4XA2Z78XP5",
-   "tickers": [
-    "1810.HK"
-   ],
-   "impact": "可能／市場關注：記憶體成本上升可能同時影響手機出貨量與售價，對以手機為主要業務之一的小米而言，是市場關注的成本背景。",
-   "newbieTake": "可留意各手機品牌新機的售價與記憶體配置，以及調研機構其後有沒有更新全年出貨預估。"
-  },
-  {
-   "title": "電子時報引述摩根士丹利報告：長鑫存儲 11 月開始量產 HBM3E，初期良率約 40%",
-   "summary": "電子時報引述摩根士丹利報告稱，中國長鑫存儲（CXMT）已於 11 月開始量產 HBM3E，初期良率約 40%，並指這一水平高於三星與 SK 海力士起步時的水平。",
-   "source": "電子時報",
-   "date": "2026-12-07",
-   "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
-   "tickers": [],
-   "impact": "可能／市場關注：若量產進度屬實，中國 AI 記憶體供給的追趕速度可能加快；初期良率與最終可穩定出貨的規模仍可能不同。",
-   "newbieTake": "可對照後續券商或公司對良率與產能的更新，把「開始量產」與「大規模穩定出貨」分開看。"
-  },
-  {
-   "title": "iThome：美國 CISA 警告微軟 Azure API Management 漏洞遭積極利用",
-   "summary": "iThome 報道，美國網路安全與基礎設施安全局（CISA）12 月 4 日發布公告，把 3 個遭積極利用的漏洞加入已知遭利用漏洞名單（KEV），其中 CVE-2026-139934 與微軟雲端 API 管理服務 Azure API Management 有關，要求聯邦民事行政部門在 12 月 7 日前完成修補。微軟同日公告指，攻擊者不需經身分驗證即可向受影響的 APIM Classic 執行個體傳送特製請求、執行未經授權的管理操作，CVSS 嚴重程度 9.8；微軟稱已於 11 月 19 日修復平台問題。",
-   "source": "iThome",
-   "date": "2026-12-07",
-   "url": "https://www.ithome.com.tw/news/181068",
-   "tickers": [
-    "MSFT"
-   ],
-   "impact": "可能／市場關注：雲端 API 管理服務若可被用來接觸機密資訊，企業可能更關注雲端設定與修補進度；平台端修復不等於所有客戶環境已自動安全。",
-   "newbieTake": "使用 Azure API Management Classic 的用戶，可核對微軟通知與 CISA 名單，確認是否已按通知採取行動。"
-  },
-  {
-   "title": "iThome：MCP 參考伺服器修補 32 項漏洞，AI 代理人操作惡意 Git 儲存庫恐執行未授權程式",
-   "summary": "iThome 報道，模型情境協定（MCP）參考伺服器開發團隊發布 2.7.0 版，修補 32 項安全漏洞，包括 5 項重大及 11 項高風險漏洞；其中 Git 伺服器存在 20 項漏洞，涵蓋全部 5 項重大漏洞，攻擊者可能利用遭竄改的 Git 儲存庫組態，在 AI 代理人執行一般 Git 操作時，使伺服器執行未經授權的程式。開發團隊提醒，參考伺服器主要供開發者學習，並非可直接用於正式營運環境的方案。",
-   "source": "iThome",
-   "date": "2026-12-07",
-   "url": "https://www.ithome.com.tw/news/181084",
-   "tickers": [],
-   "impact": "可能／市場關注：AI 代理人連接外部工具的協定若有漏洞，企業可能更關注 AI 代理的權限與工具鏈安全。",
-   "newbieTake": "使用 MCP 相關伺服器的開發者，可按開發團隊的版本說明更新，並留意各元件的修補版本。"
-  },
-  {
-   "title": "iThome：Anthropic 與 OpenAI 證實 AI 找出現行密碼學技術的數學弱點，稱未對公眾構成立即威脅",
-   "summary": "iThome 報道，Anthropic 與 OpenAI 12 月 5 日發布聯合聲明，證實兩家公司分別利用尚未發布的 AI 模型，發現部分用來保護網際網路安全的密碼學技術存在數學上的弱點，但並未影響後量子密碼學標準，也未對公眾構成立即威脅；兩家公司已把自家系統的後量子密碼學遷移時程提前至 2027 年上半年。",
-   "source": "iThome",
-   "date": "2026-12-07",
-   "url": "https://www.ithome.com.tw/news/181051",
-   "tickers": [],
-   "impact": "可能／市場關注：AI 在密碼學研究上的進展，可能加快企業與政府轉向後量子密碼學的步伐；兩家公司強調目前沒有立即威脅。",
-   "newbieTake": "可留意美國國家安全局或 NIST 後續有沒有更新後量子遷移指引，以及雲端業者的遷移時間表。"
-  },
-  {
-   "title": "iThome：Windows 免費工具 Q-Dir 及 DesktopOK 遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
-   "summary": "iThome 報道，Windows 免費工具 Q-Dir 及 DesktopOK 近日傳出遭遇軟體供應鏈攻擊，微軟威脅情報團隊 12 月 2 日公布調查結果，指出攻擊者藉由竄改官方管道提供的安裝檔，散布以 Python 打造的遠端存取木馬 DeviceSync，並在部分受害電腦進一步植入另一種後門程式。微軟觀察到攻擊者特別搜尋 Ollama、vLLM、LangChain 等 AI 相關軟體，但目前僅能確認其試圖盤點，尚無證據顯示 AI 模型或訓練資料遭竊取。",
-   "source": "iThome",
-   "date": "2026-12-07",
-   "url": "https://www.ithome.com.tw/news/181085",
-   "tickers": [],
-   "impact": "可能／市場關注：經官方管道散布的免費工具被竄改，會削弱「從官網下載就安全」的習慣；供應鏈攻擊是資安團隊持續關注的題目。",
-   "newbieTake": "近期若曾安裝相關版本的 Q-Dir 或 DesktopOK，可按微軟或資安業者公布的受影響版本核對。"
-  },
-  {
-   "title": "iThome：Veeam 修補備份軟體 24 個漏洞，包括可能讓遠端攻擊者取得備份管理員權限的重大漏洞",
-   "summary": "iThome 報道，Veeam 於 12 月 3 日修補 Veeam Backup & Replication 共 24 個漏洞，包括 7 個重大漏洞；最嚴重的是 CVE-2026-108144，CVSS 評分 9.5，當 Veeam Backup Enterprise Manager 註冊程序尚未完成時，未經驗證的遠端攻擊者可能取得 Backup Administrator 權限。Veeam 已發布修補版本 13.1.2 及 12.3.2 P4。",
-   "source": "iThome",
-   "date": "2026-12-07",
-   "url": "https://www.ithome.com.tw/news/181086",
-   "tickers": [],
-   "impact": "可能／市場關注：備份系統若被取得管理員權限，可能影響資料復原與勒索防護；這是廠商修補公告，報道未稱這批漏洞已被大規模利用。",
-   "newbieTake": "使用 Veeam 的管理者可按原廠公告核對版本，優先處理尚未完成 Enterprise Manager 註冊的環境。"
-  },
-  {
-   "title": "NVIDIA Blog：NeurIPS 期間展示開放模型，Nemotron-Cascade 論文獲最佳論文獎",
-   "summary": "NVIDIA 官方部落格寫，在悉尼舉行、至 12 月 12 日（星期六）結束的 NeurIPS 會議上，NVIDIA 為研究人員提供可擁有及調整的開放模型；會議首次現場示範 Nemotron-Labs-Sigma，並介紹 NeMo User Sim 等測試 AI 代理的工具，NVIDIA 研究人員亦憑 Nemotron-Cascade 開放推理模型系列獲最佳論文獎。",
-   "source": "NVIDIA Newsroom",
-   "date": "2026-12-07",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "tickers": [
-    "NVDA"
-   ],
-   "impact": "可能／市場關注：開放模型與研究工具屬輝達軟體生態的一部分；這是公司新聞室對研究會議的介紹，與公司財務或監管文件無關。",
-   "newbieTake": "可把公司新聞室的產品／研究消息，與證監會文件（例如尚未提交的 10-Q）分開閱讀。"
-  },
-  {
-   "title": "富途早報：報道指公開的國會訪談記錄顯示，輝達總法律顧問稱公司曾阻止涉及超微電腦的多項潛在交易",
-   "summary": "富途早報寫，12 月 7 日公開的國會訪談記錄顯示，輝達總法律顧問蒂姆·泰特表示，公司此前曾阻止涉及超微電腦的多項潛在交易、銷售及業務安排，相關問詢涉及晶片出口管制及轉運問題。原文來源：富途資訊。",
-   "source": "富途快訊",
-   "date": "2026-12-08",
-   "url": "https://news.futunn.com/post/1006708518/futu-morning-brief-with-the-year-s-final-interest-rate",
-   "tickers": [
-    "NVDA"
-   ],
-   "impact": "可能／市場關注：出口合規與轉運問題持續成為國會問詢焦點；這是對國會訪談記錄的媒體整理，不是新的監管處罰。",
-   "newbieTake": "可留意輝達有沒有在證監會文件或官方聲明中，進一步說明出口合規與台灣出貨的重評結果。"
-  }
- ]
+  "updated": "2026-12-09",
+  "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
+  "items": [
+    {
+      "title": "科技新報：涉與 Megaspeed 合作轉運輝達晶片，中國籍商人遭美起訴",
+      "summary": "科技新報引述路透報道，美國司法部 12 月 8 日解封的替代起訴書指控中國籍商人邵書偉（Shuwei Shao）提供資金，為新加坡雲端服務業者 Megaspeed 及其客戶採購搭載輝達晶片的伺服器並協調運往中國；邵書偉與美超微共同創辦人廖益賢等一同列為被告。司法部新聞稿寫明，起訴書只是指控，被告在被證明有罪前推定無罪。",
+      "source": "科技新報",
+      "date": "2026-12-09",
+      "url": "https://technews.tw/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：輝達本身未被起訴，但案件把 Megaspeed 與晶片轉運連在一起，市場可能關注國會對輝達出口合規的審視，以及延遲的 10-Q 如何披露相關風險。第三方·非公告。",
+      "newbieTake": "可留意美國時間 12 月 9 日延期限期前後 10-Q 有沒有提交，以及 12 月 10 日黃仁勳出席眾議院情報委員會後有沒有新披露。"
+    },
+    {
+      "title": "科技新報：輝達傳部分董事盼再延財報、庫藏股計畫恐受限？",
+      "summary": "科技新報轉述 Semafor 12 月 7 日獨家報道：引述知情人士稱，部分輝達董事對趕在 12 月 9 日延期限期前提交季度 10-Q 有保留，寧願多花時間處理財務申報與內控問題；財務團隊仍在趕工，目前預計 9 日完成。報道指規則只容許一次五天延期，若再錯過，籌資及股份回購可能受限。輝達發言人拒絕置評。",
+      "source": "科技新報",
+      "date": "2026-12-08",
+      "url": "https://finance.technews.tw/2026/12/08/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：這是媒體引述消息人士的報道，不是公司公告；10-Q 能否按期提交、披露內容有沒有擴大，市場可能用來判斷內控問題的範圍。第三方·非公告。",
+      "newbieTake": "可到美國證監會 EDGAR 查看輝達有沒有在延期限期內提交 10-Q，並留意文件中有關內控重大缺陷的說明。"
+    },
+    {
+      "title": "科技新報：全球半導體連 20 個月正成長，10 月銷售達 1,827 億美元、年增近 150%",
+      "summary": "美國半導體產業協會（SIA）公布，2026 年 10 月全球半導體銷售額達 1,827 億美元，較 9 月成長 5.9%，按年大增 149.9%，為連續第 20 個月成長。SIA 亦支持 WSTS 秋季預測：2026 年全球半導體銷售額預計成長 126.6% 至 1.8 兆美元。",
+      "source": "科技新報",
+      "date": "2026-12-08",
+      "url": "https://finance.technews.tw/2026/12/08/october-semiconductor-sales-surge/",
+      "tickers": [],
+      "impact": "可能／市場關注：銷售額按年大增，反映晶片（包括 AI 相關及記憶體）需求與價格上升；月增方面，中國小幅下滑 1.3%，其他地區上升。第三方·非公告。",
+      "newbieTake": "可留意下個月 SIA 公布的 11 月銷售數據，以及輝達等晶片公司在財報中對需求的描述。"
+    },
+    {
+      "title": "科技新報：摩爾線程完成 2 萬顆 GPU 交付，同步解禁近四成股份",
+      "summary": "中國 GPU 業者摩爾線程公告，已完成交付 2 萬顆旗艦 MTT S5000 GPU，部署於單一 AI 運算集群，主要用於訓練大型 AI 模型；公司未透露訂單金額。同時摩爾線程迎來上市滿一年後的限售股解禁，涉及約 1.86 億股、占總股本近四成，身為十大股東之一的中國移動表示目前沒有立即減持計畫。",
+      "source": "科技新報",
+      "date": "2026-12-08",
+      "url": "https://technews.tw/2026/12/08/moore-threads-mtt-s5000-gpu/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：中國 AI 業者採用本土 GPU 的規模，市場可能用來觀察在美國出口管制下中國算力供應的替代進度；解禁只代表股份可以轉讓，不等於會被出售。第三方·非公告。",
+      "newbieTake": "可留意摩爾線程其後的訂單公告，以及輝達在財報或監管文件中對中國數據中心業務的假設。"
+    },
+    {
+      "title": "T客邦：台積電聯手 Sony 打造手機感光元件，預計 2029 年量產，赴日合資案獲准",
+      "summary": "台積電與 Sony 合作的日本合資新廠案已獲投資審議會議核准，雙方將聯手打造新一代手機影像感光元件，預計 2029 年量產。按先前披露的方案，Sony 半導體解決方案公司分階段投入約 4,650 億日圓，台積電以現金分階段出資 2,820 億日圓；合資公司由 Sony 擔任單一控制股東。",
+      "source": "T客邦",
+      "date": "2026-12-08",
+      "url": "https://www.techbang.com/posts/135436-tsmc-sony-mobile-image-sensors-japan-2029",
+      "tickers": [],
+      "impact": "可能／市場關注：台積電把先進晶圓製造延伸至影像感測器，手機影像元件供應鏈可能因此出現新的產能來源；量產時間在 2029 年，屬中長期布局。第三方·非公告。",
+      "newbieTake": "可留意合資公司的設廠進度，以及 Sony 或台積電其後對投資金額與時程的更新。"
+    },
+    {
+      "title": "T客邦：微軟 Copilot Fusion 在 AI 寫程式評測奪冠，成本最高降低 67%",
+      "summary": "Artificial Analysis 公布 Coding Agent Index v2.1 評測，GitHub Copilot 命令列工具搭配 Copilot Fusion Max 獲 60 分排第一，高於 Google Antigravity CLI 搭配 Gemini 4 Neon 的 59 分及 Claude Code 搭配 Claude Fable 5.2 的 58 分。Copilot Fusion 是一套模型調度系統，會按任務挑選或分工調用多個模型；評測的平均每項任務 API 成本約 4.13 美元。",
+      "source": "T客邦",
+      "date": "2026-12-09",
+      "url": "https://www.techbang.com/posts/135504-microsoft-copilot-fusion-tops-ai-coding-leaderboard",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：評測比較的是工具與模型配置的整體表現，不是單一模型能力；成本數字是評測機構在特定任務下計算的平均 API 成本。第三方·非公告。",
+      "newbieTake": "可留意微軟其後有沒有公布 Copilot 付費席位或使用量數據，以及下一輪評測的排名變化。"
+    },
+    {
+      "title": "T客邦：小米手錶 6 發表前曝光，支援連續手勢操控、新增每日狀態評估",
+      "summary": "小米官方宣布全新智慧手錶「小米手錶 6」將於 12 月 10 日在中國發表，並率先公開部分規格：採用航太級鈦金屬中框與人工藍寶石玻璃，支援連續手勢操控，新增「網球模式」及「每日狀態評估」功能。同日小米 18 標準版亦定於 12 月 10 日晚上 7 時發布。",
+      "source": "T客邦",
+      "date": "2026-12-08",
+      "url": "https://www.techbang.com/posts/135514-xiaomi-watch-6-launch-gesture-control",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：小米把手機、手錶及眼鏡放在同一日發布，市場可能關注小米在手機以外的消費電子產品線；售價仍待發布會公布。第三方·非公告。",
+      "newbieTake": "可留意 12 月 10 日發布會公布的各款產品售價，以及之後小米有沒有公布銷量或預約數據。"
+    },
+    {
+      "title": "電子時報：美國收緊 AI 晶片出口管制，2027 年東南亞空運或受壓",
+      "summary": "電子時報報道，美國公布新的晶片出口管制，防止中國企業透過東南亞數據中心取得先進算力，再次引起對 AI 伺服器轉運風險的關注；針對美國進口商的新規則於 1 月 5 日生效，對中國的關稅豁免於 1 月 9 日到期。",
+      "source": "電子時報",
+      "date": "2026-12-09",
+      "url": "https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：出口管制範圍由直接出口延伸至經第三地數據中心的遠端使用，AI 伺服器的物流與合規成本可能上升。摘要根據電子時報公開摘要整理。第三方·非公告。",
+      "newbieTake": "可留意 1 月 5 日新規則生效後，輝達及伺服器廠商有沒有說明合規安排。"
+    },
+    {
+      "title": "電子時報：台灣考慮在輝達晶片轉運疑慮後收緊 AI 晶片管制",
+      "summary": "電子時報報道，鑑於懷疑有輝達晶片及高端 AI 伺服器經第三地轉運至中國，台灣正考慮擴大對高端晶片及其他先進技術的出口管制；經濟部於 12 月 6 日宣布進行檢討。",
+      "source": "電子時報",
+      "date": "2026-12-08",
+      "url": "https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：若台灣擴大出口管制，AI 伺服器供應鏈的出口合規要求可能增加；目前仍屬「考慮」及「檢討」階段。摘要根據電子時報公開摘要整理。第三方·非公告。",
+      "newbieTake": "可留意台灣經濟部其後有沒有公布具體管制清單或生效日期。"
+    },
+    {
+      "title": "電子時報：輝達總法律顧問向國會表示，無法確定每顆出口管制 GPU 目前所在位置",
+      "summary": "電子時報報道，輝達總法律顧問 Tim Teter 在宣誓下向美國國會議員表示，輝達無法說出每一顆已運往海外、受出口管制的 GPU 目前在哪裡；他表示公司依靠 Fleet Intelligence 追蹤工具填補缺口，該工具現已覆蓋超過 10 萬顆 GPU。",
+      "source": "電子時報",
+      "date": "2026-12-08",
+      "url": "https://www.digitimes.com/news/a20261208VL209/nvidia-revenue-gpu-chips-dell.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：GPU 追蹤能力與出口合規相關，市場可能關注國會及監管機構其後對輝達的要求。摘要根據電子時報公開摘要整理。第三方·非公告。",
+      "newbieTake": "可留意國會公布的完整證詞記錄，以及輝達有沒有公布追蹤工具的進一步資料。"
+    },
+    {
+      "title": "電子時報：三星、SK 海力士加快晶片製造設備訂單",
+      "summary": "電子時報報道，三星電子正考慮把新的平澤 P5 晶圓廠關鍵製造設備的交付提前約兩個月，SK 海力士亦加快為其首座龍仁晶圓廠下設備訂單，原因是 AI 記憶體需求持續超過供應。",
+      "source": "電子時報",
+      "date": "2026-12-08",
+      "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：記憶體廠加快擴產，長遠可能紓緩記憶體供應緊張；但短期內記憶體價格仍處高位，手機等下游產品的成本壓力可能持續。摘要根據電子時報公開摘要整理。第三方·非公告。",
+      "newbieTake": "可留意記憶體合約價走勢，以及小米等手機廠商對記憶體成本的說法。"
+    },
+    {
+      "title": "iThome：微軟揭露 Exchange Server 遭利用的零時差漏洞",
+      "summary": "iThome 報道，微軟 12 月 6 日揭露 Exchange Server 網頁收信介面 OWA 元件的重大漏洞 CVE-2026-145693（CVSS 9.3 分），微軟已偵測到該漏洞被用於實際攻擊；正式修補程式尚未發布，微軟建議透過 Exchange Emergency Mitigation Service 套用緩解措施。美國 CISA 12 月 7 日把此漏洞列入已知遭利用漏洞名單，要求聯邦機構 12 月 10 日前完成修補。",
+      "source": "iThome",
+      "date": "2026-12-08",
+      "url": "https://www.ithome.com.tw/news/181092",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：已被利用而仍未有正式修補程式的漏洞，企業郵件伺服器的風險較高；這屬企業內部建置版本，Exchange Online 不受影響。第三方·非公告。",
+      "newbieTake": "可留意微軟有沒有發布正式修補程式，以及 12 月 10 日 CISA 要求的聯邦機構修補期限。"
+    },
+    {
+      "title": "iThome：Nvidia 再傳資料外洩，駭客聲稱竊得 650GB 資料，包含 Vera Rubin 研發資訊",
+      "summary": "iThome 引述 Cybernews 報道，勒索軟體組織 INC Ransom 在其資料外洩網站聲稱竊得輝達近 650GB 內部資料，包括新一代 Vera Rubin 運算平台的研發文件、資料中心擴建計畫等，並要求輝達在 21 天內回應。iThome 指出，這些資訊的真實性未獲證實，輝達尚未回應 Cybernews 的詢問。",
+      "source": "iThome",
+      "date": "2026-12-08",
+      "url": "https://www.ithome.com.tw/news/181100",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：這是勒索組織的單方面聲稱，未經證實；若屬實，可能涉及研發資料外流，但目前沒有輝達的確認。第三方·非公告。",
+      "newbieTake": "可留意輝達有沒有就此發表聲明，或在監管文件中披露網絡安全事件。"
+    },
+    {
+      "title": "iThome：SAP 發布 12 月例行更新，修補兩個滿分重大漏洞",
+      "summary": "SAP 12 月 8 日發布 2026 年 12 月例行安全更新，共 34 則公告，其中 CVE-2026-120171（SAP Commerce Cloud 的 yForms 元件）及 CVE-2026-120164（SAP BTP Kyma Runtime 的 API Gateway）CVSS 3.1 評分達滿分 10.0 分，攻擊者可不經身分驗證存取並執行未授權操作。",
+      "source": "iThome",
+      "date": "2026-12-08",
+      "url": "https://www.ithome.com.tw/news/181120",
+      "tickers": [],
+      "impact": "可能／市場關注：滿分漏洞意味企業系統若未更新，可能被遠端未授權存取；SAP 屬企業應用軟件，與 Active watchlist 沒有直接關係。第三方·非公告。",
+      "newbieTake": "可留意 SAP 或其客戶有沒有公布漏洞被利用的情況。"
+    },
+    {
+      "title": "iThome：韓國雲端運算公司 NHN Cloud 被入侵，駭客疑似利用 Nvidia 驅動程式弱點得逞",
+      "summary": "韓國雲端服務公司 NHN Cloud 12 月 6 日發布資安公告，證實旗下光州區域的雲端服務遭外部人士未經授權存取並被植入惡意程式；初步調查指駭客疑似利用 Nvidia GPU 驅動程式漏洞（未公布漏洞編號）入侵容器環境。NHN Cloud 強調目前尚未發現個資外洩跡象。",
+      "source": "iThome",
+      "date": "2026-12-08",
+      "url": "https://www.ithome.com.tw/news/181117",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：「疑似」利用驅動程式漏洞是初步調查結果，未有漏洞編號；雲端環境的 GPU 安全問題可能引起企業客戶關注。第三方·非公告。",
+      "newbieTake": "可留意 NHN Cloud 的後續調查結果，以及輝達有沒有就相關驅動程式發布安全更新。"
+    },
+    {
+      "title": "CNBC：Samsung to acquire Modexus for $14.5 billion to expand AI data center cooling（三星斥資 145 億美元收購 Modexus，擴展 AI 數據中心冷卻業務）",
+      "summary": "CNBC 報道，三星電子表示將以約 145 億美元收購美國冷卻系統製造商 Modexus Solutions，交易已獲雙方董事會一致批准，Modexus 將作為獨立子公司營運；交易預計 2027 年年中完成，仍須股東及監管批准。消息公布後，三星電子股價早段跌 2.14%。",
+      "source": "CNBC",
+      "date": "2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "tickers": [],
+      "impact": "可能／市場關注：三星把業務擴展至 AI 數據中心冷卻，反映數據中心基礎設施（包括散熱）是 AI 投資的一部分；交易尚未完成。第三方·非公告。",
+      "newbieTake": "可留意交易的股東及監管審批進度，以及台灣散熱供應鏈廠商的營收表現。"
+    },
+    {
+      "title": "CNBC：Nvidia chip sellers favor U.S. data center deals as China curbs hit（輝達晶片賣家因中國管制而優先處理美國數據中心訂單）",
+      "summary": "CNBC 引述消息人士報道，部分輝達 AI 晶片賣家優先處理美國數據中心的訂單，因為較嚴格的出口管制可能為美國以外的出貨增加合規限制；其中包括兩宗合計約 1.5 億美元的伺服器交易。美國商務部工業與安全局 11 月 19 日生效的新規則，令美國以外的輝達晶片出貨合規程序可能更嚴格。",
+      "source": "CNBC",
+      "date": "2026-12-08",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：若賣家自行收緊出貨對象，海外買家即使與中國客戶無關，取得輝達晶片也可能較難；這是消息人士說法，輝達及 BIS 未回應置評。第三方·非公告。",
+      "newbieTake": "可留意輝達在 10-Q 或業績會中對地區收入及出口管制影響的描述。"
+    },
+    {
+      "title": "NVIDIA Blog：Perplexity Computer runs on NVIDIA accelerated computing（Perplexity Computer 運行於 NVIDIA 加速運算）",
+      "summary": "NVIDIA 官方網誌 12 月 8 日介紹，Perplexity 把 AI 代理從雲端延伸至用戶本機的 Perplexity Computer，使用 NVIDIA 加速運算及 NVIDIA Nemotron 開放模型；在 NVIDIA 內部，Perplexity 的代理平台用於連接內部知識與外部研究，全球內部開放後四天內有數千人登記。",
+      "source": "NVIDIA Newsroom",
+      "date": "2026-12-08",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：這是輝達官方的客戶案例，展示 AI 代理在雲端與本機裝置上的應用；屬合作宣傳，沒有披露金額。公司新聞室。",
+      "newbieTake": "可留意輝達其後有沒有公布更多企業採用 AI 代理的案例或相關收入資料。"
+    }
+  ]
 }

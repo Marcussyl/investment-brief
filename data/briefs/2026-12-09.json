@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "id": "macro-fomc-decision-day-tuesday-closes",
+      "ticker": "SPYM",
+      "title": "聯儲局議息今日（美國時間 9 日）進入決策日；週二美股三大指數反彈，港股恒指連升兩日",
+      "summary": "聯儲局官方月曆列明，FOMC 為期兩日的會議在 12 月 8 至 9 日（美國時間）舉行，9 日東部時間下午 2 時公布決議、下午 2 時 30 分舉行主席記者會，換算香港時間為 12 月 10 日（星期四）上午 3 時及 3 時 30 分。今天香港早上，決議尚未公布。CNBC 12 月 8 日（美東）收市稿寫，聯邦基金利率期貨顯示決策者加息四分一厘的可能性約 95%；Reuters 同日報道，市場普遍預期本次會議加息 25 個基點，並引述策略師指投資者在等點陣圖對 2027 年利率路徑的描述，以及主席沃什（Kevin Warsh）記者會的說法。Reuters 亦提到，議息之後市場焦點將轉向本週四（12 月 10 日）公布的美國消費者物價指數。這些是第三方對市場預期的轉述，不是聯儲局已公布的決定。\n\nYahoo Finance 歷史日線顯示，12 月 8 日（星期二）美國收市：標普 500 收 7,257.08 點（前收 7,222.54，約 +0.48%）、道指收 50,738.80 點（前收 50,420.61，約 +0.63%）、納斯達克綜合指數收 24,026.11 點（前收 23,826.04，約 +0.84%）。持倉 ETF：SPYM 收 85.25 美元（前收 84.90，約 +0.41%），VEU 收 78.58 美元（前收 78.37，約 +0.27%），GLD 收 344.61 美元（前收 346.38，約 −0.51%）。十年期美債孳息指標（^TNX）週二收 5.004%，與週一持平。Reuters 報道，標普 500 資訊科技指數升 1.4%，在 11 個行業中領漲；微軟對指數的貢獻最大，單日升 4%；費城半導體指數則跌 0.7%。\n\n黃金方面，CNBC 12 月 8 日報道，現貨金當日下午 2 時 34 分（美東）跌 0.2%，報每盎司 3,768.35 美元，前一交易日曾觸及 11 月 18 日以來最高的 3,822.83 美元；報道指市場在等聯儲局本週的決議及之後的通脹數據。\n\n港股方面，新華社 12 月 8 日報道，恒生指數當日升 200.92 點（+0.9%），收報 22,552.78 點，全日主板成交 1,778.73 億港元；恒生科技指數升 1.33%，收報 3,548.75 點。Yahoo 日線尚未載入 12 月 8 日的恒指收市，但 5 分鐘線最後一筆為 22,552.78 點，與新華社數字一致。金管局每日貨幣統計最新為 12 月 8 日 18:30：兌換保證賣出價 7.85、買入價 7.75，基本利率 4.25%，當日隔夜拆息 2.75%（前一日 2.66%），香港銀行公會一個月期拆息定價 3.56595%，收市總結餘 540.36 億港元，港匯指數 100.7（+0.0）。",
+      "whyItMatters": "決策日才會公布決議、聲明、經濟預測摘要／點陣圖，以及主席記者會；這些要到香港時間 10 日凌晨才出來，所以今天香港及亞洲時段仍是「會前」。市場可能不只看「是否加息四分一厘」——這已被大幅定價——而是點陣圖和聲明對 2027 年的描述。利率預期改變，可能同時影響美股指數基金（SPYM）、美國以外股票基金（VEU），以及不支付利息的黃金相關基金（GLD）。港元隔夜拆息由 2.66% 升至 2.75%，但兌換保證區間和基本利率沒有改變；金管局會否隨美國決議調整基本利率，要以金管局會後公布為準。",
+      "whatToWatch": "香港時間 12 月 10 日（星期四）上午 3 時的決議與聲明、3 時 30 分的主席記者會；點陣圖對 2027 年的中位數；金管局其後有否按公式調整基本利率；12 月 10 日美國 11 月 CPI。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "date": "2026-12-09",
+          "title": "Federal Reserve Board calendar: December 2026 (FOMC two-day meeting December 8-9; press conference 2:30 p.m. on the 9th)",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-08",
+          "title": "Stock market news for Dec. 8, 2026 (Fed funds futures ~95% for a quarter-point hike)",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters via Investing.com",
+          "date": "2026-12-08",
+          "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-08",
+          "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
+          "url": "https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "Historical daily closes: S&P 500, Dow, Nasdaq, SPYM, VEU, GLD, ^TNX",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua 新華社",
+          "date": "2026-12-08",
+          "title": "港股8日涨0.9% 收报22552.78点",
+          "url": "https://www.news.cn/gangao/20261208/6554238a29064028b66178d0397b328f/c.html"
+        },
+        {
+          "category": "company",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-08",
+          "title": "Daily Monetary Statistics (18:30, 08/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-rebound-lockup-expired-after-close",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：週二反彈 5.40% 報 135.13 美元；最後一段標準 180 日禁售期已於週二美股收市後屆滿",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 8 日（星期二）收 135.13 美元（前收 128.20，約 +5.40%），成交約 7,967 萬股，結束此前連續三個交易日下跌。The Motley Fool 12 月 8 日（美東）寫，市場繼續消化 SpaceX 與 Tesla 終止合併磋商的消息；文章認為，終止磋商消除了 SpaceX 股東因需向 Tesla 投資者支付溢價而面對攤薄的憂慮，亦很可能令部分「買入 Tesla、沽空 SpaceX」的套利交易結束，從而帶來空頭回補。這是第三方分析，不是公司說法。美國證監會提交索引顯示，SpaceX 最近一份 8-K 仍是 12 月 7 日（第 8.01 項，特別委員會停止評估與 Tesla 的潛在合併），12 月 8 至 9 日未見新提交。\n\n禁售期方面，MarketWatch 12 月 8 日報道，週二正常交易時段結束後，最多 7.976 億股由員工、早期投資者及其他內部人士持有的 SpaceX 股份解除交易限制；按週一收市價計，約值 1,022 億美元。TipRanks 寫，週三（美東時間 12 月 9 日）是解禁後首個完整交易日；標準 180 日禁售池逾八成已在較早日期分批釋放，7.976 億股是可出售上限，並非自動出現的拋售；馬斯克逾 60 億股仍受禁售至 2027 年 6 月 12 日。這 7.976 億股對應 SpaceX 2026 年 6 月 11 日招股章程（Form 424B4）所列「若額外釋放股份當時並未釋放」的上限；本輪仍未獨立核實該條件，另一個上限約 3.284 億股不宜排除。",
+      "whyItMatters": "週二的反彈發生在禁售期屆滿之前，尚未反映解禁後的實際交易。禁售期屆滿只表示相關股份在合約限制上變得可以轉讓，並不等於這些股份一定會被賣出。「可以賣」與「已經賣」要分開；內部人士其後出售股份，通常要透過 Form 4 等文件才會披露。",
+      "whatToWatch": "美國時間 12 月 9 日（星期三，香港時間今晚 10 時 30 分開市）SPCX 的成交與成交量；其後是否有內部人士的 Form 4 或 Form 144 披露；招股章程所列延長禁售期的後續日期。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "SPCX historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "The Motley Fool",
+          "date": "2026-12-08",
+          "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+          "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-07",
+          "title": "Space Exploration Technologies Corp. Form 8-K (Item 8.01) — special committee discontinues evaluation of potential combination with Tesla",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "MarketWatch",
+          "date": "2026-12-08",
+          "title": "A new batch of SpaceX shares will soon hit the market. Here's what to know about the next lockup expiration.",
+          "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "TipRanks",
+          "date": "2026-12-08",
+          "title": "Why SpaceX Stock (SPCX) Is Rising Ahead of Final 180-Day Lockup Expiration Today",
+          "url": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-rising-ahead-of-final-180-day-lockup-expiration-today"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-06-11",
+          "title": "Space Exploration Technologies Corp. Form 424B4 — Shares Eligible for Future Sale",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-18-pricing-lu-weibing-rise",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：總裁盧偉冰稱小米 18「4999 元起確實做不到」、發布後即開售；週二股價升 3.14%",
+      "summary": "IT之家 12 月 8 日報道，小米集團合夥人、總裁盧偉冰當日在微博談及小米 18 的定價與開售時間：小米 18 將在 12 月 10 日發布後立刻開售；目前行業內基本所有 2nm 旗艦機，補貼前最低售價都是 5,699 元，產品配置多少都有取捨；小米 18 定位是一台「標準版 Pro」，最終定價仍在討論，但網友猜的「4999 元起」，他們確實做不到。盧偉冰亦表示，從目前行業趨勢看，明年記憶體等成本還會漲。這些是管理層對成本與定價的表述，正式售價仍待 12 月 10 日晚上 7 時的發布會公布。\n\n信報 12 月 8 日報道，內地媒體指小米手機官微披露小米 18 標準版核心配置，以「越級而生」為基調，性能、影像、屏幕、續航四項能力都冠以「Pro 級」；性能方面搭載第六代驍龍 8 至尊版（2nm 制程），影像方面首次在數字系列標準版搭載徠卡雙 2 億、雙大底影像系統。T客邦 12 月 8 日另報道，小米官方宣布小米手錶 6 與小米 AI 眼鏡 Pro 亦將於 12 月 10 日在中國發表。\n\n股價方面，Yahoo 日線：小米週二收 24.96 港元（前收 24.20，約 +3.14%）。信報報道，小米盤中最多升 4.8%，高見 25.36 元。新華社報道，恒生科技指數同日升 1.33%。香港交易所披露易：小米 12 月 8 至 9 日未見新公告；披露權益系統 12 月 1 至 9 日的通知，最新仍是 12 月 4 日董事林斌出售 1.52 億股及 12 月 5 日 BlackRock 的通知。",
+      "whyItMatters": "手機是小米的主要業務之一。「定價還在討論」與「發布會公布售價」是兩回事；盧偉冰提到的 5,699 元，是他對同業 2nm 旗艦補貼前最低售價的描述，不是小米 18 的售價。新機定價與配置，市場可能用來觀察手機業務在記憶體成本上升下的毛利壓力。",
+      "whatToWatch": "12 月 10 日晚上 7 時發布會公布的小米 18 售價與完整規格；之後的預約及首銷數據（如有）；公司公告。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "IT之家",
+          "date": "2026-12-08",
+          "title": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到",
+          "url": "https://www.ithome.com/1/038/634.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "信報 hkej.com",
+          "date": "2026-12-08",
+          "title": "異動股丨小米曾升近半成 周四發布新款手機",
+          "url": "https://www.hkej.com/instantnews/stock/article/4587036/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E5%B0%8F%E7%B1%B3%E6%9B%BE%E5%8D%87%E8%BF%91%E5%8D%8A%E6%88%90+%E5%91%A8%E5%9B%9B%E7%99%BC%E5%B8%83%E6%96%B0%E6%AC%BE%E6%89%8B%E6%A9%9F"
+        },
+        {
+          "category": "news",
+          "publisher": "T客邦",
+          "date": "2026-12-08",
+          "title": "小米手錶 6 發表前曝光，支援連續手勢操控、新增每日狀態評估",
+          "url": "https://www.techbang.com/posts/135514-xiaomi-watch-6-launch-gesture-control"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "1810.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "exchange",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-09",
+          "title": "小米集團（01810）公告搜尋：2026-12-08 至 2026-12-09 未見新公告",
+          "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh"
+        }
+      ]
+    },
+    {
+      "id": "nvda-doj-superseding-indictment-10q-deadline",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：美國司法部解封替代起訴書，指控中國籍商人與 Megaspeed 合謀轉運搭載輝達技術的伺服器；10-Q 延期限期為美國時間今日",
+      "summary": "美國司法部 12 月 8 日新聞稿寫，一份替代起訴書（superseding indictment）當日解封，指控 Shuwei「Sam」Shao 與 Yih-Shyan「Wally」Liaw、Ruei-Tsang「Steven」Chang 等人合謀，把整合輝達技術的高性能電腦伺服器轉運至中國，違反美國出口管制法；Liaw 及 Chang 已於 2026 年 3 月在紐約南區被起訴。司法部寫明，替代起訴書只是指控，所有被告在被證明有罪之前均推定無罪。Reuters 12 月 8 日報道，起訴書指控 Megaspeed 協助把敏感人工智能技術轉運中國，儘管輝達行政總裁黃仁勳上週向國會表示未見過此類轉運的證據；Megaspeed 本身沒有被起訴；輝達週二表示正配合美國政府；Reuters 認為此案可能加劇國會對輝達與 Megaspeed 關係的審視。\n\n10-Q 方面，美國證監會公司提交索引顯示，截至本輪查閱，輝達最近一份季報相關文件仍是 12 月 4 日的 Form NT 10-Q／12b-25，未見已提交的 10-Q。Semafor 12 月 7 日（美東）獨家報道，引述知情人士稱，部分輝達董事對趕在延期限期前提交季報有保留，寧願多花時間全面處理財務申報與內控問題；財務團隊仍在趕工，目前預計 9 日完成，但情況仍有變數；報道亦指，規則只容許一次五天延期，若之後仍未提交，公司將不符證監會規定，籌資及股份回購可能受限。科技新報 12 月 8 日轉述了 Semafor 報道。這些是媒體引述消息人士的報道，不是公司公告。富途早報 12 月 9 日標題提到「普華永道被爆考慮辭任審計師」，本輪未能找到原始報道核實，列為未核實。\n\n股價方面，Yahoo 日線：NVDA 週二收 129.86 美元（前收 130.87，約 −0.77%）。Reuters 報道，輝達週二早段曾上升，其後回吐收跌 0.8%，為連續第五個交易日下跌，但跌幅較此前四個交易日合共逾 16% 的跌幅放緩。",
+      "whyItMatters": "刑事起訴書中的指控在定罪前只是指控；輝達本身未被起訴，但出口管制合規、董事會獨立調查與遲交季報是幾條相關但不同的線。10-Q 會否按期提交、披露內容有沒有擴大（例如風險因素或與 Megaspeed 相關營收的歸類），可能影響市場如何解讀公司的內控問題。",
+      "whatToWatch": "美國時間 12 月 9 日（星期三）延期限期前後，證監會系統有沒有出現 10-Q；美國時間 12 月 10 日（星期四）黃仁勳出席眾議院情報委員會；司法部案件的後續進展。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "U.S. Department of Justice",
+          "date": "2026-12-08",
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters",
+          "date": "2026-12-08",
+          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "url": "https://www.reuters.com/3fec1b0a85a0/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-04",
+          "title": "NVIDIA Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "Semafor",
+          "date": "2026-12-07",
+          "title": "Exclusive: Nvidia races to meet earnings report deadline as directors mull further delay",
+          "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"
+        },
+        {
+          "category": "news",
+          "publisher": "科技新報 TechNews",
+          "date": "2026-12-08",
+          "title": "輝達傳部分董事盼再延財報、庫藏股計畫恐受限？",
+          "url": "https://finance.technews.tw/2026/12/08/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "富途資訊（富途早報）",
+          "date": "2026-12-09",
+          "title": "富途早报｜…英伟达逼近10Q提交最后期限，普华永道被爆考虑辞任审计师…（未核實）",
+          "url": "https://news.futunn.com/post/1006839073/futu-morning-brief-the-market-expects-a-25-basis-point",
+          "verified": false
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-no-new-filing-bank-dip",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：未見新公告；週二內銀股逆市回落，銀行股受網絡安全憂慮影響",
+      "summary": "香港交易所披露易顯示，工商銀行（01398）12 月 8 至 9 日未見新公告；最近一份是 12 月 7 日刊發的「關於 2026 年無固定期限資本債券（第五期）（債券通）發行完畢的公告」。披露權益系統 12 月 1 至 9 日亦未見主要股東或董事通知。\n\n股價方面，Yahoo 日線：工商銀行 H 股週二收 7.56 港元（前收 7.615，約 −0.72%）。新華社 12 月 8 日港股收市報道列明，中資金融股方面中國銀行跌 1.47%、建設銀行跌 0.25%、工商銀行跌 0.72%，而恒生指數同日升 0.9%。經濟通 12 月 8 日專題寫，渣打集團上週末因實施額外保安措施，導致香港、新加坡及印度等地數碼銀行服務中斷，市場憂慮本地銀行股面對資訊安全風險，銀行股當早全線下挫；該文主要談本地銀行（中銀香港、渣打、滙控）。內銀股回落與銀行網絡安全憂慮的關係，屬第三方解讀。",
+      "whyItMatters": "內銀股在港股上升的日子逆市下跌，反映板塊之間表現分化。網絡安全事件對銀行的直接成本未必大，但市場可能把「需要升級防護」視為不確定因素。沒有公司新公告時，單日股價變動不宜直接歸因於某一消息。",
+      "whatToWatch": "內地信貸及社會融資等數據；內銀板塊整體走勢；渣打等銀行服務恢復情況及相關公告；公司後續資本工具或業績公告。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-09",
+          "title": "中國工商銀行（01398）公告搜尋：2026-12-08 至 2026-12-09 未見新公告",
+          "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh"
+        },
+        {
+          "category": "exchange",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-07",
+          "title": "中國工商銀行：關於2026年無固定期限資本債券（第五期）（債券通）發行完畢的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701124_c.pdf"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua 新華社",
+          "date": "2026-12-08",
+          "title": "港股8日涨0.9% 收报22552.78点（中资金融股）",
+          "url": "https://www.news.cn/gangao/20261208/6554238a29064028b66178d0397b328f/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "經濟通 etnet",
+          "date": "2026-12-08",
+          "title": "銀行股｜憂網絡安全疊加存款競爭等因素，港銀追跌，中銀香港插逾半成",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?newsid=419428"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "msft-agm-preliminary-results-rise",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：股東大會公布初步投票結果，四項股東提案全數未獲通過；週二股價升 3.99%",
+      "summary": "微軟 2026 年年度股東大會於美國時間 12 月 8 日太平洋時間上午 8 時 30 分（香港時間 12 月 9 日凌晨 0 時 30 分）以網上形式舉行。股東大會會議記錄（StockAnalysis 刊載）顯示，公司秘書 Brian DeFoe 在正式會議部分表示，由於絕大多數股東票在會前已投出，可以公布初步結果：選票上全部 11 名董事候選人當選；股東亦通過其餘管理層提案，即確認高級管理人員薪酬（諮詢性投票）及追認委任 Deloitte & Touche 為 2027 財政年度獨立核數師；四項股東提案（氣候承諾相關額外披露、人權盡職調查報告、人權及衝突熱點地區數據營運報告、董事會主席與行政總裁分拆）全部未獲通過。他表示，最終投票結果詳情預計在四個營業日內刊於投資者關係網站，並以 Form 8-K 提交美國證監會。2026 年委託書原列 12 名董事候選人，會上說明 Emma Walmsley 獲提名後決定不參選，投給她的票不予計算。美國證監會提交索引顯示，12 月 8 日（美東）有 12 份微軟董事的 Form 4；截至本輪查閱，未見股東大會結果的 8-K。\n\nMarketBeat 報道，會上財務總監 Amy Hood 表示，2026 財政年度收入超過 3,310 億美元，按年升 18%；微軟雲端收入超過 2,140 億美元，升 27%。CNBC 12 月 8 日另報道，微軟總裁兼副董事長 Brad Smith 在網誌文章中建議國會在 2027 年上半年通過人工智能安全立法。Yahoo 日線：MSFT 週二收 476.88 美元（前收 458.57，約 +3.99%）。Reuters 報道，微軟是當日對標普 500 指數貢獻最大的個股。",
+      "whyItMatters": "「初步結果」與「最終結果」不同：初步結果是會上根據已投出的票公布，最終票數要等公司在四個營業日內提交 8-K。股東提案即使獲通過，很多屬諮詢性質，要求公司作出報告或評估，並不等於公司即時改變業務；今次四項都未獲通過。週二單日股價上升與股東大會同期出現，但單日股價不能證明因果。",
+      "whatToWatch": "微軟其後提交的 8-K 最終投票結果及各項提案的贊成比例；國會有沒有回應人工智能安全立法建議；今日美國交易時段表現。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "StockAnalysis（微軟 2026 年股東大會記錄）",
+          "date": "2026-12-08",
+          "title": "Microsoft (MSFT) AGM 2026 transcript — preliminary voting results",
+          "url": "https://stockanalysis.com/stocks/msft/transcripts/757564-agm-2026/"
+        },
+        {
+          "category": "company",
+          "publisher": "Microsoft Investor Relations",
+          "date": "2026-12-08",
+          "title": "Microsoft Annual Meeting of Shareholders — December 8, 2026, 8:30 am PT",
+          "url": "https://www.microsoft.com/en-us/investor/annual-meeting"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-10-21",
+          "title": "Microsoft 2026 Proxy Statement (DEF 14A) — Items of Business",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "MarketBeat",
+          "date": "2026-12-08",
+          "title": "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals",
+          "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-defends-ai-spending-as-revenue-climbs-18-and-shareholders-reject-proposals-2026-12-08/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-08",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-08",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "superseding-indictment",
+      "title": "替代起訴書",
+      "titleEn": "Superseding indictment",
+      "what": "替代起訴書是美國檢察官在同一宗刑事案件內，用一份新的起訴書取代之前的起訴書，例如加入新被告、新控罪或更詳細的指控。起訴書只是指控，被告在被證明有罪前推定無罪。",
+      "whyItMatters": "看到「替代起訴書解封」，新手容易以為被提到的公司都已被定罪，或以為這是一宗全新案件。要分開看：誰被起訴、內容中只是被提及的公司；指控還是判決；檢控文件還是上市公司向投資者發出的公告。",
+      "whereToday": "美國司法部 12 月 8 日解封替代起訴書，指控 Shao 與 Liaw、Chang 等人合謀把整合輝達技術的伺服器轉運至中國；Reuters 報道 Megaspeed 本身沒有被起訴，輝達表示正配合美國政府。Yahoo 日線：NVDA 週二收 129.86 美元，約跌 0.77%。",
+      "whatToWatch": "該案的後續法庭進程；美國時間 12 月 10 日黃仁勳出席眾議院情報委員會時出口管制議題被如何提及；輝達 10-Q 在美國時間 12 月 9 日延期限期前後有沒有提交。",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "notionUrl": "https://app.notion.com/p/43199f70bc568163b317ef1924e6278e"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 8-K (Item 8.01) — special committee discontinues evaluation of potential combination with Tesla",
+        "date": "2026-12-07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "Form 3A — 董事林斌披露出售 152,000,000 股（事件日期 2026-12-04）",
+        "date": "2026-12-04",
+        "url": "https://di.hkex.com.hk/di/NSForm3A.aspx?fn=DA20261204E00352"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 12b-25 / NT 10-Q — Notification of Late Filing (period ended October 25, 2026)",
+        "date": "2026-12-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於2026年無固定期限資本債券（第五期）（債券通）發行完畢的公告（人民幣200億元）",
+        "date": "2026-12-07",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701124_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-09.mp3",
+  "audioScriptChars": 2092,
+  "audioVoice": "gTTS-zh-TW"
+}
