@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "id": "macro-us-cpi-us-selloff-hk-prime-rate",
+      "ticker": "SPYM",
+      "title": "美國 11 月 CPI 按月跌 0.1%、按年 3.7%，核心按年 2.9%；週四美股急跌，道指跌 1,586.58 點（−3.13%）；滙豐今日起把最優惠利率上調至 5.125%",
+      "summary": "美國勞工統計局美國時間 12 月 10 日（星期四）公布 11 月消費者物價指數（CPI）：整體 CPI 按月跌 0.1%，按年升 3.7%；剔除食品及能源的核心 CPI 按月升 0.2%，按年升 2.9%。CNBC 報道，四項讀數全部符合道瓊斯綜合預期；10 月整體 CPI 按月升 0.4%，核心按月升 0.3%。勞工統計局表 2 顯示，能源按月跌 4.6%，其中汽油跌 8.6%；食品升 0.5%。CNBC 並寫，按芝商所 FedWatch，市場當時估計 1 月再加息的機會約 80%。這份數據在週三聯儲局以 12 票對 0 票加息至 4% 至 4.25% 之後一日公布。\n\nYahoo Finance 歷史日線顯示，12 月 10 日（星期四）美國收市：道指收 49,148.59 點（前收 50,735.17，跌 1,586.58 點，約 −3.13%）、標普 500 收 7,046.57 點（前收 7,258.07，約 −2.91%）、納斯達克綜合指數收 23,334.34 點（前收 24,063.38，約 −3.03%）。持倉 ETF：SPYM 收 82.78 美元（前收 85.29，約 −2.94%），VEU 收 76.44 美元（前收 78.98，約 −3.22%），GLD 收 338.14 美元（前收 352.71，約 −4.13%）。CNBC 報道，道指錄得 11 月 5 日以來最差單日表現；輝達支持的 neocloud 公司 Nscale 表示，因需要取得融資而暫停西維珍尼亞州數據中心園區工程，卡特彼勒跌近 8%。Reuters 報道，標普 500 資訊科技板塊跌 3.8%，是當日拖累指數最多的板塊。\n\n香港方面（已勾選的宏觀背景：聯儲局與金管局、美元港元聯繫匯率），滙豐 12 月 10 日新聞稿宣布，由 12 月 11 日（星期五）起把港元最優惠利率上調 12.5 個基點，由 5.00% 升至 5.125%；港元儲蓄存款利率亦上調 12.4 個基點，結餘 5,000 港元或以上的戶口年利率為 0.125%。滙豐香港行政總裁伍楊玉如表示，決定已綜合考慮美國最新的利率變動及香港的資金市場情況。The Standard 報道，中銀香港將上調至 5.125%，渣打香港上調 0.125 個百分點至 5.375%，兩者均於下星期一生效；按揭封頂利率由 3.25% 升至 3.375%。金管局每日貨幣統計（12 月 10 日 18:30）所列基本利率為 4.50%，兌換保證賣出價 7.85、買入價 7.75，當日隔夜拆息 2.96%，香港銀行公會一個月期拆息定價 3.645%，收市總結餘 540.65 億港元，港匯指數 100.7（−0.1）。\n\n港股方面，新華社 12 月 10 日報道，恒生指數當日跌 18.86 點（−0.08%），收報 22,424.43 點，全日主板成交 1,816.68 億港元；恒生科技指數升 0.74%，收報 3,549.10 點；國企指數升 0.3%，收報 7,541.41 點。港股週四收市在美國 CPI 公布及美股急跌之前。同花順轉載智通財經報道，12 月 11 日恒指夜期（12 月）收報 22,129 點，低水 295 點；夜期只是今日 9:30 開市的參考，不等於開市價。",
+      "whyItMatters": "整體 CPI 按月下跌，主要來自汽油價格回落；核心 CPI 按年 2.9%，仍高於聯儲局 2% 的目標，所以「按月下跌」不等於通脹已經回到目標。週三美股在加息後大致持平，週四卻急跌約 3%，報道把原因歸於加息憂慮及 AI 基建融資問題同時出現。持倉方面，SPYM 追蹤標普 500，VEU 追蹤美國以外股票，兩者週四都跟隨大市下跌；GLD 是不支付利息的黃金基金，當日跌幅更大。香港方面，昨天金管局按公式把基本利率上調至 4.50%，今天滙豐跟隨上調最優惠利率，但幅度是八分之一厘，並非四分之一厘；最優惠利率是部分按揭及貸款的參考利率。",
+      "whatToWatch": "今日港股 9:30 開市對週四美股急跌及夜期低水的反應；中銀香港、渣打香港下星期一（12 月 14 日）生效的最優惠利率調整；港元拆息變化；今晚美國交易時段美股能否在急跌後企穩；其後公布的美國通脹及就業數據對 1 月議息預期的影響。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-12-10",
+          "title": "Table 2. Consumer Price Index for All Urban Consumers (CPI-U), November 2026",
+          "url": "https://www.bls.gov/news.release/cpi.t02.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-10",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-10",
+          "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters via Investing.com",
+          "date": "2026-12-10",
+          "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        },
+        {
+          "category": "company",
+          "publisher": "滙豐 HSBC",
+          "date": "2026-12-10",
+          "title": "滙豐上調港元最優惠利率由 5.00% 至 5.125%（12 月 11 日起生效）",
+          "url": "https://www.about.hsbc.com.hk/zh-hk/news-and-media/hsbc-raises-its-hong-kong-dollar-best-lending-rate-from-5-00-percent-to-5-125-percent"
+        },
+        {
+          "category": "news",
+          "publisher": "The Standard",
+          "date": "2026-12-10",
+          "title": "Hong Kong lenders raise prime rate for first time since 2023",
+          "url": "https://www.thestandard.com.hk/finance/article/350994/Hong-Kong-lenders-raise-prime-rate-for-first-time-since-2023"
+        },
+        {
+          "category": "company",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-10",
+          "title": "Daily Monetary Statistics (18:30, 10/12/2026)",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua 新華社",
+          "date": "2026-12-10",
+          "title": "港股10日跌0.08% 收报22424.43点",
+          "url": "https://www.xinhuanet.com/fortune/20261210/795af662b4c34e83bfd19844887c997c/c.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "同花順（轉載智通財經）",
+          "date": "2026-12-11",
+          "title": "恒指夜期收盘︱恒指夜期(12月)报22129点 低水295点",
+          "url": "https://stock.10jqka.com.cn/20261211/c682767407.shtml"
+        },
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "Historical daily closes: Dow, S&P 500, Nasdaq, SPYM, VEU, GLD",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-up-against-selloff-colossus-3-zoning",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：週四逆市升 0.90% 報 139.22 美元；亞利桑那州 Cochise 縣規劃及土地用途委員會以 7 比 2 通過 Colossus 3 數據中心園區",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 10 日（星期四）收 139.22 美元（前收 137.98，約 +0.90%），成交約 9,346 萬股，前一日約 1.195 億股；同日標普 500 跌約 2.91%。\n\nStockAnalysis 報道，Cochise 縣規劃及土地用途委員會（planning and zoning commission）在一場超過九小時的會議後，以 7 票對 2 票通過 SpaceX 名為 Colossus 3 的 6 吉瓦數據中心園區；報道指該投票在星期三進行。縣監事會（Board of Supervisors）仍須批准，工程才可開始；部分反對者表示會繼續反對，包括提出上訴。縣政府職員建議在 13 項條件下批准，SpaceX 全部同意。報道並寫，SpaceX 首席財務官 Bret Johnsen 星期三表示，公司預計今年底運算容量約 3 吉瓦，明年計劃新增 10 吉瓦。Investing.com 12 月 10 日報道，SpaceX 股價早段曾升 3.5%，並提到 BNP Paribas Exane 12 月 9 日首次給予「跑輸大市」評級。美國證監會提交紀錄顯示，SpaceX 最近一份 8-K 仍是 12 月 7 日（第 8.01 項），12 月 8 至 10 日未見新提交。",
+      "whyItMatters": "SpaceX 週四在美股大跌下逆市上升，早段升幅較收市大。規劃委員會的批准只是園區推進的其中一步，縣監事會仍須批准；規劃批准不等於工程已經開始。成交量較前一日減少，成交量包括買方和賣方，不能單憑成交量判斷資金方向。",
+      "whatToWatch": "Cochise 縣監事會對 Colossus 3 的決定及有沒有上訴；SPCX 在美股急跌後的走勢及成交量；有沒有內部人士的 Form 4 或 Form 144 披露。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "SPCX historical daily closes and volume",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "StockAnalysis",
+          "date": "2026-12-10",
+          "title": "SpaceX wins Arizona zoning approval for $50B 'Colossus 3' data center",
+          "url": "https://stockanalysis.com/news/spacex-arizona-data-center-zoning-approval/"
+        },
+        {
+          "category": "news",
+          "publisher": "Investing.com",
+          "date": "2026-12-10",
+          "title": "Why is Space Exploration Technologies stock climbing today?",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-climbing-today-93CH-5079800"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-07",
+          "title": "Space Exploration Technologies Corp. Form 8-K (Item 8.01) — latest filing on EDGAR as of this run",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+        }
+      ]
+    },
+    {
+      "id": "gld-down-4pct-gold-liquidation",
+      "ticker": "GLD",
+      "title": "GLD（持倉）：週四跌 4.13% 報 338.14 美元；Kitco 報道現貨金美國時段尾段跌 3.91%",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）12 月 10 日（星期四）收 338.14 美元（前收 352.71，約 −4.13%），回吐週三約 2.35% 的升幅。\n\nKitco 美國時間 12 月 10 日下午報道，現貨金及銀在美國交易時段尾段大幅下跌，延續聯儲局議息後的跌勢；現貨金報每盎司約 3,681.70 美元，跌 150.00 美元或 3.91%，銀報約 43.140 美元，跌 7.98%。Kitco 把跌勢歸於持續的通脹壓力、預期 2027 年再加息，以及全球股市廣泛拋售引發貴金屬大規模平倉；美元及預期利率長期偏高，亦令不孳息的貴金屬受壓。同日道指跌 3.13%。",
+      "whyItMatters": "黃金常被視為避險資產，但週四股市與黃金同日下跌，Kitco 認為反映投資者整體減少風險承擔。黃金本身不支付利息，利率及美元上升時，持有黃金的機會成本可能上升。現貨金、黃金期貨及 GLD 是不同的報價，引用的時間點亦不同，因此升跌幅有差異。",
+      "whatToWatch": "現貨金及 GLD 在急跌後的走勢；美元及美債孳息變化；市場對 1 月聯儲局議息的預期。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "GLD historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Kitco News",
+          "date": "2026-12-10",
+          "title": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report",
+          "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-down-before-xiaomi-18-launch-buyback-resumes",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：週四跌 1.54% 報 24.28 港元；當晚小米 18 發布，定價人民幣 5,499 元起；翌日披露報表顯示 12 月 10 日購回 200 萬股",
+      "summary": "Yahoo Finance 歷史日線顯示，小米（1810）12 月 10 日（星期四）收 24.28 港元（前收 24.66，約 −1.54%），成交約 8,699 萬股。新華社報道，恒生指數同日跌 0.08%，恒生科技指數升 0.74%。\n\nIT之家 12 月 10 日晚現場報道，小米 18 標準版正式發布，搭載第六代驍龍 8 至尊版處理器及徠卡「雙 2 億」影像系統，定價人民幣 5,499 元起，國補到手價 4,999 元起；12GB+512GB 規格定價 5,999 元。小米集團總裁盧偉冰表示，小米 18 標準版「穩穩用五年」。發布會在港股週四收市之後舉行。\n\n小米 12 月 10 日晚上 6 時 57 分在披露易刊發翌日披露報表：12 月 10 日在聯交所購回 2,000,000 股 B 類股份，每股最高 24.36 港元、最低 24.26 港元，總額 48,605,816 港元，擬註銷；報表所列上一次購回在 12 月 3 日（4,000,000 股，每股 24.50 港元）。報表並顯示，12 月 4 日至 10 日期間因股份計劃向非董事參與者發行合共 32,600 股新股；購回後再發行新股的暫止期截至 2027 年 1 月 9 日。",
+      "whyItMatters": "小米週四在小米 18 發布前下跌，但單日股價不能證明因果；發布後首個港股交易日是今日。正式售價人民幣 5,499 元起，與早前網上流傳的「4999 元起」不同，後者是國補後的到手價。公司購回股份會在市場上買入自家股票並擬註銷，但單日購回數量相對每日成交量屬小比例，購回本身不等於股價會上升。",
+      "whatToWatch": "今日港股小米在小米 18 發布後的表現；小米 18 的首銷數據（如有）；其後的翌日披露報表有沒有繼續購回；恒指夜期低水對今日開市的參考。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "1810.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua 新華社",
+          "date": "2026-12-10",
+          "title": "港股10日跌0.08% 收报22424.43点",
+          "url": "https://www.xinhuanet.com/fortune/20261210/795af662b4c34e83bfd19844887c997c/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "IT之家",
+          "date": "2026-12-10",
+          "title": "小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起",
+          "url": "https://www.ithome.com/1/040/111.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-10",
+          "title": "小米集團（01810）翌日披露報表（12 月 10 日購回 2,000,000 股）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001164_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvda-down-5pct-classified-hearing-ownership-model-form144",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：週四跌 5.46% 報 125.57 美元，回吐黃仁勳重返行政總裁後的升幅；黃仁勳出席眾議院情報委員會閉門聽證會，提出保留部分雲端客戶 AI 系統擁有權；財務總監提交 Form 144",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達（NVDA）12 月 10 日（星期四）收 125.57 美元（前收 132.82，約 −5.46%）。CNBC 報道，股價當日下午曾跌超過 5%，低見 124.50 美元，是年內低位；收市價比 11 月 23 日董事會重新聘任黃仁勳前的價位高 4 美仙，相關升幅已全部回吐；CNBC 並寫，輝達股價第四季累計跌約 45%。Reuters 報道，這是輝達過去七個交易日中第六次下跌。\n\nCNBC 報道，黃仁勳週四第三度在 10 天內到國會，出席眾議院情報委員會的機密聽證會。他在書面證詞中承認與一名懷疑是中國間諜的人士有婚外情，是「a serious personal mistake」。書面證詞並提出新安排：輝達會為較小型雲端服務商採用「端到端合規業務模式」，包括名為 Fleet Intelligence 的軟件追蹤；在這個模式下，輝達會提供完整的整合電腦系統，並在整個使用年期保留擁有權。聽證會後，委員會民主黨首席議員 Jim Himes 表示仍不清楚相關人士的身份；主席 Rick Crawford 表示對黃仁勳未能回答部分問題感到失望。Reuters 報道，輝達並表示數據中心合作夥伴在取得融資、土地及電力方面遇到困難。\n\n美國證監會提交紀錄顯示，輝達 12 月 10 日（美國時間）提交五份 Form 4：財務總監 Colette Kress、營運執行副總裁 Debora Shoquist、總法律顧問 Timothy Teter、首席商務官 Nicholas Parker 及首席會計主任 Scott Gawel，各自在 12 月 8 日獲授予受限制股份單位（交易代碼 A，價格 0），對應 12 月 9 日 8-K 披露的留任獎勵。同日另有一份 Form 144，顯示 Kress 擬於 12 月 10 日出售 34,912 股，市值約 438.39 萬美元，並寫明出售按 2026 年 6 月 16 日訂立、擬符合 10b5-1(c) 規則的出售計劃進行；表格亦列出她 9 月 17 日曾出售 34,918 股。",
+      "whyItMatters": "輝達週三補交 10-Q 後股價上升，週四卻再跌並創年內低位，顯示文件補交並未消除市場對調查及 AI 基建融資的疑慮。保留擁有權的安排是黃仁勳在證詞中提出的計劃，具體合約及適用範圍仍未見公司正式公告。Form 4 記錄的是獎勵授予，不是出售；Form 144 是擬出售通知，表示打算出售，不等於已經完成出售，而且按預先訂立的交易計劃進行。",
+      "whatToWatch": "今晚美國交易時段 NVDA 的表現；輝達有沒有公布保留擁有權模式的細節；董事會獨立調查及台灣交付出口合規檢視的後續披露；Kress 的擬出售其後有沒有相應的 Form 4。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-10",
+          "title": "Nvidia stock erases gains sparked by Jensen Huang's surprise return",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-10",
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters via Investing.com",
+          "date": "2026-12-10",
+          "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards",
+          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-10",
+          "title": "NVIDIA Form 144 — Colette Kress, proposed sale of 34,912 shares (approx. sale date 12/10/2026, Rule 10b5-1 plan dated June 16, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/primary_doc.xml"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-10",
+          "title": "NVIDIA Form 4 — Colette Kress, RSU award on 2026-12-08 (code A)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/wk-form4_1796940517.xml"
+        }
+      ]
+    },
+    {
+      "id": "msft-second-straight-drop-cleveland-research",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：週四跌 3.56% 報 441.60 美元，連跌兩日；研究機構 Cleveland Research 質疑 Copilot 及 E7 能否帶來足夠增量需求",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟（MSFT）12 月 10 日（星期四）收 441.60 美元（前收 457.89，約 −3.56%）；週三已跌約 3.98%。同日納斯達克綜合指數跌約 3.03%。\n\nYahoo 財經轉載 GuruFocus 文章寫，微軟股價週四早段跌約 1%，投資者衡量該公司能否把 AI 投資轉化為更廣泛的軟件及雲端增長，此前研究機構 Cleveland Research 作出審慎評估。該機構認為微軟 2027 財政年度第二季業務大致符合預期，但質疑 Copilot 及 E7 訂閱級別能否帶來足夠的增量需求；最近一次服務中斷亦可能對 Microsoft 365 構成壓力。Cleveland Research 並指 Azure 及 AI 相關銷售的成功率轉弱，並警告依賴外部運算容量可能帶來挑戰；不過亦認為微軟可透過更有紀律的開支、訂閱加價及控制營運成本改善盈利能力。美國證監會提交紀錄顯示，微軟最近一份 8-K 仍是 12 月 9 日的股東大會投票結果，12 月 10 日未見新提交。",
+      "whyItMatters": "微軟週三及週四連續兩日下跌，兩日都與美股大市同向下跌；週四的跌幅與納指相近，不能把跌幅只歸於單一消息。研究機構的季度中期觀察屬外部估計，並非公司公布的業績。「增量需求」是指新產品帶來的額外需求，而非取代原有產品的需求。",
+      "whatToWatch": "今晚美國交易時段 MSFT 的表現；微軟下次業績中 Azure 增長、Copilot 採用及資本開支的說法；微軟對歐盟 DMA 守門人規定的回應。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Yahoo Finance（轉載 GuruFocus）",
+          "date": "2026-12-10",
+          "title": "Microsoft Shares Fall as Copilot, Azure and Microsoft 365 Concerns Mount",
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-09",
+          "title": "Microsoft Form 8-K (Item 5.07) — latest 8-K on EDGAR as of this run",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "icbc-flat-hk-prime-rate-hike",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：週四 H 股跌 0.07% 報 7.505 港元；本港主要銀行上調最優惠利率，滙豐今日起生效",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行 H 股（1398）12 月 10 日（星期四）收 7.505 港元（前收 7.51，約 −0.07%）。新華社報道，中資金融股方面，中國銀行升 0.79%，建設銀行升 0.2%，工商銀行跌 0.07%，收報 7.5 港元。\n\n利率方面，滙豐宣布由今日（12 月 11 日）起把港元最優惠利率由 5.00% 上調至 5.125%；The Standard 報道，中銀香港將上調至 5.125%，下星期一生效。香港交易所披露易顯示，工商銀行最近的公告仍是 12 月 9 日有關獲中國證監會同意向特定對象發行 A 股註冊批覆的公告及其海外監管公告，12 月 10 至 11 日未見新公告。",
+      "whyItMatters": "香港最優惠利率上升，會影響以最優惠利率為基準的貸款；但內地銀行的主要業務在內地，香港利率變動對其整體影響未必直接。利率變動對銀行淨息差的影響視乎貸款及存款的定價，並非單向。向特定對象發行 A 股方面，「同意註冊」之後的發行價格、數量及完成日期仍待其後公布。",
+      "whatToWatch": "今日港股內銀板塊對週四美股急跌及本港加息的反應；工商銀行其後公布的 A 股發行價格、數量及完成公告；香港銀行拆息變化。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-10",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua 新華社",
+          "date": "2026-12-10",
+          "title": "港股10日跌0.08% 收报22424.43点（中资金融股）",
+          "url": "https://www.xinhuanet.com/fortune/20261210/795af662b4c34e83bfd19844887c997c/c.html"
+        },
+        {
+          "category": "company",
+          "publisher": "滙豐 HSBC",
+          "date": "2026-12-10",
+          "title": "滙豐上調港元最優惠利率由 5.00% 至 5.125%",
+          "url": "https://www.about.hsbc.com.hk/zh-hk/news-and-media/hsbc-raises-its-hong-kong-dollar-best-lending-rate-from-5-00-percent-to-5-125-percent"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-09",
+          "title": "中國工商銀行：關於向特定對象發行A股股票申請獲得中國證券監督管理委員會同意註冊批覆的公告（12 月 10 至 11 日未見新公告）",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120901289_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "form-144-proposed-sale",
+      "title": "擬出售證券通知",
+      "titleEn": "Form 144 (notice of proposed sale)",
+      "what": "Form 144 是美國上市公司的關聯人（例如董事、高管）或持有受限制股票的人士，在計劃按第 144 條規則出售股票時向美國證監會提交的通知。它說的是「打算賣」，不等於「已經賣了」；實際成交要看其後的 Form 4。",
+      "whyItMatters": "新手看到高管「擬出售」，容易以為是內部人士看淡公司。要分開看：通知還是成交；是否按事先訂立的 10b5-1 交易計劃進行；擬出售數量相對成交量及持股的大小。",
+      "whereToday": "輝達美國時間 12 月 10 日提交 Form 144：財務總監 Colette Kress 擬於 12 月 10 日出售 34,912 股，市值約 438.39 萬美元，並寫明按 2026 年 6 月 16 日訂立的 10b5-1 計劃進行。同日五份 Form 4 記錄的是高管獲授予受限制股票單位，不是出售。",
+      "whatToWatch": "其後有沒有相應的 Form 4 顯示擬出售是否完成；其他輝達內部人士有沒有新的申報。",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "notionUrl": "https://app.notion.com/p/43399f70bc568103a43dcd2073f58142"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 8-K (Item 8.01) — special committee discontinues evaluation of potential combination with Tesla",
+        "date": "2026-12-07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-10 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-10",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001164_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Microsoft announces quarterly dividend",
+        "date": "2026-12-02",
+        "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 144 — 財務總監 Colette Kress 擬出售 34,912 股（擬出售日期 2026-12-10；10b5-1 計劃）",
+        "date": "2026-12-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/primary_doc.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於向特定對象發行A股股票申請獲得中國證券監督管理委員會同意註冊批覆的公告",
+        "date": "2026-12-09",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120901289_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-11.mp3",
+  "audioScriptChars": 1760,
+  "audioVoice": "gTTS-zh-TW"
+}

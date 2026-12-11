@@ -1,198 +1,183 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
   "items": [
     {
-      "title": "科技新報：NVIDIA 財報文件揭露美政府調查，涉及 Megaspeed、出口管制及董事會決策",
-      "summary": "科技新報報道，輝達在最終截止日期前向美國證監會提交 10-Q，首度揭露加州聯邦檢察官曾於 2025 年 12 月向輝達送出大陪審團傳票，要求提供關於 Megaspeed 及相關實體與個人的資訊；文件亦寫到，公司正檢視一名台灣客戶的出口管制遵循情況，相關潛在罰款「在合理範圍內有可能發生，且金額可能相當重大」。",
+      "title": "科技新報：防堵 AI 晶片流入中國，輝達擬保留提供給區域型雲端的晶片所有權；黃仁勳第三度赴國會作證",
+      "summary": "科技新報報道，輝達執行長黃仁勳 12 月 10 日再度出席美國眾議院情報委員會閉門聽證會，這是他近期第三度接受國會質詢。為防堵晶片走私，黃仁勳在書面聲明中宣布，未來輝達將保留提供給區域型雲端服務商的 AI 晶片所有權，並定期檢查設備，以掌握晶片實際部署位置及使用者。聽證會後，民主黨首席議員 Jim Himes 把事件形容為「重大反情報災難」；共和黨眾議員 Pat Fallon 則說，黃仁勳不應繼續擔任輝達執行長。",
       "source": "科技新報",
-      "date": "2026-12-10",
-      "url": "https://finance.technews.tw/2026/12/10/nvidia-s-delayed-10-q-reveals-federal-probes-into-megaspeed-related-matters/",
+      "date": "2026-12-11",
+      "url": "https://technews.tw/2026/12/11/nvidia-retain-chip-ownership-block-ai-chips-china/",
       "tickers": [
         "NVDA"
       ],
-      "impact": "可能／市場關注：10-Q 把政府調查、傳票與出口合規檢視寫入正式披露，市場可能關注調查進度及潛在罰款規模。第三方·非公告。",
-      "newbieTake": "可留意美國時間 12 月 10 日黃仁勳出席眾議院情報委員會閉門聽證會後，有沒有新的披露。"
+      "impact": "可能／市場關注：輝達在書面證詞中提出改變與部分雲端客戶的合作模式，但國會議員的批評顯示審查壓力未減；保留所有權能否落實，市場可能關注合約細節與客戶反應。第三方·非公告。",
+      "newbieTake": "可留意輝達有沒有公布保留所有權模式的具體做法與適用範圍，以及國會後續會否提出新的出口管制要求。"
     },
     {
-      "title": "科技新報：內控重大缺失致財報延遲申報，輝達的挑戰才剛開始",
-      "summary": "科技新報報道，輝達 12 月 4 日提交財報延遲申報通知，主因是公司未依照行為準則及利益衝突政策申報私人關係，導致財務報告內部控制出現重大缺失；文章並提到，黃仁勳與輝達法務長在國會聽證會上對暫停向 Megaspeed 銷售晶片的說法不一致。",
-      "source": "科技新報",
+      "title": "ePrice 比價王：小米 18 標準版發表：6.4 吋機身、徠卡雙 2 億畫素相機，中國售價人民幣 5,499 元起",
+      "summary": "ePrice 報道，小米於 12 月 10 日晚間在中國發表小米 18 標準版。新機採用 6.4 吋平面 OLED 螢幕，搭載高通 Snapdragon 8 Elite Gen 6 處理器；主相機與支援 3.2 倍光學變焦的潛望式長焦鏡頭均為 2 億畫素，中國版電池容量 7,250mAh。12GB＋256GB 版建議售價人民幣 5,499 元，符合中國政府補貼資格者可用人民幣 4,999 元購入。",
+      "source": "ePrice 比價王",
       "date": "2026-12-10",
-      "url": "https://finance.technews.tw/2026/12/10/nvidia-internal-control-deficiencies-financial-report-delay-challenges/",
+      "url": "https://www.eprice.com.tw/mobile/talk/4568/5827721/1/",
+      "tickers": [
+        "1810"
+      ],
+      "impact": "可能／市場關注：小米 18 標準版定價人民幣 5,499 元起，國補後 4,999 元起；定價可作為觀察手機業務在記憶體成本上升下毛利壓力的參考之一。今日港股是發布後首個交易日。第三方·非公告。",
+      "newbieTake": "可留意小米 18 的首銷數據（如有），以及小米其後公布的手機業務毛利率。"
+    },
+    {
+      "title": "鉅亨網：輝達支持的 AI 雲端商 Nscale 融資卡關，暫停西維吉尼亞資料中心工程並取消 Anyscale 收購案",
+      "summary": "鉅亨網綜合外電報道，輝達支持的英國 AI 雲端業者 Nscale 因建設資金尚未到位，分階段暫停美國西維吉尼亞州 Monarch 資料中心園區工程，並預期 2027 年第一季完成融資後復工。報道指 Nscale 與輝達洽談的信用擔保尚未敲定，另考慮出售園區籌資；公司也已取消原訂 16.5 億美元收購 Anyscale 的交易，改採合作。根據申報文件，Anthropic 承諾在 2033 年前支付近 450 億美元租用該園區算力，但若算力未能如期交付，Anthropic 有權取消合約。",
+      "source": "鉅亨網",
+      "date": "2026-12-11",
+      "url": "https://news.cnyes.com/news/id/6689826",
       "tickers": [
         "NVDA"
       ],
-      "impact": "可能／市場關注：內控重大缺失屬控制流程問題；輝達其後提交的 10-Q 寫明，這些缺失沒有導致財務報表錯誤陳述。第三方·非公告。",
-      "newbieTake": "可留意輝達整改計劃（如委任首席合規官）的進度。"
+      "impact": "可能／市場關注：Nscale 因融資未到位而暫停工程，市場可能關注輝達的 neocloud 合作夥伴能否持續取得資金；Reuters 報道，週四美股急跌部分與 AI 基建融資憂慮有關。第三方·非公告。",
+      "newbieTake": "可留意 Nscale 融資進度及復工時間，以及輝達其後對 neocloud 客戶融資的說法。"
     },
     {
-      "title": "科技新報：AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
-      "summary": "科技新報報道，博通公布 2026 財年第四季業績，營收 354.42 億美元、年增 97%，其中 AI 半導體營收 223 億美元、年增 245%；執行長 Hock Tan 把 2027 財年全年 AI 營收預估由 1,150 億美元上調至 1,250 億美元。",
-      "source": "科技新報",
+      "title": "iThome：微軟 IIS 重大漏洞 NemesIIS 遭大規模利用，受影響主機逾 2,200 台、組織逾 2,000 個",
+      "summary": "iThome 報道，微軟 IIS 網頁伺服器的重大漏洞 NemesIIS（CVE-2026-142748）正在全球被大規模利用。資安公司 Huntress 公布，截至 12 月 10 日 2 時 30 分 UTC，已觀察到 2,261 台主機、2,064 個組織受攻擊影響，比 12 月 9 日 21 時 UTC 的 1,579 台伺服器、約 1,437 個組織增加 43%。這一波攻擊始於 12 月 9 日，距離微軟 12 月 8 日發布修補只隔一天；多數遭攻擊伺服器被用來測試能否執行程式碼，少數已出現部署 ASPX Web Shell、竊取雲端憑證、安裝挖礦程式 XMRig 等後續行動。",
+      "source": "iThome",
       "date": "2026-12-10",
-      "url": "https://finance.technews.tw/2026/12/10/broadcom-quarterly-earnings-ai-chip-revenue-surges-245/",
-      "tickers": [],
-      "impact": "可能／市場關注：客製化 AI 晶片需求的最新數據，可作為觀察 AI 基建投資的參考之一；博通並非 Active Watchlist 名單。第三方·非公告。",
-      "newbieTake": "可留意其他 AI 晶片及雲端業者其後公布的資本開支說法。"
+      "url": "https://www.ithome.com.tw/news/181200",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：漏洞在微軟發布修補一天後已遭大規模利用，使用 IIS 的機構可能需要優先確認修補。這是資安事件，與微軟業務表現沒有直接關係。第三方·非公告。",
+      "newbieTake": "可留意微軟或資安機構其後有沒有更新受影響範圍及修補指引。"
     },
     {
-      "title": "CNBC：Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "summary": "CNBC 報道，博通 2026 財年第四季業績優於預期，並預計下一季營收按年增長 100% 至 387 億美元，高於市場預期的 372 億美元；董事會並授權在 2027 年底前進行最高 200 億美元的股份回購。",
+      "title": "CNBC：美國眾議院以 197 比 224 否決推進 NDAA，晶片出口管制法案前景受阻",
+      "summary": "CNBC 報道，美國眾議院周四以 197 票贊成、224 票反對，否決推進載有晶片出口管制條文的年度《國防授權法案》（NDAA）。NDAA 納入 MATCH 法案、AI Overwatch 法案與 Chip Security 法案的內容，分別針對晶片製造設備、AI 晶片及對運算資源的遠端存取。CNBC 指出，這次投票令國會今年通過相關出口管制的希望下降，但並未完全終結；眾議院可修改後再表決，參議院也可推動自己的版本。",
       "source": "CNBC",
-      "date": "2026-12-10",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "date": "2026-12-11",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
       "tickers": [],
-      "impact": "可能／市場關注：CNBC 指博通股價過去四個月每月下跌，自 6 月高位以來跌逾三分之一，業績公布後盤後上升；市場對 AI 基建的看法仍有分歧。第三方·非公告。",
-      "newbieTake": "可留意博通股價在業績後的走勢，以及管理層對 AI 需求的後續說法。"
+      "impact": "可能／市場關注：眾議院否決推進 NDAA，令晶片出口管制相關條文今年內通過的前景受阻，但並非完全終結；出口管制政策的變化，市場可能關注對 AI 晶片業者海外銷售的影響。第三方·非公告。",
+      "newbieTake": "可留意眾議院會否修改後再表決，以及參議院版本的進度。"
     },
     {
-      "title": "科技新報：AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充",
-      "summary": "科技新報報道，AWS 12 月 1 日發表 Trainium3SR，由 Trainium3 處理 prefill、SRAM 晶片負責 decode；輝達同日宣布與 Cerebras 合作，以 GB300 搭配 CS-3 分工。文章指此架構仍受限於成本偏高與容量有限。",
+      "title": "科技新報：台積電 11 月營收約 5,619 億元、月減 4.3%，前 11 個月營收突破 5 兆元",
+      "summary": "科技新報報道，台積電公布 2026 年 11 月合併營收約新台幣 5,619.07 億元，較 10 月減少 4.3%，較 2025 年同期成長 63.5%。2026 年 1 至 11 月累計合併營收達新台幣 5 兆 475.24 億元，年增 45.3%。文章指出，按第三季法說會的第四季財測，第四季前兩個月的表現將有機會再創新高。",
       "source": "科技新報",
       "date": "2026-12-10",
-      "url": "https://technews.tw/2026/12/10/aws-nvidia-sram-disaggregated-inference-csp-architecture/",
+      "url": "https://finance.technews.tw/2026/12/10/tsmcs-november-revenue-retreats-from-highs-down-4-3-month-on-month/",
+      "tickers": [],
+      "impact": "可能／市場關注：台積電月營收是觀察半導體需求的其中一項數據；11 月按月回落，但按年仍增長 63.5%。第三方·非公告。",
+      "newbieTake": "可留意台積電 12 月營收及下次法說會對需求的說法。"
+    },
+    {
+      "title": "科技新報：智庫報告：中國對美國 AI 晶片的遠端存取約 13% 來自美國境內資料中心，字節跳動為主要使用者",
+      "summary": "科技新報報道，智庫「科技與治國方略中心」本月發布報告，估計中國對美國 AI 晶片的遠端存取中，約有 13% 來自美國境內資料中心，而美國商務部上月公布的遠端存取新規並未涵蓋這部分。研究人員推算，到 2026 年底，字節跳動透過美國雲端供應商租用的算力，將相當於約 6 萬顆輝達最新 Blackwell 晶片，但估算區間介於 1 萬顆至 20 萬顆。研究者指出，這種做法完全合法。",
+      "source": "科技新報",
+      "date": "2026-12-10",
+      "url": "https://technews.tw/2026/12/10/us-chip-smuggling-loopholes/",
       "tickers": [
         "NVDA"
       ],
-      "impact": "可能／市場關注：推論階段的分工架構，可能影響雲端業者選用 AI 晶片的方式；短期影響仍待觀察。第三方·非公告。",
-      "newbieTake": "可留意雲端業者有沒有公布採用這類分離式推論架構的客戶或規模。"
+      "impact": "可能／市場關注：遠端存取是出口管制討論的另一條路徑；智庫估算區間很闊（1 萬至 20 萬顆），屬第三方估計。第三方·非公告。",
+      "newbieTake": "可留意美國商務部或國會對遠端存取規則有沒有新的說法。"
     },
     {
-      "title": "T客邦：小米 18 預告發表：搭載高通 Snapdragon 8 Elite Gen 6 晶片與雙 2 億畫素徠卡鏡頭",
-      "summary": "T客邦報道，小米官方宣布小米 18 將於 12 月 10 日晚上 7 時發表；報道指新機在 Geekbench 資料庫中確認搭載高通 Snapdragon 8 Elite Gen 6 處理器，影像方面有望首次在標準版引入「雙 2 億畫素」方案。",
+      "title": "知新聞：捲入輝達 GB300 流向中國疑雲，技嘉董事長葉培城澄清：合約嚴禁轉運、未接獲調查通知",
+      "summary": "知新聞報道，外媒先前報道有搭載輝達 GB300 晶片的 AI 伺服器機櫃流入中國上海資料中心，經比對序號是由技嘉製造，引發市場聯想。技嘉董事長葉培城 12 月 10 日表示，技嘉出貨一向合法合規，合約載明不准轉運，若客戶擅自轉運將依法及依合約追究。技嘉傍晚發布重大訊息，指截至當日未接獲輝達就雙方交易提出涉及出口管制違規的疑義，也未接獲通知公司為相關審查或調查對象。",
+      "source": "知新聞",
+      "date": "2026-12-10",
+      "url": "https://www.knews.com.tw/news/E13D729EE42ABE5DE01D057E8D81C1E0",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：技嘉表示出貨合法合規、未接獲調查通知；GB300 流向疑雲屬報道及公司澄清，未見監管結論。第三方·非公告。",
+      "newbieTake": "可留意有沒有監管機構或輝達就相關伺服器流向作出正式說明。"
+    },
+    {
+      "title": "T客邦：OpenAI、微軟、NVIDIA 與 Notion 發起「可互操作上下文」工作小組，讓不同 AI 代理共用設定與成果",
+      "summary": "T客邦報道，OpenAI、微軟、NVIDIA 與 Notion 共同發起名為「可互操作上下文」（Interoperable Context）的工作小組，目標是讓使用者在不同 AI 代理之間切換時，能帶走既有的上下文資料。工作小組計畫採用並擴展現有標準，例如 MCP、AGENTS.md、Agent Skills 與 Agent Plugins，必要時開發新標準。公開信指出，對話歷史、記憶、個人化資料等可繼續保留在特定代理內部；Anthropic 與 Google 不在合作夥伴名單中。",
       "source": "T客邦",
-      "date": "2026-12-09",
-      "url": "https://www.techbang.com/posts/135535-xiaomi-18-launch-snapdragon-8-elite-200mp-leica",
+      "date": "2026-12-10",
+      "url": "https://www.techbang.com/posts/135573-openai-microsoft-nvidia-ai-agent-interoperability",
       "tickers": [
-        "1810.HK"
-      ],
-      "impact": "可能／市場關注：新機售價與配置，市場可能用來觀察小米手機業務在記憶體成本上升下的毛利壓力；正式售價待發布會公布。第三方·非公告。",
-      "newbieTake": "可留意今晚 7 時發布會公布的售價及之後的首銷數據。"
-    },
-    {
-      "title": "T客邦：Supermicro 針對美國司法部追加起訴書發布聲明",
-      "summary": "T客邦刊載美超微聲明：美超微稱 Megaspeed 於 2025 年 2 月已被列入其禁止往來名單，從來不是其客戶或終端使用者；三名被告以個人身分行事，已與美超微無關；美超微表示並未被指控有任何不當行為。",
-      "source": "T客邦",
-      "date": "2026-12-09",
-      "url": "https://www.techbang.com/posts/135580-supermicro-statement-doj-indictment",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：這是美超微的單方面聲明；美國司法部的替代起訴書仍是指控，被告在被證明有罪前推定無罪。第三方·非公告。",
-      "newbieTake": "可留意司法部案件的後續法庭進程。"
-    },
-    {
-      "title": "電子時報：Counterpoint Research: memory crunch reshapes 3Q26 smartphone and chipset markets",
-      "summary": "電子時報引述 Counterpoint Research 指，2026 年第三季全球 DRAM 與 NAND 記憶體嚴重短缺，令零件成本急升，全球智能手機出貨量按年下跌約 20%，是 2012 年以來最低的第三季水平。",
-      "source": "電子時報",
-      "date": "2026-12-09",
-      "url": "https://www.digitimes.com/news/a20261209VL224/2026-dram-chipset-nand-shipments.html",
-      "tickers": [
-        "1810.HK"
-      ],
-      "impact": "可能／市場關注：記憶體成本上升可能同時影響手機售價、毛利及需求，與小米等手機廠的新機定價相關。摘要根據電子時報公開摘要整理。第三方·非公告。",
-      "newbieTake": "可留意今晚小米 18 的售價，以及手機廠商對記憶體成本的說法。"
-    },
-    {
-      "title": "科技新報：記憶體全球五大廠長約全面擴張，產能提前鎖定到 2031 年",
-      "summary": "科技新報引述野村整理的資料指，三星電子、SK 海力士、美光、Sandisk 及鎧俠正加速透過多年期長約鎖定未來產能，並導入預付款、押金及價格下限等機制；五大廠第三季 DRAM 與 NAND 業務營業利益率均超過 71%。",
-      "source": "科技新報",
-      "date": "2026-12-09",
-      "url": "https://finance.technews.tw/2026/12/09/top-5-global-memory-manufacturers-expand-long-term-agreements-across-the-board/",
-      "tickers": [
-        "1810.HK"
-      ],
-      "impact": "可能／市場關注：記憶體廠以長約鎖定產能，可能令 2027 至 2028 年供需維持偏緊，下游手機廠的成本壓力可能持續。第三方·非公告。",
-      "newbieTake": "可留意記憶體合約價走勢，以及下游廠商的毛利率變化。"
-    },
-    {
-      "title": "電子時報：SEMI raises 2028 chip equipment sales forecast to US$279 billion",
-      "summary": "電子時報報道，SEMI 把 2028 年全球晶片製造設備銷售預測上調至 2,790 億美元，較 7 月預測的 2,295 億美元高 21.6%；DRAM 設備約佔上調幅度的 44%，因記憶體廠擴充用於 AI 的高頻寬記憶體（HBM）產能。",
-      "source": "電子時報",
-      "date": "2026-12-09",
-      "url": "https://www.digitimes.com/news/a20261209VL226/equipment-forecast-sales-semi-2028.html",
-      "tickers": [],
-      "impact": "可能／市場關注：設備銷售預測上調，反映晶片廠擴產計劃；預測本身會隨需求變化調整。摘要根據電子時報公開摘要整理。第三方·非公告。",
-      "newbieTake": "可留意主要晶片設備商其後公布的訂單或業績。"
-    },
-    {
-      "title": "科技新報：日月光投控連五個月營收締新猷，AI 先進封測續擴產",
-      "summary": "科技新報報道，日月光投控自結 11 月合併營收新台幣 950.3 億元，月增 7.2%、按年增 61.6%，連續五個月創單月新高；公司持續受惠 AI 高階晶片先進封裝和測試需求。",
-      "source": "科技新報",
-      "date": "2026-12-09",
-      "url": "https://finance.technews.tw/2026/12/09/ase-fr-2611/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：先進封測營收增長，可作為觀察 AI 晶片供應鏈需求的參考之一。第三方·非公告。",
-      "newbieTake": "可留意封測業者其後的月營收及擴產進度。"
-    },
-    {
-      "title": "科技新報：恩智浦示警晶片供應持續吃緊，地緣政治衝擊藉德星馬擴產強化供應鏈韌性",
-      "summary": "科技新報報道，恩智浦業務長 Andrew Hardy 表示，目前市場晶片供應反而更加吃緊，部分晶片交貨週期已開始拉長；恩智浦透過德國、新加坡及馬來西亞擴產，分散前段晶圓製造及後段封測產能。",
-      "source": "科技新報",
-      "date": "2026-12-09",
-      "url": "https://finance.technews.tw/2026/12/09/nxp-warns-of-continued-chip-supply-tightness/",
-      "tickers": [],
-      "impact": "可能／市場關注：車用、工業及物聯網晶片需求增加，可能令成熟製程晶片供應維持緊張。第三方·非公告。",
-      "newbieTake": "可留意各類晶片的交貨週期及新廠投產進度。"
-    },
-    {
-      "title": "電子時報：China weighs NAND tech export curbs that could hit Samsung, SK Hynix",
-      "summary": "電子時報報道，中國正考慮對 NAND 快閃記憶體設計技術實施出口限制，可能影響三星電子及 SK 海力士；報道指兩家公司曾向中國競爭對手長江存儲（YMTC）取得專利授權，相關提案涉及晶圓鍵合技術。",
-      "source": "電子時報",
-      "date": "2026-12-09",
-      "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
-      "tickers": [],
-      "impact": "可能／市場關注：若中國實施相關限制，記憶體供應鏈的技術合作可能受影響；目前仍屬「考慮」階段。摘要根據電子時報公開摘要整理。第三方·非公告。",
-      "newbieTake": "可留意中國有沒有正式公布相關出口限制。"
-    },
-    {
-      "title": "iThome：歐盟首次指定雲端服務守門人，AWS 與 Azure 須在半年內符合數位市場法",
-      "summary": "iThome 報道，歐盟執委會 12 月 8 日宣布把 AWS 與 Microsoft Azure 納入《數位市場法》（DMA）監管，兩家公司成為歐盟首批雲端運算服務守門人，須在 6 個月內使相關雲端服務符合 DMA 規範；歐盟希望藉此降低企業轉換雲端供應商的障礙。",
-      "source": "iThome",
-      "date": "2026-12-09",
-      "url": "https://www.ithome.com.tw/news/181150",
-      "tickers": [
+        "NVDA",
         "MSFT"
       ],
-      "impact": "可能／市場關注：守門人規定可能令客戶更容易轉換雲端供應商；MarketWatch 報道，分析師把微軟週三約 4% 的跌幅部分歸因於這項新規定。第三方·非公告。",
-      "newbieTake": "可留意微軟對歐盟規定的回應，以及下次業績中 Azure 的增長說法。"
+      "impact": "可能／市場關注：這是 AI 代理生態的標準化合作，目前尚未公布具體新標準或時間表。第三方·非公告。",
+      "newbieTake": "可留意工作小組有沒有發布標準草案，以及其他主要 AI 業者會否加入。"
     },
     {
-      "title": "iThome：微軟發布 12 月例行更新，揭露 1,329 個漏洞，包括 4 個零時差漏洞",
-      "summary": "iThome 報道，微軟 12 月 8 日發布 12 月例行更新，公布 1,329 個新漏洞，較上月 1,094 個增加約兩成；其中 4 個零時差漏洞需特別留意，包括 Exchange Server 可被用於欺騙的漏洞 CVE-2026-145693，該漏洞目前僅有緊急緩解措施，尚未有修補程式。",
-      "source": "iThome",
-      "date": "2026-12-09",
-      "url": "https://www.ithome.com.tw/news/181141",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：已遭利用而未有正式修補程式的漏洞，企業內部建置的郵件伺服器風險較高。第三方·非公告。",
-      "newbieTake": "可留意微軟有沒有就 CVE-2026-145693 發布正式修補程式。"
-    },
-    {
-      "title": "iThome：Nvidia 修補量子運算開發平臺 CUDA-Quantum 重大指令注入漏洞",
-      "summary": "iThome 報道，輝達 12 月 8 日修補量子運算開發平台 CUDA-Quantum 的重大漏洞 CVE-2026-24224（CVSS 3.1 評分 9.8 分），屬作業系統指令注入問題；0.14.2 及更早版本受影響，已在 0.15.0 及 0.16.0 版修補，目前尚無已知實際利用案例。",
-      "source": "iThome",
-      "date": "2026-12-09",
-      "url": "https://www.ithome.com.tw/news/181156",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：屬開發工具漏洞，目前未見實際利用案例；對業務的直接影響未有資料。第三方·非公告。",
-      "newbieTake": "可留意有沒有相關漏洞被利用的報告。"
-    },
-    {
-      "title": "富途快訊：英國新雲服務商 Nscale 暫停美國西弗吉尼亞州大型數據中心項目建設",
-      "summary": "富途快訊報道，新雲服務商 Nscale 暫停美國西弗吉尼亞州 Monarch 大型數據中心項目的建設，Nscale 稱在解決項目融資問題期間預計暫停施工，預計項目融資將在 2027 年第一季度完成；該項目將為 Anthropic 提供支持。原文來源：富途（未註明第三方）。",
+      "title": "富途快訊：得州 ERCOT 推遲 18 個 AI 相關開發項目，涉及約 11 吉瓦預計電力需求",
+      "summary": "富途快訊報道，在美國得州州長格雷格·阿博特下令審查數十億美元規模的項目後，得克薩斯州電力可靠性委員會（ERCOT）推遲了 18 個與人工智慧相關的開發項目，涉及約 11 吉瓦的預計電力需求。快訊指出，1 吉瓦相當於一座傳統核反應堆的發電容量。",
       "source": "富途快訊",
-      "date": "2026-12-10",
-      "url": "https://news.futunn.com/flash/1006963243/central-bank-of-the-ai-world-controversy-spreads-nscale-halts",
+      "date": "2026-12-11",
+      "url": "https://news.futunn.com/flash/1007088247/ercot-in-texas-us-postpones-18-ai-development-projects",
       "tickers": [],
-      "impact": "可能／市場關注：AI 數據中心項目的融資進度，可能影響相關算力交付時間表。第三方·非公告。",
-      "newbieTake": "可留意 Nscale 其後有沒有公布融資完成及復工時間。"
+      "impact": "可能／市場關注：電力供應是 AI 數據中心擴張的限制之一；電網營運機構推遲項目，可能令部分數據中心的接入時程延後，但快訊未說明審查範圍與恢復時間。第三方·非公告。",
+      "newbieTake": "可留意 ERCOT 審查的結果，以及相關 AI 數據中心項目何時恢復。"
+    },
+    {
+      "title": "科技新報：聯發科專利申請提出整合台積電 CoWoS-L 與英特爾 EMIB 的 AI 晶片封裝架構",
+      "summary": "科技新報引述外媒報道，聯發科近期提交一項美國專利申請，提出把英特爾 EMIB 矽橋嵌入有機載板，再於上方配置台積電 CoWoS-L 的重分佈層（RDL）中介層，讓部分或全部 HBM 配置於較低層的載板結構，騰出封裝面積容納更多運算晶粒。供應鏈消息另指，Google 正推動台積電與載板廠景碩共同開發類 EMIB 替代方案，兩家公司都沒有直接證實。",
+      "source": "科技新報",
+      "date": "2026-12-10",
+      "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+      "tickers": [],
+      "impact": "可能／市場關注：先進封裝是 AI 晶片的關鍵環節；專利申請只代表提出設計構想，不等於已量產或獲採用。第三方·非公告。",
+      "newbieTake": "可留意聯發科或其他業者有沒有公布採用相關封裝方案的產品。"
+    },
+    {
+      "title": "科技新報：長江存儲傳計劃在武漢新增 4 座晶圓廠，Omdia 估 2027 年底產能規模將超越 SK 海力士",
+      "summary": "科技新報報道，中國最大 NAND 快閃記憶體製造商長江存儲（YMTC）傳出計劃在武漢新增 4 座晶圓廠，整體廠區擴大至 7 座。根據 Omdia 預測，YMTC 單季 NAND 晶圓投入量將從 2026 年第一季的 34.5 萬片，增至 2027 年第四季的 66.6 萬片，屆時產能規模將超越 SK 海力士。報道稱 2026 年第三季全球 NAND 位元出貨量市占率，三星、SK 海力士及 YMTC 分別為 24%、21% 及 16%。",
+      "source": "科技新報",
+      "date": "2026-12-10",
+      "url": "https://technews.tw/2026/12/10/ymtcs-aggressive-capacity-expansion-set-to-surpass-sk-hynix/",
+      "tickers": [],
+      "impact": "可能／市場關注：長江存儲擴產屬報道及研究機構預測，若落實，可能影響全球 NAND 供應及價格。第三方·非公告。",
+      "newbieTake": "可留意長江存儲有沒有正式公布擴產計劃，以及 NAND 合約價走勢。"
+    },
+    {
+      "title": "科技新報：SK 海力士傳在馬來西亞檳城興建大型記憶體封測廠，分散集中於中國的後段產能",
+      "summary": "科技新報轉述韓媒《The Elec》：SK 海力士近期已敲定在馬來西亞檳城設廠，廠區占地約 33 萬平方公尺，土地收購協商接近尾聲。新廠主要負責記憶體封裝、測試及模組組裝，不涉及 HBM 等先進封裝，將是 SK 海力士首度在美國及中國以外的海外市場布局後段製程。報道指其海外傳統記憶體封測產能目前集中於中國。",
+      "source": "科技新報",
+      "date": "2026-12-10",
+      "url": "https://technews.tw/2026/12/10/sk-hynix-to-build-major-back-end-facility-in-malaysia/",
+      "tickers": [],
+      "impact": "可能／市場關注：這是韓媒引述的規劃，尚未見公司正式公告；若落實，SK 海力士的後段產能布局會更分散。第三方·非公告。",
+      "newbieTake": "可留意 SK 海力士有沒有正式宣布投資金額與完工時程。"
+    },
+    {
+      "title": "T客邦：AMD 啟動高層組織調整，李飛飛出任執行副總裁兼首席科學家",
+      "summary": "T客邦報道，AMD 宣布啟動高層組織調整，由 Mark Papermaster 升任總裁兼技術長；同時延攬李飛飛出任執行副總裁兼首席科學家，領導 AMD 研究院，整合先進技術與 AI 模型研究。Vamsi Boppana 掌管的 AI 事業部將擴大，整合 GPU 業務、架構、晶片設計、平台及系統工程；資料中心解決方案事業部負責人 Forrest Norrod 預計 2027 年 9 月退休。",
+      "source": "T客邦",
+      "date": "2026-12-10",
+      "url": "https://www.techbang.com/posts/135617-amd-appoints-fei-fei-li-to-lead-research",
+      "tickers": [],
+      "impact": "可能／市場關注：高層人事及組織調整，反映 AMD 對 AI 業務的組織安排；短期影響仍待觀察。第三方·非公告。",
+      "newbieTake": "可留意 AMD 其後業績中 AI 業務的說法。"
+    },
+    {
+      "title": "iThome：HashiCorp 資安事件延燒至雲端，HCP Terraform 遭未經授權存取並暫停服務",
+      "summary": "iThome 報道，HashiCorp 於 12 月 9 日更新安全公告，確認旗下雲端基礎設施管理服務 HCP Terraform 遭未經授權存取，並已暫停服務。事件源於 12 月 5 日發現持續整合（CI）系統出現惡意活動，當時已限制新版軟體發布。HashiCorp 確認自行部署及地端部署的 Terraform、Vault 等產品未受影響，並完成多項官方發布軟體及外掛程式的完整性驗證，未發現已發布軟體遭竄改的證據。",
+      "source": "iThome",
+      "date": "2026-12-10",
+      "url": "https://www.ithome.com.tw/news/181201",
+      "tickers": [],
+      "impact": "可能／市場關注：雲端基礎設施管理服務暫停，可能影響使用 HCP Terraform 的開發團隊；HashiCorp 表示自行部署及地端產品未受影響。第三方·非公告。",
+      "newbieTake": "可留意 HashiCorp 其後公布的調查結果及服務恢復時間。"
+    },
+    {
+      "title": "iThome：全球逾 3.4 萬台 Exchange Server 暴露於零時差漏洞威脅，台灣有 559 台",
+      "summary": "iThome 報道，針對微軟 12 月 6 日揭露的 Exchange Server 零時差漏洞 CVE-2026-145693，資安監測機構 Shadowserver 12 月 9 日掃描發現，全球仍有 34,836 台存在此漏洞的 Exchange Server 暴露於公開網路，其中美國約 8,000 台、德國約 6,700 台，台灣 559 台、排名全球第 14。此漏洞是網頁收信介面 OWA 的跨網站指令碼（XSS）漏洞，攻擊者可寄送特製郵件，誘使使用者開啟後執行惡意 JavaScript。",
+      "source": "iThome",
+      "date": "2026-12-10",
+      "url": "https://www.ithome.com.tw/news/181190",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：零時差漏洞仍有大量未修補的 Exchange 伺服器暴露在公開網路，機構可能需要盡快安裝修補。第三方·非公告。",
+      "newbieTake": "可留意微軟或資安機構其後有沒有更新漏洞利用情況。"
     }
   ]
 }
