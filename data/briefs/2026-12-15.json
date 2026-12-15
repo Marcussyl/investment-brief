@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "id": "monday-closes-us-down-hk-up-ppi-tonight",
+      "ticker": "SPYM",
+      "title": "星期一（12 月 14 日）收市：美股三大指數跌逾 1%，標普及道指跌入調整區間；港股恒指升 0.47%，恒生科技指數升 2.04%；美國 11 月 PPI 今晚公布",
+      "summary": "Yahoo Finance 歷史日線顯示，美國 12 月 14 日（星期一）收市：道指收 48,499.55 點（前收 48,993.88，約 −1.01%）、標普 500 收 6,984.58 點（前收 7,066.17，約 −1.15%）、納斯達克綜合指數收 23,308.75 點（前收 23,587.96，約 −1.18%）。持倉 ETF：SPYM 收 81.77 美元（前收 82.69，約 −1.11%），VEU 收 75.74 美元（前收 76.54，約 −1.05%）。\n\nCNBC 報道，美股星期一早段曾明顯上升，其後升幅全部回吐；金融股及科技股拖累大市，市場擔心 AI 基建的融資問題，加上通脹頑固及聯儲局官員預期明年再加息兩次。CNBC 又指，Oracle 在星期一收市後公布業績，Micron 星期四（12 月 17 日）公布業績。富途轉載的美股收市報道標題寫道，標普及道指跌入調整區間（由高位累計下跌 10% 或以上）。\n\n港股方面，新華社報道，恒生指數 12 月 14 日升 104.96 點，收報 22,332.37 點，升 0.47%；恒生科技指數升 2.04%，收報 3,632.82 點。港台報道，汽車股造好，金融股及公用股受壓。富途快訊顯示，恒指期貨夜盤收跌 0.62%，報 22,157 點，低水 175 點。\n\n本週數據：CNBC 上週的前瞻報道指，11 月美國生產者物價指數（PPI）星期二（12 月 15 日）公布，11 月零售銷售星期三（12 月 16 日）公布。\n\n香港宏觀（已勾選：聯儲局與金管局、美元港元聯繫匯率）：金管局數據顯示，12 月 14 日基本利率 4.50%，兌換保證賣出價 7.85、買入價 7.75，隔夜拆息 2.90%，一個月期拆息定價約 3.71%，收市總結餘 540.65 億港元。Yahoo Finance 顯示，美元兌港元 12 月 15 日早上約 7.8335。",
+      "whyItMatters": "美股星期一先升後跌，反映市場情緒反覆。SPYM 追蹤標普 500，指數下跌時 ETF 通常同步下跌。今晚的 PPI 會影響市場對聯儲局加息的預期，而利率預期會影響科技股及黃金等資產。港股與美股星期一走勢不同，持倉之間的表現可以有明顯分別。",
+      "whatToWatch": "今日（12 月 15 日）港股表現及恒指夜期低水；今晚（香港時間）美國 11 月 PPI；星期三（12 月 16 日）美國 11 月零售銷售；星期四（12 月 17 日）Micron 業績及商務部長國會作證；Oracle 業績後的盤後及今晚表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "Historical daily closes: Dow, S&P 500, Nasdaq, SPYM, VEU",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-14",
+          "title": "Stock market news for Dec. 14, 2026: Dow drops nearly 500 points as tech and bank stocks flounder",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+        },
+        {
+          "category": "news",
+          "publisher": "富途資訊（版權：華爾街見聞）",
+          "date": "2026-12-15",
+          "title": "美股收盘｜三大指数跌超1%，标普、道指跌入调整区间；费半指数跌超3%，英伟达创年内新低",
+          "url": "https://news.futunn.com/post/1007335378/us-stocks-close-the-three-major-indices-fell-more-than"
+        },
+        {
+          "category": "news",
+          "publisher": "新華網",
+          "date": "2026-12-14",
+          "title": "港股14日涨0.47% 收报22332.37点",
+          "url": "https://www.news.cn/gangao/20261214/8bb96b0f7bd7401ebdc1d18d603d62d1/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-14",
+          "title": "港股高收104點　汽車股造好　金融及公用股受壓",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881468-20261214.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-15",
+          "title": "恒指期货夜盘收跌0.62%，报22157点，低水175点",
+          "url": "https://news.futunn.com/flash/1007322822/hang-seng-index-futures-closed-down-0-62-in-the"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-11",
+          "title": "Stock market next week: Outlook for Dec. 14-18, 2026",
+          "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+        },
+        {
+          "category": "official",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-14",
+          "title": "Daily monetary statistics (API): 14 Dec 2026 base rate, HIBOR, aggregate balance",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?sortby=end_of_date&sortorder=desc&pagesize=3"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-15",
+          "title": "USD/HKD quote",
+          "url": "https://finance.yahoo.com/quote/HKD%3DX/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-starship-flight-16-earliest-dec-20-official",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：星期一收 146.95 美元，升 1.51%；SpaceX 公布星艦第 16 次試飛最早 12 月 20 日，仍待監管批准；證監會未見新提交",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 14 日（星期一）收 146.95 美元（前收 144.76，約 +1.51%）。\n\nSpaceX 在星艦第 16 次試飛的專頁表示，試飛最早於星期日 12 月 20 日進行，仍待監管批准；75 分鐘的發射窗口於美國中部時間下午 3 時（美國東部時間下午 4 時，即香港時間星期一 12 月 21 日早上 5 時）開始。SpaceX 目前計劃在 12 月 20 日、21 日及 22 日嘗試發射，如有需要，之後會暫停至 2027 年 1 月 4 日再恢復。Ars Technica 12 月 14 日報道，這次試飛會載 24 顆 Starlink V3 衛星，並調整助推器返回的程序；上一次試飛成功首次用發射塔接住星艦上層，但超級重型助推器未能被接住。\n\n富途快訊 12 月 14 日早上報道，SpaceX 的 USSF-321 任務發射升空。富途快訊 12 月 14 日晚上亦報道，富國銀行把 SpaceX 目標價由 274 美元下調至 240 美元；這是券商意見，不是公司公告，本簡報不轉述為買賣建議。\n\n美國證監會提交紀錄顯示，SpaceX 最近一份提交仍是美國時間 12 月 11 日的 Form 4；12 月 12 日至 15 日早上未見新提交。",
+      "whyItMatters": "SpaceX 公布的日期仍寫明「待監管批准」，而且列明後備日期，表示發射時間仍可能更改。星艦試飛的結果會影響市場對 SpaceX 未來業務（例如 Starlink）進度的看法，但單次試飛不等於業務已產生收入。",
+      "whatToWatch": "發射日期有沒有更改，監管批准有沒有公布；12 月 20 日至 22 日（美國時間）的試飛結果，包括助推器及星艦上層的回收；SpaceX 有沒有新的 8-K 或 Form 4；今晚 SPCX 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "SPCX historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-12-14",
+          "title": "Starship Flight 16 (launch page): as soon as Sunday, December 20, pending regulatory approval",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        },
+        {
+          "category": "news",
+          "publisher": "Ars Technica",
+          "date": "2026-12-14",
+          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-14",
+          "title": "SpaceX(SPCX.O)：USSF-321任务发射升空",
+          "url": "https://news.futunn.com/flash/1007257144/spacex-spcxo-ussf-321-mission-launched"
+        },
+        {
+          "category": "third-party",
+          "publisher": "富途快訊",
+          "date": "2026-12-14",
+          "title": "富国银行：将SpaceX(SPCX.O)目标价从274美元下调至240美元（第三方·非公告）",
+          "url": "https://news.futunn.com/flash/1007296412/wells-fargo-co-lowered-the-target-price-for-spacex-spcxo"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-11",
+          "title": "SpaceX EDGAR filings: latest submission Form 4 (filed 11 Dec 2026)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412"
+        }
+      ]
+    },
+    {
+      "id": "gld-falls-dollar-strength-hawkish-fed-ppi-tonight",
+      "ticker": "GLD",
+      "title": "GLD（持倉）：星期一收 335.36 美元，跌 1.59%；路透指美元走強及市場預期聯儲局維持高利率，拖累金價約 2%",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）12 月 14 日（星期一）收 335.36 美元（前收 340.79，約 −1.59%）。\n\n路透 12 月 14 日報道，金價星期一跌約 2%，美元強勢對金價構成壓力，而能源價格上升引起的通脹憂慮，支持市場預期聯儲局會維持高利率。報道引述分析指，美元指數升至逾 20 個月高位，加上市場預期 2027 年至少再加息兩次，對黃金構成明顯阻力。路透並指，市場預期聯儲局 1 月加息的機會率為 85%，美國 PPI 星期二公布。USA Today 數據顯示，現貨金美國東部時間 12 月 14 日下午 4 時報每盎司 3,662.76 美元，跌 2.01%。\n\nYahoo Finance 顯示，美國黃金期貨在香港時間 12 月 15 日早上 8 時 18 分左右報每盎司 3,695.50 美元。期貨價與現貨價不同，兩者不能直接比較。",
+      "whyItMatters": "黃金本身不支付利息，市場預期利率維持高位甚至再加息時，持有黃金的機會成本較高。美元強勢亦會令以其他貨幣購買黃金的成本上升。GLD 持有實金，價格大致跟隨金價，但不等於現貨金價本身。",
+      "whatToWatch": "今晚（香港時間）美國 11 月 PPI 對加息預期的影響；美元指數會否維持高位；本週歐洲央行、英倫銀行及日本央行的議息結果；GLD 今晚美股的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "GLD historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters",
+          "date": "2026-12-14",
+          "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+          "url": "https://www.reuters.com/5f374b32b07b/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
+        },
+        {
+          "category": "news",
+          "publisher": "USA Today",
+          "date": "2026-12-14",
+          "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026",
+          "url": "https://www.usatoday.com/story/money/investing/2026/12/14/gold-price-on-december-14-2026/93227228007/"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-15",
+          "title": "Gold futures (GC=F) quote",
+          "url": "https://finance.yahoo.com/quote/GC%3DF/history/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-jumps-4-56-auto-stocks-buybacks",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：星期一收 25.20 港元，升 4.56%；港台指小米升近 5%，是大型科技股中表現較好的一隻；12 月 12 日至 15 日早上披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，小米（1810）12 月 14 日（星期一）收 25.20 港元（前收 24.10，約 +4.56%），成交約 1.54 億股。\n\n港台報道，恒生科技指數收市升 2%，大型科技股個別發展，表現較好的小米升近 5%；汽車股造好。巴士的報道，小米星期一開市約一小時內有大戶掃入逾 1.8 億元股份；小米上星期五（12 月 11 日）以每股 23.98 至 24.2 港元購回 200 萬股，涉資約 4,819.73 萬港元，自 12 月 10 日以來連續兩日購回，合共 400 萬股。同花順一篇由 AI 整理的異動解讀，把當日升幅歸因於汽車股普漲、小米 18 首銷表現及連續購回；這屬第三方整理，未核實。\n\n富途快訊顯示，12 月 14 日南向資金大幅淨買入 50.69 億元人民幣，港股通（滬）方面小米集團淨賣出額居首，金額為 2.84 億港元。\n\n披露易紀錄顯示，小米最近一份公告仍是 12 月 11 日晚上 6 時 27 分的翌日披露報表（當日購回 2,000,000 股）；12 月 12 日至 15 日早上未見新公告。",
+      "whyItMatters": "單日升幅可以由多種因素造成，媒體的歸因是事後解讀，不一定是真正原因。南向資金的淨賣出與股價上升同時出現，說明不同類別的投資者可以有不同方向。股份購回是公司用資金買回自己的股份，但購回規模相對每日成交較小。",
+      "whatToWatch": "小米其後的翌日披露報表有沒有繼續購回；今日港股及汽車股表現；小米有沒有公布小米 18 系列的官方銷量；記憶體價格對手機成本的影響。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "1810.HK historical daily closes and volume",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-14",
+          "title": "港股高收104點　汽車股造好　金融及公用股受壓",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881468-20261214.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "巴士的報",
+          "date": "2026-12-14",
+          "title": "小米升逾3.7%　早段大戶掃貨涉入1.8億元",
+          "url": "https://www.bastillepost.com/hongkong/article/17391306-%e5%b0%8f%e7%b1%b3%e5%8d%87%e9%80%be3-7-%e6%97%a9%e6%ae%b5%e5%a4%a7%e6%88%b6%e6%8e%83%e8%b2%a8%e6%b6%89%e5%85%a51-8%e5%84%84%e5%85%83"
+        },
+        {
+          "category": "third-party",
+          "publisher": "同花順（花解異動，AI 整理）",
+          "date": "2026-12-14",
+          "title": "【异动解读】小米集团-W12月14日大涨：汽车股普涨+小米18首销翻倍+连续回购（未核實）",
+          "url": "https://news.10jqka.com.cn/20261214/c11743890379.shtml"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-14",
+          "title": "南向资金今日大幅净买入50.69亿元……小米集团-W净卖出额居首，金额为2.84亿港元",
+          "url": "https://news.futunn.com/flash/1007286493/southbound-capital-recorded-significant-net-buying-of-rmb-5-069"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-11",
+          "title": "小米集團（01810）翌日披露報表（12 月 11 日購回 2,000,000 股）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvda-falls-3-07-senators-export-licenses-form-144",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：星期一收 123.62 美元，跌 3.07%；報道指兩黨參議員促商務部暫停或撤銷涉華晶片出口許可；高級管理人員提交 Form 144 擬出售通知",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達（NVDA）12 月 14 日（星期一）收 123.62 美元（前收 127.53，約 −3.07%）。News1 報道，費城半導體指數同日跌 3.07%，AI 基建融資的不確定性再次拖累晶片股。\n\nInvesting.com 及韓國《Financial News》報道，美國民主黨參議員 Elizabeth Warren、Andy Kim 及共和黨參議員 Jim Banks、John Kennedy 致函商務部長 Lutnick，要求立即撤銷或暫停涉及經中國及東南亞中間商的輝達 AI 晶片及伺服器出口許可；報道引述《華盛頓郵報》。富途快訊 12 月 15 日凌晨報道，美國司法部長表示將與商務部合作，繼續調查輝達。商務部長 Lutnick 預計星期四（12 月 17 日）出席參議院委員會作證。\n\n富途快訊 12 月 14 日晚上報道，輝達收購印度 Larsen & Toubro 旗下 LTN Compute 14% 股權；Reuters 經 moomoo 轉載的快訊指，認購後輝達將持有 LTN Compute 14.04% 股權。\n\n美國證監會提交紀錄顯示，輝達美國時間 12 月 14 日提交一份 Form 144：高級管理人員 Timothy S. Teter 擬出售 30,463 股普通股，總市值約 391.5 萬美元，擬出售日期為 12 月 14 日，股份來自 PSU／RSU。Form 144 是擬出售通知，不等於已完成出售。",
+      "whyItMatters": "出口許可決定輝達可以向哪些客戶出售產品，參議員的要求不等於商務部已採取行動。AI 基建融資問題會影響購買輝達晶片的客戶能否按計劃擴建。Form 144 只是通知擬出售，實際交易要看其後的 Form 4。",
+      "whatToWatch": "商務部有沒有回應參議員的要求；星期四（12 月 17 日）商務部長的國會作證；Teter 其後有沒有提交 Form 4 記錄實際出售；今晚 NVDA 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "News1（English）",
+          "date": "2026-12-14",
+          "title": "Chip Stocks Plunge on AI Investment Funding Concerns; Philadelphia Semiconductor Index Falls 3.07%",
+          "url": "https://www.news1.kr/en/world/1000021854"
+        },
+        {
+          "category": "news",
+          "publisher": "Investing.com",
+          "date": "2026-12-14",
+          "title": "Nvidia erases Huang comeback rally—and then some",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-erases-huang-comeback-rallyand-then-some-5085957"
+        },
+        {
+          "category": "news",
+          "publisher": "Financial News（English）",
+          "date": "2026-12-15",
+          "title": "U.S. Nvidia Shares Hit a 19-Month Low, Face Threat of Export Suspension",
+          "url": "https://en.fnnews.com/news/202612150726209170"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-15",
+          "title": "美国司法部长布兰奇：将与商务部合作，继续调查英伟达(NVDA.O)",
+          "url": "https://news.futunn.com/flash/1007326918/us-attorney-general-garland-will-cooperate-with-the-department-of"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-14",
+          "title": "英伟达(NVDA.O)收购印度拉森特博洛（Larsen & Toubro）旗下LTN Compute 14%的股权",
+          "url": "https://news.futunn.com/flash/1007308171/nvidia-nvdao-acquired-a-14-stake-in-ltn-compute-a"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-14",
+          "title": "Form 144 — 高級管理人員 Timothy S. Teter 擬出售 30,463 股（擬出售日期 2026-12-14）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001326/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "id": "msft-falls-2-66-azure-storage-restored-m365-dns-issue",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：星期一收 428.19 美元，跌 2.66%；Azure 儲存故障星期一恢復；其後 Microsoft 365 因西歐 Azure 網絡問題受影響，微軟其後確認已解決",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟（MSFT）12 月 14 日（星期一）收 428.19 美元（前收 439.91，約 −2.66%）。\n\n富途快訊 12 月 14 日下午報道，微軟表示在影響部分客戶的 Azure 儲存故障後，服務已恢復；微軟發言人早前表示客戶數據不存在丟失風險。iThome 報道，印度航空公司 IndiGo 因 Azure 儲存事故影響相關系統，取消逾 260 個航班。\n\nTechCrunch 12 月 14 日報道，Azure 故障解決後，微軟表示正在調查另一宗影響多項 Microsoft 365 服務（包括 Teams 及網上版 Office）的問題，大部分報告來自歐洲。微軟其後確認，問題涉及西歐 Azure Front Door 網絡路由層。富途快訊 12 月 15 日凌晨報道，微軟確認由西歐 Azure DNS 網絡問題導致多項 Microsoft 365 服務受影響的問題已解決。微軟未說明這宗事故與較早的 Azure 儲存故障是否有關。\n\n美國證監會提交紀錄顯示，微軟最近的提交仍是 12 月 11 日的 Form 4；12 月 12 日至 15 日早上未見新提交。",
+      "whyItMatters": "Azure 及 Microsoft 365 是微軟的雲端及企業服務。短時間內出現多於一宗服務事故，可能引起企業客戶關注服務穩定性，但單日股價變化不一定由事故造成。",
+      "whatToWatch": "微軟有沒有公布兩宗事故的根本原因及事故報告；Azure 及 Microsoft 365 其後有沒有再出現服務問題；今晚 MSFT 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-14",
+          "title": "微软(MSFT.O)：（就Azure存储问题）在影响部分客户的Azure存储故障后，服务已恢复",
+          "url": "https://news.futunn.com/flash/1007264786/microsoft-msfto-regarding-azure-storage-issues-services-have-been-restored"
+        },
+        {
+          "category": "news",
+          "publisher": "iThome",
+          "date": "2026-12-14",
+          "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
+          "url": "https://www.ithome.com.tw/news/181275"
+        },
+        {
+          "category": "news",
+          "publisher": "TechCrunch",
+          "date": "2026-12-14",
+          "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-15",
+          "title": "微软(MSFT.O)：我们已确认，西欧Azure DNS网络问题导致多项微软365服务受影响的问题已得到解决",
+          "url": "https://news.futunn.com/flash/1007318979/microsoft-msfto-we-have-confirmed-that-the-issues-affecting-multiple"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-11",
+          "title": "Microsoft EDGAR filings: latest submission Form 4 (filed 11 Dec 2026)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019"
+        }
+      ]
+    },
+    {
+      "id": "icbc-edges-down-financials-under-pressure",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：星期一收 7.49 港元，跌 0.40%；港台指金融股受壓；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行（1398）12 月 14 日（星期一）收 7.49 港元（前收 7.52，約 −0.40%）。\n\n新華社報道，中資金融股方面，中國銀行跌 0.88%，建設銀行跌 1.43%，工商銀行跌 0.4%。港台報道，金融股及公用股受壓。\n\n披露易紀錄顯示，工商銀行最近的公告仍是 12 月 9 日的「關於向特定對象發行A股股票申請獲得中國證券監督管理委員會同意註冊批覆的公告」；12 月 10 日至 15 日早上未見新公告。",
+      "whyItMatters": "內銀股的單日表現受整體金融板塊氣氛影響。工商銀行向特定對象發行 A 股會增加股份數目，後續進展要看公司公告。",
+      "whatToWatch": "今日內銀股及金融板塊表現；工商銀行向特定對象發行 A 股的後續進展公告。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-14",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華網",
+          "date": "2026-12-14",
+          "title": "港股14日涨0.47% 收报22332.37点",
+          "url": "https://www.news.cn/gangao/20261214/8bb96b0f7bd7401ebdc1d18d603d62d1/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-14",
+          "title": "港股高收104點　汽車股造好　金融及公用股受壓",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881468-20261214.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-09",
+          "title": "中國工商銀行：關於向特定對象發行A股股票申請獲得中國證券監督管理委員會同意註冊批覆的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120901289_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "market-correction",
+      "title": "調整區間（market correction）",
+      "titleEn": "Market correction",
+      "what": "「調整」（correction）是市場上常用的說法，指指數或股價由之前的高位下跌至少 10%，但未達到 20%。下跌達到或超過 20%，市場通常稱為「熊市」（bear market）。這是市場慣用的分界，不是法律定義。單日升跌幅與「距高位的跌幅」是兩回事。",
+      "whyItMatters": "看到「跌入調整區間」的標題，不代表當天大跌，而是指由高位累計的跌幅超過一個慣用水平。調整可能在之後回升，也可能繼續下跌，本身不預示之後的方向。持有追蹤指數的 ETF（例如 SPYM）時，指數的累計跌幅會反映在 ETF 價格上。",
+      "whereToday": "富途 12 月 15 日早上的美股收市報道標題寫道：三大指數跌超 1%，標普、道指跌入調整區間。標普 500 12 月 14 日收 6,984.58 點，跌 1.15%；道指收 48,499.55 點，跌 1.01%。",
+      "whatToWatch": "標普 500 及道指距高位的累計跌幅有沒有繼續擴大；今晚美國 11 月 PPI 及明天的零售銷售對美股的影響；SPYM 與標普 500 的走勢是否一致。",
+      "relatedTickers": [
+        "SPYM"
+      ],
+      "notionUrl": "https://app.notion.com/p/43799f70bc5681b6b9fdd4d56c1b703b"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 財務總監 Bret W. Johnsen 以慈善捐贈方式轉出 7,401 股 A 類股（代碼 G，2026-12-10）",
+        "date": "2026-12-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/tm2631805-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 財務總監 Amy Hood 以贈與方式轉出 22,117 股（代碼 G，2026-12-10）",
+        "date": "2026-12-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000276/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 144 — 高級管理人員 Timothy S. Teter 擬出售 30,463 股普通股（擬出售日期 2026-12-14）",
+        "date": "2026-12-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001326/primary_doc.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於向特定對象發行A股股票申請獲得中國證券監督管理委員會同意註冊批覆的公告",
+        "date": "2026-12-09",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120901289_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-15.mp3",
+  "audioScriptChars": 1128,
+  "audioVoice": "gTTS-zh-TW"
+}

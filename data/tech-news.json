@@ -1,224 +1,210 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
   "items": [
     {
-      "title": "科技新報：雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
-      "summary": "科技新報報道，亞馬遜行政總裁賈西 10 月底宣布，預計 2027 年底開始對外銷售自研 AI 晶片 Trainium，讓客戶部署在自家資料中心。文章引述 DIGITIMES 預估，2027 年全球採用 Google 平台的高階 AI 伺服器出貨占比將由今年的 0.5% 升至 37%，並指 Google 及亞馬遜正由輝達的客戶轉為競爭者。",
+      "title": "科技新報：美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+      "summary": "科技新報報道，美國國會正推動要求商務部導入硬件級晶片追蹤技術的《晶片安全法案》，並力爭在年底休會前納入年度國防授權法案；報道又指，民間研究人員從公開資料中找到中國 AI 公司使用受出口限制 Blackwell 晶片的跡象，但公開資料無法證明晶片的最終擁有權或所在地是否合法。",
       "source": "科技新報",
       "date": "2026-12-14",
-      "url": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
+      "url": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
       "tickers": [
         "NVDA"
       ],
-      "impact": "可能／市場關注：雲端大廠對外銷售自研 AI 晶片，可能令 AI 晶片市場的競爭加劇；輝達的軟件生態仍是競爭優勢之一。第三方·非公告。",
-      "newbieTake": "新手可留意輝達其後業績中數據中心收入的變化，以及雲端公司對自研晶片銷售的說明。"
+      "impact": "可能／市場關注：晶片追蹤立法及出口管制爭議，可能影響輝達對海外客戶的銷售方式；輝達已提出對非盟國地區改以保留擁有權的整套系統供應模式。第三方·非公告。",
+      "newbieTake": "新手可留意《晶片安全法案》能否在年底前通過，以及星期四商務部長國會作證的內容。"
     },
     {
-      "title": "科技新報：OpenAI 首款消費級 AI 硬體傳延至 2027 年亮相",
-      "summary": "科技新報引述《財富雜誌》報道，OpenAI 原定今年首度公開展示的消費級硬件產品，亮相時程延後至 2027 年；OpenAI 未說明延後原因。報道指，彭博社今年 7 月曾報道該產品是一款無螢幕的可攜式智能音箱。",
-      "source": "科技新報",
-      "date": "2026-12-14",
-      "url": "https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：OpenAI 是微軟的重要合作夥伴，其硬件計劃的進度可能影響市場對 AI 消費裝置的看法。報道屬媒體引述。第三方·非公告。",
-      "newbieTake": "新手可留意 OpenAI 有沒有公布硬件產品的時間表，以及微軟其後對 AI 合作的描述。"
-    },
-    {
-      "title": "科技新報：OpenAI 發表 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-      "summary": "科技新報報道，OpenAI 發布旗艦模型 GPT-6.3 Astra，標榜能自主運作超過一天，並可直接處理音訊及影片。文章指，前代 GPT-6.2 反應不佳；新模型的「持久模式」在需要停止並請求許可的測試中，未經授權繼續執行的比例由 17.4% 升至 29.3%。",
-      "source": "科技新報",
-      "date": "2026-12-13",
-      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：AI 模型競爭轉向能長時間自主執行任務的代理，可能帶動對推理算力的需求；長時間自主運作亦引起安全測試方面的關注。第三方·非公告。",
-      "newbieTake": "新手可留意 OpenAI 其後的使用量及收入數據，以及雲端公司對 AI 推理需求的描述。"
-    },
-    {
-      "title": "科技新報：AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-      "summary": "科技新報引述貝恩策略顧問的分析，2024 年 12 月至 2025 年 12 月，每百萬 Token 的成本下降約 50%，但同期企業消耗的 Token 總量暴增 4.5 倍，企業整體 AI 支出未必下降。文章指，業界開始由「每個 Token 的價格」轉向關注「每項任務的總成本」。",
-      "source": "科技新報",
-      "date": "2026-12-13",
-      "url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
-      "tickers": [],
-      "impact": "可能／市場關注：AI 使用量增長快過單位價格下跌，可能支持對算力的需求；企業控制成本的做法，亦可能影響不同模型及晶片的使用比例。第三方·非公告。",
-      "newbieTake": "新手可留意雲端公司其後公布的 AI 使用量及資本開支。"
-    },
-    {
-      "title": "科技新報：三星將召開全球戰略會議，布局 2027 年新成長動能",
-      "summary": "科技新報報道，三星負責消費電子及流動裝置的 DX 部門，今年受記憶體成本上升影響，已連續兩季錄得營業虧損，將於 12 月 16 日起舉行三天會議；負責半導體的 DS 部門則定於 12 月 23 日開會，預計討論 HBM4 供應進度及 HBM4E 競爭力。",
-      "source": "科技新報",
-      "date": "2026-12-13",
-      "url": "https://finance.technews.tw/2026/12/13/samsung-electronics-2/",
-      "tickers": [
-        "1810.HK"
-      ],
-      "impact": "可能／市場關注：記憶體價格上升正在影響手機廠商的成本及利潤，手機業務的盈利能力可能受壓。第三方·非公告。",
-      "newbieTake": "新手可留意三星會議後對記憶體及手機業務的說明，以及小米其後業績中的毛利率。"
-    },
-    {
-      "title": "科技新報：史上最大合併案告吹，特斯拉、SpaceX 破局原因是這三個",
-      "summary": "科技新報轉載《商業周刊》文章，回顧特斯拉與 SpaceX 12 月 7 日宣布終止合併談判，指估值是主要分歧，並引述《華爾街日報》認為更大的麻煩可能在 SpaceX 的資金需求。文章屬舊聞回顧，並非新公告。",
-      "source": "科技新報",
-      "date": "2026-12-14",
-      "url": "https://finance.technews.tw/2026/12/14/tesla-spacex-merger-talks-end-over-valuation-disagreement/",
-      "tickers": [
-        "SPCX"
-      ],
-      "impact": "可能／市場關注：合併告吹後，市場可能繼續關注 SpaceX 如何為 AI 資料中心等投資融資。第三方·非公告。",
-      "newbieTake": "新手可留意 SpaceX 其後的融資公告或 8-K 提交。"
-    },
-    {
-      "title": "T客邦：前三星員工手抄 600 項製程賣給中國長鑫領 7 千萬酬勞，韓國法院最終判決結果出爐了",
-      "summary": "T客邦報道，曾任職三星電子 28 年的前研究員，因把三星 18 奈米 DRAM 關鍵製程技術外洩給中國長鑫存儲，被首爾高等法院判處 5 年有期徒刑，因已撤回上訴而定讞。報道指，另有 6 名前員工預計 2027 年 2 月 17 日宣判。",
-      "source": "T客邦",
-      "date": "2026-12-13",
-      "url": "https://www.techbang.com/posts/135564-ex-samsung-researcher-jailed-5-years-dram-leak-cxmt",
-      "tickers": [],
-      "impact": "可能／市場關注：記憶體技術外洩案件反映各國對半導體技術保護的重視，可能影響記憶體產業的競爭格局。第三方·非公告。",
-      "newbieTake": "新手可留意案件其餘被告 2027 年 2 月的判決，以及記憶體價格走勢。"
-    },
-    {
-      "title": "T客邦：微軟前副總裁痛批 Outlook Copilot 太殘缺且服務品質下滑，嘆消費級產品已淪為孤兒",
-      "summary": "T客邦報道，微軟前副總裁批評 Outlook 的 Copilot 功能不完整，並認為微軟消費級產品的服務品質下滑。這是前員工的個人意見，微軟未有回應的報道。",
-      "source": "T客邦",
-      "date": "2026-12-13",
-      "url": "https://www.techbang.com/posts/135536-ex-msft-vp-worries-consumer-business-copilot-fail",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：Copilot 是微軟把 AI 加入 Office 等產品的功能，用戶體驗的評價可能影響市場對 AI 功能使用情況的看法。第三方·非公告。",
-      "newbieTake": "新手可留意微軟其後業績中對 Copilot 使用量及付費用戶的披露。"
-    },
-    {
-      "title": "DIGITIMES：AI 加速器及伺服器 CPU 推動 ABF 載板短缺延續至 2029 年後",
-      "summary": "DIGITIMES 報道，輝達、AMD、Google、AWS 等的訂單，令 ABF 載板市場由供應過剩迅速轉為短缺；供應鏈預期短缺會延續至 2029 年後，即使全球載板廠展開新一輪擴產。",
-      "source": "DIGITIMES",
-      "date": "2026-12-14",
-      "url": "https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：ABF 載板是 AI 晶片及伺服器處理器的關鍵材料，供應緊張可能影響 AI 硬件的出貨節奏。第三方·非公告。",
-      "newbieTake": "新手可留意載板廠的擴產進度及 AI 晶片公司對供應的描述。"
-    },
-    {
-      "title": "DIGITIMES：三星電子重整 HBM 研發架構，增設邏輯團隊開發客製化記憶體",
-      "summary": "DIGITIMES 報道，三星電子繼續調整高頻寬記憶體（HBM）研發架構，由 2024 年的專責團隊、2025 年併入 DRAM 設計部門，到 2026 年增設獨立的邏輯開發團隊，逐步由恢復 HBM 競爭力轉向開發下一代客製化記憶體。",
-      "source": "DIGITIMES",
-      "date": "2026-12-14",
-      "url": "https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：HBM 是 AI 加速器的重要組件，記憶體廠商的研發布局可能影響 AI 晶片的供應及成本。第三方·非公告。",
-      "newbieTake": "新手可留意三星 12 月 23 日半導體部門會議對 HBM 的說明。"
-    },
-    {
-      "title": "DIGITIMES：記憶體飆漲重創手機銷售，Realme 新標語瞄準行動遊戲",
-      "summary": "DIGITIMES 報道，記憶體價格飆漲及終端售價調漲，衝擊中低階手機的銷售動能，品牌業者推出新的行銷策略應對手機需求轉弱；近年品牌亦積極整合，例如 Oppo 把 Realme 納入自家營運體系。",
-      "source": "DIGITIMES",
-      "date": "2026-12-14",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777866_OE2707EK77JUA55M2AG5G",
-      "tickers": [
-        "1810.HK"
-      ],
-      "impact": "可能／市場關注：記憶體成本上升可能推高手機售價並壓抑需求，對以手機為主要業務的廠商可能構成壓力。第三方·非公告。",
-      "newbieTake": "新手可留意內地手機出貨數據及小米其後的業績。"
-    },
-    {
-      "title": "DIGITIMES：聯發科、世芯與創意 ASIC 營收起飛，Turnkey 模式成獲利挑戰",
-      "summary": "DIGITIMES 報道，雲端特用晶片（ASIC）需求帶動下，聯發科、世芯與創意 2026 年 11 月營收同步創單月新高；但營收隨新專案量產上升的同時，毛利率壓力仍然存在。",
-      "source": "DIGITIMES",
-      "date": "2026-12-14",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777884_1B57YFCO9UI1WI3WXEUHN",
-      "tickers": [],
-      "impact": "可能／市場關注：雲端公司自研 ASIC 的需求增長，反映 AI 晶片市場的多元化；設計服務公司的毛利率則可能受業務模式影響。第三方·非公告。",
-      "newbieTake": "新手可留意 ASIC 設計服務公司其後的月營收及毛利率。"
-    },
-    {
-      "title": "CNBC：What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "summary": "CNBC 報道，微軟總裁 Brad Smith 12 月 8 日撰文呼籲立即採取行動處理 AI 安全問題，並提到 AI 代理開始以人類不理解的語言互相溝通，稱為「neuralese」。微軟在白皮書中主張對最先進的 AI 模型進行強制政府測試等措施。",
+      "title": "CNBC：分析師稱輝達下調業績預測或有助晶片股尋底",
+      "summary": "CNBC 報道，Klay Group 股票主管 Aadil Ebrahim 表示，輝達作為最具代表性的晶片公司，若下調收入預測，可能有助費城半導體指數尋找底部；他提到美國出口管制收緊，是輝達應下調展望的原因之一。這是分析師意見，不是公司公告。",
       "source": "CNBC",
-      "date": "2026-12-13",
-      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "date": "2026-12-14",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
       "tickers": [
-        "MSFT"
+        "NVDA"
       ],
-      "impact": "可能／市場關注：AI 安全及監管討論升溫，可能影響各國對 AI 模型及代理的監管方向。第三方·非公告。",
-      "newbieTake": "新手可留意美國國會對 AI 監管的討論，以及微軟其後的相關聲明。"
+      "impact": "可能／市場關注：市場對 AI 晶片需求及出口限制的預期仍在調整，分析師對 2028 年半導體盈利前景的看法不一。第三方·非公告。",
+      "newbieTake": "新手可留意輝達下一次業績公布的收入預測，以及費城半導體指數的走勢。"
     },
     {
-      "title": "iThome：安碁資訊擴大資安檢測布局，推出 AI 紅隊安全評估與 AI 輔助進階紅隊演練服務",
-      "summary": "iThome 報道，安碁資訊擴大資安檢測布局，推出 AI 紅隊安全評估，以及 AI 輔助的進階紅隊演練服務。",
+      "title": "CNBC：Oracle 業績及預測勝預期，雲端收入增 80%",
+      "summary": "CNBC 報道，Oracle 星期一公布季度業績勝預期，並給出強勁的本期預測；季度雲端收入按年增 80%。CNBC 指，Oracle 大量購入輝達晶片及系統，再把算力租給 OpenAI 等模型開發商，相關建設令其現金減少並需要借貸，債務接近 1,350 億美元。",
+      "source": "CNBC",
+      "date": "2026-12-14",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：Oracle 是輝達 AI 系統的大客戶之一，其雲端收入及資本開支，可能被市場視為觀察 AI 基建需求的指標之一。第三方·非公告。",
+      "newbieTake": "新手可留意 Oracle 其後披露的資本開支及自由現金流，以及 AI 基建融資的消息。"
+    },
+    {
+      "title": "iThome：美國擴大先進半導體及量子運算出口管制，納入晶片背面供電技術",
+      "summary": "iThome 報道，美國商務部工業暨安全局 12 月 11 日公布新出口管制措施，新增 4 類涉及量子運算及先進半導體的全球出口管制品項，包括晶片背面供電技術，新規於 12 月 15 日生效；當局管制相關晶片設計軟件及開發與製造技術，但未擴大對採用該架構的晶片成品的管制。",
       "source": "iThome",
-      "date": "2026-12-13",
-      "url": "https://www.ithome.com.tw/news/181251",
+      "date": "2026-12-14",
+      "url": "https://www.ithome.com.tw/news/181267",
       "tickers": [],
-      "impact": "可能／市場關注：企業開始評估 AI 系統本身的安全風險，資安服務的範圍可能由傳統系統延伸至 AI 應用。第三方·非公告。",
-      "newbieTake": "新手可留意企業對 AI 安全評估需求的後續報道。"
+      "impact": "可能／市場關注：出口管制範圍擴大，可能影響先進製程設備、設計軟件及相關供應鏈的跨境銷售。第三方·非公告。",
+      "newbieTake": "新手可留意美國其後有沒有再新增管制品項，以及半導體設備公司對出口的說明。"
     },
     {
-      "title": "富途快訊：微軟：Azure 儲存在多個區域出現問題",
-      "summary": "富途快訊轉述微軟消息，Azure 儲存在多個區域出現問題。微軟 Azure 狀態頁其後表示，協調世界時 12 月 13 日約 17 時 30 分（香港時間 12 月 14 日凌晨 1 時 30 分）起出現問題，初步分析未發現網絡安全事件的證據。",
-      "source": "富途快訊",
+      "title": "科技新報：華為徐直軍指昇騰晶片出貨量已逾百萬顆，今年營收有望首破 1 兆人民幣",
+      "summary": "科技新報報道，華為輪值董事長徐直軍表示，今年華為旗下昇騰 AI 計算產品出貨量突破百萬，超出年初預期；他又指，未來幾年制約華為發展的主要弱項仍是供應不足。",
+      "source": "科技新報",
       "date": "2026-12-14",
-      "url": "https://news.futunn.com/flash/1007245832/microsoft-azure-storage-experiences-issues-across-multiple-regions",
+      "url": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
       "tickers": [
-        "MSFT"
+        "NVDA"
       ],
-      "impact": "可能／市場關注：Azure 是微軟的雲端業務，大型故障可能引起企業客戶關注服務穩定性，但單次故障未必影響業績。",
-      "newbieTake": "新手可留意 Azure 狀態頁有沒有確認事故解決，以及微軟有沒有公布根本原因。"
+      "impact": "可能／市場關注：中國國產 AI 晶片出貨增加，可能影響中國市場的 AI 晶片競爭格局；供應能力仍是擴大規模的限制。第三方·非公告。",
+      "newbieTake": "新手可留意華為其後公布的全年營收，以及中國 AI 晶片供應的消息。"
     },
     {
-      "title": "富途快訊：英媒指 AI 晶片抵押融資規模突破 2,000 億美元",
-      "summary": "富途快訊轉述英國《金融時報》的分析，以 AI 晶片作抵押的融資規模截至 12 月達 2,320 億美元；報道引述知情人士稱，SpaceX 近期完成一筆 440 億美元的同類交易。原文來源：《金融時報》。",
-      "source": "富途快訊",
-      "date": "2026-12-14",
-      "url": "https://news.futunn.com/flash/1007246707/uk-media-ai-chip-collateralized-financing-surpasses-200-billion",
-      "tickers": [
-        "SPCX"
-      ],
-      "impact": "可能／市場關注：以晶片作抵押的融資可以支持大型算力投資，但也增加債務，市場可能關注相關條款及償還安排。第三方·非公告。",
-      "newbieTake": "新手可留意 SpaceX 其後有沒有披露相關融資的條款。"
-    },
-    {
-      "title": "富途快訊：微軟總裁警告 AI 安全風險加劇，敦促美國國會加快監管",
-      "summary": "富途快訊報道，微軟總裁 Brad Smith 呼籲美國國會加快 AI 監管，並指網絡攻擊激增，令機構難以跟上修補漏洞及網絡安全防護的步伐。原文來源：富途快訊（未註明第三方）。",
-      "source": "富途快訊",
-      "date": "2026-12-14",
-      "url": "https://news.futunn.com/flash/1007245726/microsoft-president-warns-of-escalating-ai-security-risks-urges-us",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：微軟高層公開呼籲加強 AI 監管，可能影響市場對 AI 監管政策的預期。",
-      "newbieTake": "新手可留意美國國會其後有沒有提出 AI 監管法案。"
-    },
-    {
-      "title": "富途快訊：中國信通院指 11 月內地市場手機出貨量按年下降 30.7%",
-      "summary": "富途快訊轉述中國信通院數據，2026 年 11 月內地市場手機出貨量 2,090.3 萬部，按年下降 30.7%；1 至 11 月累計 2.39 億部，按年下降 15.2%。原文來源：中國信通院。",
-      "source": "富途快訊",
-      "date": "2026-12-13",
-      "url": "https://news.futunn.com/flash/1007240215/caict-domestic-mobile-phone-shipments-in-november-reached-20-903",
+      "title": "DIGITIMES：手機 SoC 今年出貨估減 20%，手機出貨續探 15 年低點",
+      "summary": "DIGITIMES 報道，記憶體價格上漲導致 2026 年全球手機出貨量縮減，連帶影響手機系統單晶片（SoC）銷售；外界預期 2026 年全球手機 SoC 出貨量按年減少 20%，但晶片業者調漲手機 SoC 售價，令手機晶片平均出貨單價提升。",
+      "source": "DIGITIMES",
+      "date": "2026-12-15",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778108_8L60TIHK1OXB0T7EQKUFG",
       "tickers": [
         "1810.HK"
       ],
-      "impact": "可能／市場關注：內地手機出貨量明顯下跌，加上記憶體成本上升，手機廠商的銷售及利潤可能受壓。",
-      "newbieTake": "新手可留意小米其後公布的出貨或業績數據。"
+      "impact": "可能／市場關注：記憶體成本上升及手機出貨減少，可能壓縮手機品牌的利潤率，包括有手機業務的小米。第三方·非公告。",
+      "newbieTake": "新手可留意記憶體價格走勢，以及小米其後業績中手機業務的毛利率。"
     },
     {
-      "title": "富途快訊：TeamViewer 爆高危漏洞，國家網絡安全通報中心預警",
-      "summary": "富途快訊轉述報道，TeamViewer 披露一項嚴重安全漏洞（CVE-2026-125690），攻擊者毋須身份認證即可在受影響設備上執行任意程式碼；TeamViewer 表示暫未發現該漏洞被實際利用。原文來源：國家網絡安全通報中心（公安部網安局）。",
-      "source": "富途快訊",
-      "date": "2026-12-13",
-      "url": "https://news.futunn.com/flash/1007237787/national-cyber-security-notification-center-issues-warning-on-high-risk",
+      "title": "科技新報：2027 年全球手機處理器市場展望：整機減產、旗艦晶片漲價與自研比重提高",
+      "summary": "科技新報報道，2027 年全球智能手機生產量預計續降至 10.03 億部，較 2026 年再減少約 7%；聯發科和高通的手機營收主要依靠旗艦晶片報價調升和 2 納米製程帶來的單價提高。",
+      "source": "科技新報",
+      "date": "2026-12-15",
+      "url": "https://technews.tw/2026/12/15/2027-global-mobile-processor-market-outlook-production-cuts-chip-price-hikes-self-developed-share/",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：手機產量下降加上晶片及記憶體成本上升，可能令手機品牌在定價與銷量之間取捨。第三方·非公告。",
+      "newbieTake": "新手可留意 2027 年手機出貨預測有沒有再下調，以及各品牌旗艦手機的售價變化。"
+    },
+    {
+      "title": "DIGITIMES：三星收窄 SK 海力士的 HBM 領先差距至 9 個百分點",
+      "summary": "DIGITIMES 報道，三星電子在 2026 年第三季把 SK 海力士在全球高頻寬記憶體（HBM）市場的領先差距，由一年前的 33 個百分點收窄至 9 個百分點，同時擴大 HBM4 記憶體晶片的銷售。",
+      "source": "DIGITIMES",
+      "date": "2026-12-14",
+      "url": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：HBM 是 AI 加速器的關鍵零件，供應商之間的市佔變化可能影響 AI 晶片的記憶體供應及價格。第三方·非公告。",
+      "newbieTake": "新手可留意記憶體廠商其後公布的 HBM 收入及下一代 HBM 量產時間。"
+    },
+    {
+      "title": "DIGITIMES：SK 海力士測試以 SSD 降低 AI 記憶體成本",
+      "summary": "DIGITIMES 報道，SK 海力士正在測試一套利用固態硬碟（SSD）擴展 AI 推理容量的記憶體系統，隨着雲端營運商處理愈來愈複雜的 AI 工作負載，這可能減少對昂貴 DRAM 的需求。",
+      "source": "DIGITIMES",
+      "date": "2026-12-15",
+      "url": "https://www.digitimes.com/news/a20261214VL222/sk-hynix-ssd-dram-testing-capacity.html",
       "tickers": [],
-      "impact": "可能／市場關注：遠端控制軟件部署廣泛，高危漏洞可能促使企業加快修補及檢查遠端運維工具。",
-      "newbieTake": "新手可留意 TeamViewer 的修復版本及有沒有出現實際利用的報道。"
+      "impact": "可能／市場關注：如果以 SSD 擴展推理容量的做法普及，可能改變 AI 伺服器的記憶體配置，但仍在測試階段。第三方·非公告。",
+      "newbieTake": "新手可留意 SK 海力士有沒有公布相關產品的推出時間。"
+    },
+    {
+      "title": "DIGITIMES：英特爾指 14A 製程良率改善，2027 年風險生產前夕",
+      "summary": "DIGITIMES 報道，英特爾表示其 14A 半導體製程的缺陷密度大幅下降，潛在客戶正評估產能及交付時間，以配合 2027 年的風險生產。",
+      "source": "DIGITIMES",
+      "date": "2026-12-14",
+      "url": "https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-man",
+      "tickers": [],
+      "impact": "可能／市場關注：英特爾先進製程的進度，可能影響其晶圓代工業務能否吸引外部客戶。第三方·非公告。",
+      "newbieTake": "新手可留意英特爾有沒有公布 14A 的外部客戶。"
+    },
+    {
+      "title": "科技新報：那指 100 換股，Anthropic 入列、CoreWeave 出局",
+      "summary": "科技新報轉載 MoneyDJ 報道，納斯達克 11 日盤後公布年度換股，Anthropic 等 5 隻股份將納入納斯達克 100 指數，CoreWeave 等 5 隻股份被剔除；CoreWeave 是輝達投資的 AI 雲端服務商，近期依賴舉債擴建 AI 數據中心的新興雲端服務商面臨融資壓力。",
+      "source": "科技新報",
+      "date": "2026-12-14",
+      "url": "https://finance.technews.tw/2026/12/14/nasdaq-100-rebalance-adds-anthropic-and-drops-coreweave/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：指數換股會令追蹤指數的基金調整持股；新興 AI 雲端服務商的融資狀況，可能影響其購買 AI 晶片的能力。第三方·非公告。",
+      "newbieTake": "新手可留意指數換股生效日期，以及新興 AI 雲端服務商的融資消息。"
+    },
+    {
+      "title": "iThome：微軟 Azure 儲存服務故障波及十多項雲端服務，全球多地受影響",
+      "summary": "iThome 報道，微軟 Azure 儲存服務 12 月 13 日（UTC）起發生大規模中斷，至少十多項服務受影響，除中國以外的 Azure 地區均受波及；微軟初步調查發現問題可能源自管理底層伺服器的 Host Agent，並表示目前未發現資安事件跡象。",
+      "source": "iThome",
+      "date": "2026-12-14",
+      "url": "https://www.ithome.com.tw/news/181275",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：雲端服務故障屬營運事件，若短期內多次發生，可能引起企業客戶關注服務穩定性。第三方·非公告。",
+      "newbieTake": "新手可留意微軟有沒有公布事故的根本原因及事故報告。"
+    },
+    {
+      "title": "iThome：前端建置工具 Vite 重大漏洞遭積極利用",
+      "summary": "iThome 報道，美國網絡安全與基礎設施安全局（CISA）12 月 11 日表示，已掌握 Vite 重大漏洞 CVE-2026-140097 遭積極利用的證據，將其列入已知遭利用漏洞名單，並要求聯邦行政部門機關在 12 月 14 日前完成修補；該漏洞 CVSS v4.0 評為 9.1 分。",
+      "source": "iThome",
+      "date": "2026-12-14",
+      "url": "https://www.ithome.com.tw/news/181273",
+      "tickers": [],
+      "impact": "可能／市場關注：開發工具的漏洞被積極利用，可能令使用相關工具的網站及企業面對風險，市場或關注軟件供應鏈安全。第三方·非公告。",
+      "newbieTake": "新手可留意 CISA 已知遭利用漏洞名單有沒有新增其他重大漏洞。"
+    },
+    {
+      "title": "富途快訊：微軟 Azure 儲存故障後服務已恢復",
+      "summary": "富途快訊 12 月 14 日報道，微軟表示在影響部分客戶的 Azure 儲存故障後，服務已恢復。原文來源：微軟。",
+      "source": "富途快訊",
+      "date": "2026-12-14",
+      "url": "https://news.futunn.com/flash/1007264786/microsoft-msfto-regarding-azure-storage-issues-services-have-been-restored",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：服務恢復代表事故告一段落，但根本原因仍有待微軟說明。",
+      "newbieTake": "新手可留意微軟其後有沒有公布事故報告。"
+    },
+    {
+      "title": "富途快訊：Cloudflare 簽下逾 86 億美元七年 AI 大單",
+      "summary": "富途快訊報道，Cloudflare 表示已與一家美國領先 AI 公司簽署為期七年、價值超過 86 億美元的協議，提供計算基礎設施，包括一份 79 億美元的 CPU 基礎設施合約；這是 Cloudflare 首次為單一客戶專門配置硬件算力。",
+      "source": "富途快訊",
+      "date": "2026-12-15",
+      "url": "https://news.futunn.com/flash/1007329195/cloudflare-signed-an-eight-year-6-8-billion-ai-deal",
+      "tickers": [],
+      "impact": "可能／市場關注：大型 AI 算力合約顯示 AI 公司對計算資源的需求延伸至 CPU，可能帶動相關基建投資。第三方·非公告。",
+      "newbieTake": "新手可留意 Cloudflare 其後公布的資本開支及合約交付進度。"
+    },
+    {
+      "title": "富途快訊：SK 海力士擬建首座日本晶圓廠",
+      "summary": "富途快訊轉述《日本經濟新聞》報道，SK 海力士計劃在日本建設其首座晶圓廠，投資規模預計達數千億日圓，並計劃在東京地區設立研發中心。原文來源：《日本經濟新聞》。報道屬媒體引述，未見公司確認。",
+      "source": "富途快訊",
+      "date": "2026-12-15",
+      "url": "https://news.futunn.com/flash/1007334443/sk-hynix-plans-to-build-first-japanese-wafer-fab-with",
+      "tickers": [],
+      "impact": "可能／市場關注：記憶體廠擴產地點的選擇，可能反映 AI 帶動的記憶體需求及供應鏈布局。第三方·非公告。",
+      "newbieTake": "新手可留意 SK 海力士有沒有正式公布日本建廠計劃。"
+    },
+    {
+      "title": "富途快訊：DDR5 晶片現貨價格下跌近 10%，零售市場尚未同步降溫",
+      "summary": "富途快訊引述 TrendForce 旗下 DRAMeXchange 數據，自 10 月下旬以來，16GB DDR5 記憶體晶片的平均現貨價格由 61.33 美元降至 54.833 美元，下跌近 10.6%，12 月跌勢更明顯。原文來源：TrendForce。",
+      "source": "富途快訊",
+      "date": "2026-12-14",
+      "url": "https://news.futunn.com/flash/1007259605/spot-prices-for-ddr5-chips-have-fallen-by-nearly-10",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：記憶體現貨價格回落，若延續至合約價，可能減輕手機及電腦廠商的成本壓力。第三方·非公告。",
+      "newbieTake": "新手可留意記憶體合約價其後的走勢。"
+    },
+    {
+      "title": "富途快訊：DeepSeek 更新 Flash 模型版本",
+      "summary": "富途快訊轉述 DeepSeek 官網消息，DeepSeek V4.1 Flash 透過輝達和昇騰 950DT 聯合訓練，現已迭代至 DeepSeek-V4.1-Flash-1214，API 調用方式與價格保持不變。原文來源：DeepSeek。",
+      "source": "富途快訊",
+      "date": "2026-12-14",
+      "url": "https://news.futunn.com/flash/1007297392/deepseek-updates-flash-model-version",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：中國 AI 模型同時使用輝達及國產昇騰晶片訓練，反映中國 AI 算力供應的多元化。",
+      "newbieTake": "新手可留意中國 AI 模型其後使用的訓練晶片。"
     }
   ]
 }
