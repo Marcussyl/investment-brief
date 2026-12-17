@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "id": "wednesday-closes-us-rebound-chips-hsi-below-22000",
+      "ticker": "SPYM",
+      "title": "星期三（12 月 16 日）收市：美股反彈，標普 500 升 1.17% 至 6,974.08 點，晶片股領漲；港股恒指跌 0.77%，收 21,956.81 點，跌穿 22,000 點",
+      "summary": "CNBC 報道，美國 12 月 16 日（星期三）收市：標普 500 升 1.17%，收 6,974.08 點；納斯達克綜合指數升 1.48%，收 23,448.50 點；道指升 202.91 點，升 0.43%，收 47,916.42 點，結束連續五日下跌。CNBC 指，星期三的升幅由科技股反彈帶動，納指今年以來轉為上升約 0.9%，道指今年以來仍跌約 0.3%，標普 500 今年以來升約 1.9%。美聯社報道，這是美股自感恩節翌日以來最大單日升幅，由晶片股及人工智能相關股份帶動。\n\nCNBC 報道，美光科技升近 8%，此前蘋果宣布與美光達成 85 億美元協議，以增加美國本土記憶體晶片的生產；AMD 升 9%，高通升逾 7%。富途快訊顯示，費城半導體指數升 5.99%。CNBC 又指，星期二美國總統特朗普告訴中國國家主席習近平，美國願意擴大對中國的晶片出口。新華社 12 月 16 日的報道亦指，特朗普在與習近平會面時表示，美國願意向中國出口更多晶片。\n\n美國 11 月零售銷售：美聯社報道，11 月零售銷售按月持平，符合預期，10 月升幅修正為 0.3%；撇除加油站，零售銷售升 0.5%。富途快訊顯示，撇除汽車、汽油、建材及餐飲的核心零售銷售按月升 0.7%，高於市場預期的 0.4%。\n\n持倉 ETF：Yahoo Finance 歷史日線顯示，SPYM 星期三收 81.60 美元（前收 80.75，約 +1.05%），VEU 收 75.21 美元（前收 74.81，約 +0.53%）。\n\n港股方面，新華社報道，恒生指數 12 月 16 日跌 169.55 點，跌 0.77%，收報 21,956.81 點；恒生科技指數跌 1.1%，收報 3,556.93 點。港台報道，恒指早段最多跌逾 410 點，低見 21,714 點，再創年內新低，收市跌幅收窄，並創逾一年半收市低位；消費及汽車股沽壓較大，內銀股逆市靠穩。富途快訊顯示，恒指期貨夜盤收跌 0.44%，報 21,846 點，低水 111 點。\n\n香港宏觀（已勾選：聯儲局與金管局、美元港元聯繫匯率）：金管局數據顯示，12 月 16 日基本利率 4.50%，兌換保證賣出價 7.85、買入價 7.75，隔夜拆息 2.97%，一個月期拆息定價約 3.73%，收市總結餘 541.13 億港元。Yahoo Finance 顯示，美元兌港元 12 月 17 日早上約 7.8341。\n\n中國消費（已勾選）：國家統計局數據顯示，11 月社會消費品零售總額按年升 0.5%，其中汽車類零售額按年跌 20.5%。",
+      "whyItMatters": "單日反彈不等於之前的跌勢已經結束。CNBC 指，標普 500 資訊科技板塊仍較近期高位跌逾 20%，處於熊市區間。SPYM 追蹤標普 500，VEU 追蹤美國以外市場，兩者星期三都跟隨美股上升，但幅度不同。恒指星期三收市跌穿 22,000 點，夜期仍低水，反映市場對今日港股開市的預期。",
+      "whatToWatch": "今日（12 月 17 日）港股表現及恒指能否重上 22,000 點；香港時間晚上 8 時英倫銀行、晚上 9 時 15 分左右歐洲央行議息結果；美國東部時間早上 9 時（香港時間晚上 10 時）商務部長 Lutnick 出席參議院銀行委員會就出口管制作證；美國時間星期四收市後（香港時間星期五早上）Micron 業績。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-16",
+          "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Associated Press",
+          "date": "2026-12-16",
+          "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf"
+        },
+        {
+          "category": "news",
+          "publisher": "Associated Press",
+          "date": "2026-12-16",
+          "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+          "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-16",
+          "title": "美国11月零售销售环比持平，核心零售销售增长超预期",
+          "url": "https://news.futunn.com/flash/1007554096/us-retail-sales-remained-flat-month-on-month-in-november"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-17",
+          "title": "美股三大指数集体收涨，费城半导体指数大涨6%",
+          "url": "https://news.futunn.com/flash/1007584647/the-three-major-us-stock-indexes-all-closed-higher-with"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社（英文）",
+          "date": "2026-12-16",
+          "title": "Flash: Trump says U.S. willing to export more chips to China in meeting with Xi",
+          "url": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "新華網",
+          "date": "2026-12-16",
+          "title": "港股16日跌0.77% 收报21956.81点",
+          "url": "https://www.news.cn/fortune/20261216/2610d5a9064941cbb78239c63ab7c98a/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-16",
+          "title": "港股曾創年內新低 全日跌幅收窄至169點",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881765-20261216.htm"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-17",
+          "title": "恒指期货夜盘收跌0.44%，报21846点，低水111点",
+          "url": "https://news.futunn.com/flash/1007578825/hang-seng-index-futures-closed-0-44-lower-in-the"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "Historical daily closes: SPYM, VEU",
+          "url": "https://finance.yahoo.com/quote/SPYM/history/"
+        },
+        {
+          "category": "official",
+          "publisher": "Hong Kong Monetary Authority",
+          "date": "2026-12-16",
+          "title": "Daily monetary statistics (API): 16 Dec 2026 base rate, HIBOR, aggregate balance",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?sortby=end_of_date&sortorder=desc&pagesize=3"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-17",
+          "title": "USD/HKD quote",
+          "url": "https://finance.yahoo.com/quote/HKD%3DX/"
+        },
+        {
+          "category": "official",
+          "publisher": "國家統計局",
+          "date": "2026-12-15",
+          "title": "2026年1—11月份社會消費品零售總額增長1.0%",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html"
+        },
+        {
+          "category": "official",
+          "publisher": "U.S. Senate Committee on Banking",
+          "date": "2026-12-17",
+          "title": "Oversight of U.S. Export Controls",
+          "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+        }
+      ]
+    },
+    {
+      "id": "spcx-falls-1-37-democrats-bill-starlink-broadcom-ai-chip",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：星期三收 147.21 美元，跌 1.37%；CNBC 報道眾議院民主黨提出法案，擬暫停 SpaceX 新增聯邦資金及發射許可；報道指 SpaceX 與博通合作開發自研 AI 晶片",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 16 日（星期三）收 147.21 美元（前收 149.25，約 −1.37%），成交約 1.17 億股。\n\nCNBC 報道，由加州民主黨眾議員 Sam Liccardo 牽頭的民主黨議員星期三在眾議院提出《烏克蘭衛星通信問責法案》（Ukraine Satellite Communications Accountability Act），擬凍結向 SpaceX 提供的新增政府資金及新增發射許可，直至有關星鏈（Starlink）及星盾（Starshield）在烏克蘭服務受限的調查完成；NASA 亦須暫停與 SpaceX 的新交易，只有少數例外。CNBC 指，這是一項法案，尚未成為法律。\n\n富途快訊 12 月 17 日凌晨引述外媒報道，兩名知情人士表示，SpaceX 正與博通合作開發一款 AI 晶片，可能降低 SpaceX 對輝達的依賴；其中一名知情人士指最早於 2028 年中期生產，兩名知情人士均指也可能要到 2029 年才能完成可量產的設計，並計劃由台積電製造。屬媒體引述，未見 SpaceX 確認。\n\nCNBC 報道，美國羅德島、肯塔基、新墨西哥及新罕布什爾四個州的總檢察長星期三入稟，控告多家人工智能公司，指它們在未妥善處理既有安全問題下競相開發更先進的模型；被告包括 SpaceX、Anthropic、OpenAI、Meta、Google 及其母公司 Alphabet，以及阿里巴巴等中國公司。\n\n美國證監會提交紀錄顯示，SpaceX 最近一份提交仍是 12 月 11 日的 Form 4；12 月 12 日至 17 日早上未見新提交。",
+      "whyItMatters": "法案只是提案，要經國會通過並簽署才會生效，所以目前不會直接改變 SpaceX 的聯邦合約或發射許可。不過，SpaceX 的政府業務佔比不小，相關立法消息可能影響市場對其政策風險的看法。與博通合作開發晶片的報道屬知情人士說法，時間表亦未確定。",
+      "whatToWatch": "上述法案在新一屆國會的進展；SpaceX 或博通有沒有回應自研 AI 晶片的報道；星艦第 16 次試飛（報道指美國時間 12 月 20 日為目標窗口）；SpaceX 有沒有新的 8-K 或 Form 4；今晚 SPCX 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "SPCX historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-16",
+          "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+          "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
+        },
+        {
+          "category": "third-party",
+          "publisher": "富途快訊（原文來源",
+          "date": "2026-12-17",
+          "title": "外媒，引述知情人士）：SpaceX据悉正与博通合作开发自研AI芯片最早于2028年生产，计划使用台积电制造（第三方·非公告）",
+          "url": "https://news.futunn.com/flash/1007584056/spacex-is-reportedly-collaborating-with-broadcom-to-develop-a-proprietary"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-16",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-11",
+          "title": "SpaceX EDGAR filings: latest submission Form 4 (filed 11 Dec 2026)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412"
+        }
+      ]
+    },
+    {
+      "id": "gld-falls-1-19-dollar-yields-fed-hike-expectations",
+      "ticker": "GLD",
+      "title": "GLD（持倉）：星期三收 335.09 美元，跌 1.19%；路透指美元及美債收益率上升、聯儲局加息預期令金價跌至兩星期低位",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）12 月 16 日（星期三）收 335.09 美元（前收 339.13，約 −1.19%），回吐星期二約 1.12% 的升幅。\n\n路透（經 CNBC 刊出）報道，金價星期三跌逾 2%，跌至兩星期低位，美元走強，加上持續的通脹及聯儲局官員的鷹派言論，強化市場對下月再加息的預期。報道指，現貨金撰文時跌 1.7%，報每盎司 3,641.49 美元，早段曾觸及 12 月 2 日以來最低；美國黃金期貨跌 2.1%，報 3,661.20 美元。報道又指，美元升向 21 個月高位，十年期美債收益率上升。\n\n路透報道引述分析指，紐約聯儲主席 Williams 星期二表示明年可能需要更多加息；CME FedWatch 顯示交易員預期 1 月加息的機會為 83%。富途快訊顯示，星期三香港時間晚上 9 時 12 分左右，現貨金短線走低 12 美元，跌穿每盎司 3,640 美元。",
+      "whyItMatters": "黃金本身不支付利息，市場預期利率上升時，持有黃金的機會成本較高。美元走強亦會令以美元計價的黃金對其他貨幣的買家更貴。GLD 持有實金，價格大致跟隨金價，但不等於現貨金價本身。",
+      "whatToWatch": "美元及美國國債收益率走勢；今晚（香港時間晚上 8 時及 9 時 15 分左右）英倫銀行及歐洲央行議息結果；市場對聯儲局 1 月議息的預期；今晚 GLD 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "GLD historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters（經 CNBC 刊出）",
+          "date": "2026-12-16",
+          "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+          "url": "https://www.cnbc.com/2026/12/16/gold-price-today-federal-reserve-metals.html"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-16",
+          "title": "现货黄金短线走低12美元，失守3640美元/盎司",
+          "url": "https://news.futunn.com/flash/1007551542/spot-gold-fell-short-term-by-12-breaking-below-the"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-falls-1-83-hk-autos-weak-no-new-filing",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：星期三收 24.64 港元，跌 1.83%；恒指跌 0.77%，汽車股沽壓較大；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，小米（1810）12 月 16 日（星期三）收 24.64 港元（前收 25.10，約 −1.83%），成交約 7,379 萬股。道瓊斯（經 Tiger Brokers 刊出）的自動生成報道指，小米跌 1.8%，報 24.64 港元，是連續第二日下跌；成交約 7,380 萬股，低於 50 日平均約 1.663 億股。\n\n港台報道，恒指星期三早段最多跌逾 410 點，收市跌幅收窄至 169 點；消費及汽車股沽壓較大，蔚來、理想、吉利及比亞迪股份跌近 4% 或以上。\n\n披露易紀錄顯示，小米最近一份公告仍是 12 月 11 日晚上 6 時 27 分的翌日披露報表（當日購回 2,000,000 股）；12 月 12 日至 17 日早上未見新公告，即未見 12 月 14 日至 16 日的購回披露。",
+      "whyItMatters": "小米星期三的跌幅大於恒指，反映個股可以跑輸大市。小米業務包括手機、智能電動車及 IoT，汽車股整體受壓時，市場也可能把小米與汽車股一起看待。成交低於平均，代表當日交投較淡靜。",
+      "whatToWatch": "小米其後的翌日披露報表有沒有恢復購回；今日港股及汽車股表現；記憶體價格上升對手機成本的影響。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "1810.HK historical daily closes and volume",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Dow Jones（經 Tiger Brokers 刊出，自動生成）",
+          "date": "2026-12-16",
+          "title": "Xiaomi Stock Slips 1.8% in Hong Kong",
+          "url": "https://www.itiger.com/news/2691802666"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-16",
+          "title": "港股曾創年內新低 全日跌幅收窄至169點",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881765-20261216.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-11",
+          "title": "小米集團（01810）翌日披露報表（12 月 11 日購回 2,000,000 股）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvda-rises-3-41-chip-rebound-china-exports-form-4-10b5-1",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：星期三收 123.28 美元，升 3.41%；晶片股反彈，報道指特朗普表示願意向中國出口更多晶片；總法律顧問提交 Form 4，披露按 10b5-1 計劃出售合共 30,463 股",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達（NVDA）12 月 16 日（星期三）收 123.28 美元（前收 119.22，約 +3.41%），成交約 3.05 億股；即日低位 118.25 美元。CNBC 報道，輝達星期三跟隨其他晶片股上升，但仍較年初跌約 34%。\n\nMotley Fool 報道，輝達星期三受惠於報道指特朗普可能願意與中國在擴大 AI 晶片供應方面合作。新華社報道，特朗普在與習近平會面時表示美國願意向中國出口更多晶片；報道沒有說明涉及哪些晶片或出口管制會否改變。\n\n科技新報轉載經濟日報報道，知情人士透露輝達已通知中國客戶，暫停出貨數款符合美國出口管制規定的 AI 晶片，包括取消原定 12 月小規模出貨的 RTX Pro 5500。屬媒體引述，未見輝達確認。\n\n科技新報轉載中央社報道，知情人士指紐約州檢察長辦公室正調查輝達董事會及高層對黃仁勳私人關係的知情程度；《華爾街日報》報道指該辦公室上月已向輝達發出傳票。\n\n美國證監會提交紀錄顯示，輝達美國時間 12 月 16 日提交一份 Form 4：執行副總裁兼總法律顧問 Timothy S. Teter 於 12 月 14 日出售合共 30,463 股，其中直接持有的 4,629 股加權平均價 127.2796 美元，由信託持有的 16,700 股及 9,134 股加權平均價分別為 128.5293 及 129.1612 美元。文件註明交易按 Teter 於 2026 年 5 月 22 日採納的 Rule 10b5-1 交易計劃進行；出售股數與 12 月 14 日提交的 Form 144 所列擬出售股數相同。",
+      "whyItMatters": "單日反彈不等於早前的疑慮已經消除：對中國客戶暫停出貨及州檢察長調查的報道仍然存在。Form 4 披露的是已完成的交易；若交易按 10b5-1 計劃進行，代表交易是按較早預先訂立的計劃執行，但這不代表內部人對公司前景的看法。",
+      "whatToWatch": "香港時間今晚 10 時商務部長 Lutnick 的國會作證，有沒有提及對中國的晶片出口；輝達有沒有回應暫停對中國客戶出貨的報道；其後有沒有新的 Form 4 或 Form 144；今晚 NVDA 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-16",
+          "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "category": "third-party",
+          "publisher": "The Motley Fool",
+          "date": "2026-12-16",
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports（第三方·非公告）",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社（英文）",
+          "date": "2026-12-16",
+          "title": "Flash: Trump says U.S. willing to export more chips to China in meeting with Xi",
+          "url": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html"
+        },
+        {
+          "category": "third-party",
+          "publisher": "科技新報（轉載經濟日報）",
+          "date": "2026-12-17",
+          "title": "合規商品也不賣！輝達 AI 晶片銷中踩煞車，牽動台灣供應鏈（第三方·非公告）",
+          "url": "https://technews.tw/2026/12/17/nvidia-halts-china-ai-chip-sales-taiwan-supply-chain/"
+        },
+        {
+          "category": "third-party",
+          "publisher": "科技新報（轉載中央社）",
+          "date": "2026-12-16",
+          "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達（第三方·非公告）",
+          "url": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-16",
+          "title": "Form 4 — 總法律顧問 Timothy S. Teter 按 10b5-1 計劃出售合共 30,463 股",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+        }
+      ]
+    },
+    {
+      "id": "msft-flat-white-house-accord-no-new-filing",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：星期三收 422.29 美元，大致持平；富途快訊轉載特朗普表示同意讓亞馬遜及微軟簽署白宫《超級智能協議》；證監會未見新提交",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟（MSFT）12 月 16 日（星期三）收 422.29 美元（前收 422.28，約 +0.00%），即日區間 418.67 至 426.30 美元。\n\n富途快訊 12 月 17 日早上 7 時 52 分轉載特朗普的聲明：他表示已同意允許亞馬遜及微軟簽署《白宫超級智能協議》（White House Accord on Super Intelligence），並作出與早前簽署企業相同的承諾。聲明提到，協議於今年 9 月簽署，參與企業包括 Anthropic、谷歌、Meta、英偉達、OpenAI 及 SpaceX。\n\niThome 12 月 16 日報道，為符合歐盟《人工智能法》的透明度要求，微軟本月宣布 Microsoft 365 Copilot 會在其生成或修改的 Office 文件中加入 AI 溯源標記，該功能預設自動啟用。iThome 12 月 17 日報道，資安業者 Guardio 揭露 Microsoft 365 郵件驗證漏洞 SoftSeal 遭濫用，攻擊者冒用 101 個品牌寄送釣魚郵件；微軟表示已部署緊急緩解措施，企業無須自行修補。\n\n美國證監會提交紀錄顯示，微軟最近的提交仍是 12 月 15 日的兩份 Form 4 及一份 Form 3；12 月 16 日至 17 日早上未見新提交。",
+      "whyItMatters": "簽署 AI 協議屬自願承諾，主要涉及安全管控及審核安排，短期內不一定反映在收入上。郵件驗證漏洞若已被修補，對業務的影響可能有限，但仍值得留意後續公告。",
+      "whatToWatch": "微軟有沒有正式宣布簽署協議及協議內容；SoftSeal 漏洞的後續處理；微軟有沒有新的證監會提交；今晚 MSFT 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "富途快訊",
+          "date": "2026-12-17",
+          "title": "特朗普宣布亚马逊和微软加入白宫《超级智能协议》",
+          "url": "https://news.futunn.com/flash/1007595417/trump-announces-amazon-and-microsoft-join-the-white-house-superintelligence"
+        },
+        {
+          "category": "news",
+          "publisher": "iThome",
+          "date": "2026-12-16",
+          "title": "微軟為Office檔案加入Copilot AI生成識別標記",
+          "url": "https://www.ithome.com.tw/news/181386"
+        },
+        {
+          "category": "news",
+          "publisher": "iThome",
+          "date": "2026-12-17",
+          "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+          "url": "https://www.ithome.com.tw/news/181364"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-15",
+          "title": "Microsoft EDGAR filings: latest submissions Form 4 and Form 3 (filed 15 Dec 2026)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019"
+        }
+      ]
+    },
+    {
+      "id": "icbc-rises-0-33-mainland-banks-firm-no-new-filing",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：星期三收 7.545 港元，升 0.33%；新華社指內銀股上升；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行（1398）12 月 16 日（星期三）收 7.545 港元（前收 7.52，約 +0.33%），成交約 1.15 億股。\n\n新華社報道，中資金融股方面，中國銀行漲 0.62%，建設銀行漲 1.59%，工商銀行漲 0.33%。港台報道，光通信、金屬及內銀股星期三逆市靠穩。\n\n披露易紀錄顯示，工商銀行最近一份公告仍是 12 月 15 日晚上 5 時 42 分的「關於贖回二級資本債券的公告」；12 月 16 日至 17 日早上未見新公告。",
+      "whyItMatters": "內銀股星期三在恒指下跌時逆市上升，反映不同板塊在同一日可以有不同表現。銀行股的表現亦與息差、資產質素及派息有關，單日升跌不足以判斷趨勢。",
+      "whatToWatch": "今日內銀股表現；工商銀行其後有沒有發行新的資本債券；向特定對象發行 A 股的後續進展公告。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-16",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華網",
+          "date": "2026-12-16",
+          "title": "港股16日跌0.77% 收报21956.81点",
+          "url": "https://www.news.cn/fortune/20261216/2610d5a9064941cbb78239c63ab7c98a/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "RTHK 香港電台",
+          "date": "2026-12-16",
+          "title": "港股曾創年內新低 全日跌幅收窄至169點",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881765-20261216.htm"
+        },
+        {
+          "category": "company",
+          "publisher": "HKEXnews 披露易",
+          "date": "2026-12-15",
+          "title": "中國工商銀行：關於贖回二級資本債券的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500701_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "rule-10b5-1-trading-plan",
+      "title": "Rule 10b5-1 交易計劃（10b5-1 trading plan）",
+      "titleEn": "Rule 10b5-1 trading plan",
+      "what": "Rule 10b5-1 交易計劃是公司內部人（例如董事或高管）預先訂立的書面交易安排：在自己未掌握重大非公開資訊時，事先定好將來按指定條件買賣公司股份的時間、數量或價格，之後由經紀按計劃執行。",
+      "whyItMatters": "看到內部人出售股份的 Form 4 時，文件若註明交易按 10b5-1 計劃進行，代表這次交易是按較早訂立的計劃執行，而不是在出售當日才決定。不過，這不代表內部人對公司前景的看法，也不應單憑一次出售判斷公司。",
+      "whereToday": "美國證監會提交紀錄顯示，輝達美國時間 12 月 16 日提交 Form 4：總法律顧問 Timothy S. Teter 於 12 月 14 日出售合共 30,463 股，文件註明交易按他於 2026 年 5 月 22 日採納的 Rule 10b5-1 交易計劃進行。",
+      "whatToWatch": "輝達其後的 Form 4 有沒有註明 10b5-1 計劃；Form 144 與之後 Form 4 的股數是否對應。",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "notionUrl": "https://app.notion.com/p/43999f70bc5681e8ad69deb993517818"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 財務總監 Bret W. Johnsen 以慈善捐贈方式轉出 7,401 股 A 類股（代碼 G，2026-12-10）",
+        "date": "2026-12-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/tm2631805-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於贖回二級資本債券的公告 — 已行使贖回權，全額贖回 2021 年發行的 500 億元人民幣二級資本債券（品種一）",
+        "date": "2026-12-15",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500701_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-17.mp3",
+  "audioScriptChars": 999,
+  "audioVoice": "gTTS-zh-TW"
+}
