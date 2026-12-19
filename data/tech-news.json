@@ -1,197 +1,192 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "disclaimer": "第三方·非公告，唯供參考，唔構成買賣建議。",
   "items": [
     {
-      "title": "科技新報：美光營收年增逾 360%，財報亮眼卻難阻盤後重挫逾 7%",
-      "summary": "科技新報報道，美光 2027 財年第一季營收達 636.1 億美元，年增逾 360%，調整後每股盈餘 39.93 美元，均優於市場預期；執行長表示 2027 年 HBM 產能已全數售罄，並預期記憶體供需至少兩年維持緊張，但股價盤後下跌逾 7%。",
-      "source": "科技新報",
-      "date": "2026-12-18",
-      "url": "https://technews.tw/2026/12/18/micron-earnings-beat-fails-high-expectations-shares-drop/",
-      "tickers": [
-        "NVDA",
-        "1810"
-      ],
-      "impact": "可能／市場關注：美光業績反映 AI 帶動的記憶體需求仍然強勁，但盤後股價反應顯示市場預期已相當高；記憶體價格亦牽動手機成本，與名單上的小米相關。第三方·非公告。",
-      "newbieTake": "新手可留意美光第二季財測能否兌現，以及今晚美股晶片股在美光盤後下跌後的表現。"
-    },
-    {
-      "title": "CNBC：'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "summary": "CNBC 報道，美國商務部長盧特尼克在參議院長達三個多小時的聽證會上，回應議員就其與輝達執行長黃仁勳的關係，以及先進 AI 晶片流入中國的提問；報道指輝達股價當日上升超過 11%。",
+      "title": "CNBC：Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "summary": "CNBC 報道，根據其看到的合規文件，輝達要求被稱為「新雲」（neocloud）的 AI 算力供應商直接向輝達報告已知或懷疑違反美國新出口管制的情況，並審查其直接客戶下游使用算力的公司；兩名知情人士預計，額外合規檢查會令部分輝達晶片付運延遲。輝達拒絕置評。",
       "source": "CNBC Tech",
       "date": "2026-12-18",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
       "tickers": [
         "NVDA"
       ],
-      "impact": "可能／市場關注：對名單上的輝達而言，國會對晶片出口管制執法的審查仍在持續，可能影響市場對其出口政策風險的評估。第三方·非公告。",
-      "newbieTake": "新手可留意其後的國會證詞，以及司法部有沒有提出相關起訴。"
+      "impact": "可能／市場關注：對名單上的輝達而言，出口管制合規要求延伸至雲端客戶的下游，可能影響 AI 雲端業者取得晶片的時間。第三方·非公告。",
+      "newbieTake": "新手可留意輝達或其雲端客戶其後有沒有說明合規檢查對付運時間的影響。"
     },
     {
-      "title": "Bloomberg：Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
-      "summary": "彭博報道，據知情人士，輝達已開始向雲端業者提出新業務模式的定價條款：在美國以外保留數據中心伺服器的擁有權，並與雲端業者分成收入；輝達尋求雲端業者承諾多年使用最新的 Vera Rubin 200 晶片，細節仍在商討。",
-      "source": "Bloomberg（Yahoo Finance 轉載）",
-      "date": "2026-12-17",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html",
+      "title": "CNBC：Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "CNBC 報道，美國商務部 12 月 18 日表示，以國家安全為由把 47 家公司列入貿易黑名單（實體清單），包括 Megaspeed 的印尼業務；此舉是在商務部長盧特尼克就先進輝達晶片被轉運到中國的疑慮出席參議院聽證會後一日公布。",
+      "source": "CNBC Tech",
+      "date": "2026-12-18",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：實體清單會對名單上的公司施加額外出口許可要求；AI 晶片出口管制的執法力度，是名單上輝達面對的政策變數之一。第三方·非公告。",
+      "newbieTake": "新手可留意實體清單其後有沒有再新增與 AI 算力相關的公司。"
+    },
+    {
+      "title": "科技新報：分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+      "summary": "科技新報轉載中央社報道，知情人士透露輝達開始向雲端服務商提出新商業模式：保留美國境外資料中心伺服器的所有權，並與雲端業者按 GPU 租賃收入分帳；消息人士指細節尚待敲定，輝達暫未回應。",
+      "source": "科技新報",
+      "date": "2026-12-18",
+      "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
       "tickers": [
         "NVDA"
       ],
       "impact": "可能／市場關注：由賣斷硬件轉為保留擁有權並分成，可能改變輝達的收入認列方式；屬知情人士說法，未見輝達正式公布條款。第三方·非公告。",
-      "newbieTake": "新手可留意輝達有沒有正式公布租賃或分成條款，以及其後業績中的收入認列說明。"
+      "newbieTake": "新手可留意輝達有沒有正式公布租賃或分成條款。"
     },
     {
-      "title": "科技新報：貝森特：輝達 H200 是美國銷中最先進晶片，未來門檻將提高",
-      "summary": "科技新報轉載路透報道，美國財政部長貝森特表示，美國不會向中國出售比輝達 H200 更先進的 AI 晶片，但隨著輝達與超微推出新一代處理器，限制門檻將提高。",
-      "source": "科技新報",
+      "title": "Microsoft Security Blog：Accelerating the transition to stronger cryptography",
+      "summary": "微軟安全部落格 12 月 18 日表示，前沿 AI 實驗室的發現顯示 AI 可能找出針對現行加密算法的新攻擊；微軟把關鍵產品及服務轉用混合加密（傳統加密加後量子加密）的目標，由 2029 年提前至 2027 年底，並會在 2027 年 1 月下旬公布路線圖更新。",
+      "source": "Microsoft Security Blog",
       "date": "2026-12-18",
-      "url": "https://technews.tw/2026/12/18/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：對中國出口的晶片性能上限，是名單上輝達中國業務的政策變數之一。第三方·非公告。",
-      "newbieTake": "新手可留意美國商務部其後有沒有公布相關出口規定的細節。"
-    },
-    {
-      "title": "科技新報：防堵 AI 晶片走私，美國擬祭出強制追蹤及停用新規",
-      "summary": "科技新報轉載外電報道，美國商務部長盧特尼克 17 日在參議院銀行委員會聽證會上表示，商務部正研擬新規，擬強制要求晶片製造商導入位置驗證技術，若晶片流入中國，業者將被要求停止產品運作，預計未來幾週內公布。",
-      "source": "科技新報",
-      "date": "2026-12-18",
-      "url": "https://technews.tw/2026/12/18/us-ai-chip-smuggling-tracking-disable-rules/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：若新規落實，AI 晶片製造商可能需要加入位置驗證功能，出口合規要求或會改變。第三方·非公告。",
-      "newbieTake": "新手可留意新規有沒有在未來幾週公布，以及輝達對晶片位置驗證技術的說明。"
-    },
-    {
-      "title": "科技新報：AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
-      "summary": "科技新報報道，鴻海集團旗下伺服器廠鴻佰科技傳出內鬼案，疑有多名主管及員工涉嫌竊取近百片輝達晶片並銷往香港及中國；鴻海證實已主動報警並解僱相關涉案人員，表示目前營運未受影響。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：AI 伺服器製造端的晶片失竊事件，令名單上輝達相關的出口管制合規及供應鏈保安問題持續受到關注。第三方·非公告。",
-      "newbieTake": "新手可留意檢警調查進展，以及失竊晶片的型號有沒有公布。"
-    },
-    {
-      "title": "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克否認",
-      "summary": "科技新報引述路透報道，SpaceX 正與博通合作開發自研 AI 晶片，以降低對輝達 GPU 的依賴；馬斯克其後在 X 回應「Not true」，但未進一步說明。報道指該晶片最快於 2028 年中投入生產。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/",
-      "tickers": [
-        "SPCX",
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：名單上的 SpaceX 其 AI 算力晶片來源策略受到關注；對同樣在名單上的輝達而言，大型客戶會否轉向自研晶片亦值得留意。第三方·非公告。",
-      "newbieTake": "新手可留意 SpaceX 或博通其後有沒有進一步說明。"
-    },
-    {
-      "title": "T客邦：把資料中心丟上天！SpaceX太空衛星規格揭露：搭載72顆Vera GPU、光晶片每年就要燒掉近兩百億美金",
-      "summary": "T客邦轉載報道，SpaceX 規劃的太空資料中心衛星，單組搭載 72 顆 Vera Rubin GPU 與 36 顆 Vera CPU，功耗約 220 千瓦；若按每年部署 1GW 算力計算，僅晶片年度採購成本估計約 190 億美元。",
-      "source": "T客邦",
-      "date": "2026-12-17",
-      "url": "https://www.techbang.com/posts/135442-spacex-72-nvidia-gpus-orbital-data-center",
-      "tickers": [
-        "SPCX",
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：軌道資料中心若推進，名單上的 SpaceX 將面對龐大的晶片採購與資本開支；對輝達而言，太空算力是潛在的新需求來源。第三方·非公告。",
-      "newbieTake": "新手可留意首批太空資料中心衛星的發射時間。"
-    },
-    {
-      "title": "CNBC：GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-      "summary": "CNBC 報道，根據新公布的財務披露，共和黨眾議員 William Timmons 於 11 月 17 日出售其全部已披露的 SpaceX 持股，金額介乎 50,001 至 100,000 美元；CNBC 指沒有證據顯示他影響涉及 SpaceX 的聯邦合約決定。",
-      "source": "CNBC Tech",
-      "date": "2026-12-18",
-      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-      "tickers": [
-        "SPCX"
-      ],
-      "impact": "可能／市場關注：國會議員的持股披露屬個人交易紀錄，市場可能同時關注 SpaceX 聯邦合約受到的政治審查。第三方·非公告。",
-      "newbieTake": "新手可留意美國國會對 SpaceX 聯邦合約的後續審查。"
-    },
-    {
-      "title": "科技新報：美國擴大半導體技術出口管制台灣未獲豁免，經濟部聲明將爭取更便利措施",
-      "summary": "科技新報報道，美國商務部 12 月 15 日宣布把量子與半導體等關鍵軟體及技術納入出口管制，其中晶背供電相關的 EDA 軟體及製程技術，台灣並未享有豁免；經濟部 17 日表示將向美方反映產業需求，爭取更便利的措施。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/taiwan-has-not-been-granted-an-exemption-from-the-u-s-s-expanded-export-controls-on-semiconductor-technology/",
-      "tickers": [],
-      "impact": "可能／市場關注：許可要求可能影響晶背供電相關設計及供應鏈的作業流程，屬半導體政策面的變化。第三方·非公告。",
-      "newbieTake": "新手可留意美方對台灣爭取便利措施的回應。"
-    },
-    {
-      "title": "科技新報：雪佛龍鎖定 AI 用電商機，與微軟簽下 20 年購電協議",
-      "summary": "科技新報報道，雪佛龍宣布旗下子公司已與微軟簽署為期 20 年的購電協議，將在美國德州西部興建發電容量 2.67 GW 的天然氣發電設施，專門為微軟資料中心供電，預計 2028 年開始供電。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/chevron-ai-power-microsoft-20-year-ppa/",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
       "tickers": [
         "MSFT"
       ],
-      "impact": "可能／市場關注：對名單上的微軟而言，與發電業者安排專屬電源，反映 AI 資料中心擴張正面對電力供應瓶頸。第三方·非公告。",
-      "newbieTake": "新手可留意項目的最終投資決策，以及其他雲端業者的電力採購安排。"
+      "impact": "可能／市場關注：對名單上的微軟而言，提前後量子加密部署屬保安及技術層面的安排，反映 AI 對加密安全的影響受到大型科技公司重視。公司新聞室/IR。",
+      "newbieTake": "新手可留意微軟 2027 年 1 月下旬公布的路線圖更新。"
     },
     {
-      "title": "科技新報：美民主黨擬課 AI 用電稅，每度最高課稅 0.2 美元",
-      "summary": "科技新報報道，美國民主黨參議員華倫等人提出《AI 資料中心課稅法案》，擬按資料中心用電規模，每度電徵收 0.1 至 0.2 美元稅金。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/us-democrats-plan-ai-electricity-tax/",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：若法案推進，AI 資料中心的用電成本可能上升；對名單上的微軟等大型雲端業者而言，資料中心營運成本議題值得留意。第三方·非公告。",
-      "newbieTake": "新手可留意法案有沒有進入國會審議程序。"
-    },
-    {
-      "title": "富途快訊：微软Copilot商业周活突破8000万，但付费席位增速显著放缓",
-      "summary": "富途刊出報道指，微軟 Copilot 商業週活躍用戶突破 8,000 萬，但付費席位增速顯著放緩。路透引述 The Information 報道，Microsoft 365 Copilot 截至 9 月底約有 3,800 萬名訂戶，季度增長為開始披露以來最慢。原文來源：華爾街見聞。",
-      "source": "富途快訊",
+      "title": "經濟通：和電香港(00215)引入小米(01810)大模型服務",
+      "summary": "經濟通報道，和記電訊香港 12 月 18 日宣布與小米開展 AI 合作，將向企業客戶提供 Xiaomi MiMo-V2.6 系列 3 款模型，用於智能客戶服務、文件處理及工作流程自動化等場景，並會研究結合小米大模型與現有產品及服務。",
+      "source": "經濟通 etnet",
       "date": "2026-12-18",
-      "url": "https://news.futunn.com/post/1007703188/microsoft-copilot-s-weekly-active-business-users-surpassed-80-million",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：Copilot 付費訂戶是市場觀察名單上微軟 AI 產品商業化進度的指標之一；訂戶數字屬媒體引述。第三方·非公告。",
-      "newbieTake": "新手可留意微軟其後有沒有重新披露 Copilot 訂戶數字。"
-    },
-    {
-      "title": "科技新報：記憶體價格高漲影響，3Q26 全球智慧手機生產總數年減 19.9%",
-      "summary": "科技新報引述 TrendForce 調查，2026 年第三季全球智慧手機品牌生產數為 2.63 億支，按年跌 19.9%，主因低價記憶體庫存見底及合約價持續上升；小米第三季生產數突破 3,400 萬支。",
-      "source": "科技新報",
-      "date": "2026-12-17",
-      "url": "https://technews.tw/2026/12/17/memory-prices-surge-q3-2026-smartphone-production-down/",
+      "url": "https://www.etnet.com.hk/www/tc/forex/news-article/20261218554/",
       "tickers": [
         "1810"
       ],
-      "impact": "可能／市場關注：記憶體成本上升可能推高手機售價並影響出貨量；對名單上的小米而言，手機業務的成本及定價壓力值得留意。第三方·非公告。",
-      "newbieTake": "新手可留意第四季手機生產數據，以及主要手機品牌的定價調整。"
+      "impact": "可能／市場關注：對名單上的小米而言，與香港電訊商合作屬其 AI 大模型對外輸出的業務消息；對收入的影響要看其後披露。第三方·非公告。",
+      "newbieTake": "新手可留意小米其後有沒有公布更多 MiMo 大模型的商用合作。"
     },
     {
-      "title": "IT之家：全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
-      "summary": "IT之家報道，美光宣布計劃投資 250 億美元，在紐約州馬西建設其在美國本土的首個 HBM 先進封裝基地，並與毗鄰的 Wolfspeed 設施合作。",
-      "source": "IT之家",
-      "date": "2026-12-17",
-      "url": "https://www.ithome.com/1/043/770.htm",
+      "title": "科技新報：美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓",
+      "summary": "科技新報報道，美光表示出口管制、中國消費需求疲弱及資料中心監管等因素正削減部分記憶體晶片需求；執行長指這些因素對 2027 年及 2028 年需求的影響，預期佔整體產業總潛在市場的個位數百分比。美光股價在盤後交易時段下跌逾 6%。",
+      "source": "科技新報",
+      "date": "2026-12-18",
+      "url": "https://technews.tw/2026/12/18/micron-export-controls-weak-china-demand-memory-market-pressure/",
+      "tickers": [
+        "NVDA",
+        "1810"
+      ],
+      "impact": "可能／市場關注：記憶體需求前景與 AI 基建及消費電子相關；記憶體價格亦牽動手機成本，與名單上的小米相關。第三方·非公告。",
+      "newbieTake": "新手可留意記憶體合約價走勢，以及美光其後的季度業績。"
+    },
+    {
+      "title": "科技新報：三星今年可望重返全球 DRAM 營收龍頭，市占率估達 38%",
+      "summary": "科技新報報道，Counterpoint Research 18 日預估三星電子今年全球 DRAM 營收市占率由去年 34% 升至 38%，超越 SK 海力士，重奪年度第一；報告又預估今年全球記憶體市場規模約 1.03 兆美元，首次突破 1 兆美元。",
+      "source": "科技新報",
+      "date": "2026-12-18",
+      "url": "https://technews.tw/2026/12/18/samsung-forecast-to-reclaim-no-1-spot-in-global-dram-market-in-2026/",
+      "tickers": [
+        "1810"
+      ],
+      "impact": "可能／市場關注：記憶體市場規模擴大反映價格及需求變化，記憶體成本可能影響手機廠商的成本及定價，與名單上的小米相關。第三方·非公告。",
+      "newbieTake": "新手可留意 2027 年記憶體供需及價格的變化。"
+    },
+    {
+      "title": "科技新報：央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+      "summary": "科技新報報道，台灣央行第四季理監事會參考資料以專文探討 AI 議題，指美國期中選舉後資料中心審核可能延長、成本上升，估計 2028 年資料中心新增用電容量下修並遞延至 2029 年；央行指 AI 風險經獲利、資金、風險三個管道壓抑股票評價。",
+      "source": "科技新報",
+      "date": "2026-12-18",
+      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+      "tickers": [
+        "NVDA",
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：資料中心建設進度影響 AI 算力需求，與名單上的輝達及微軟相關；央行分析屬研究觀點。第三方·非公告。",
+      "newbieTake": "新手可留意美國大型雲端業者其後業績中的資本開支計劃。"
+    },
+    {
+      "title": "科技新報：聯發科投資小晶片公司 TYLsemi，鎖定 AI 資料中心客製化晶片",
+      "summary": "科技新報報道，TYLsemi 宣布獲得聯發科投資，資金將用於推動小晶片技術，目標是 AI 基礎設施所需的客製化晶片，包括資料中心加速器；TYLsemi 的產品包括採用 UCIe 標準的連接小晶片。",
+      "source": "科技新報",
+      "date": "2026-12-18",
+      "url": "https://finance.technews.tw/2026/12/18/mediatek-invests-in-tylsemis-chiplet-technology/",
       "tickers": [],
-      "impact": "可能／市場關注：美光擴充美國本土 HBM 封裝能力，反映 AI 記憶體需求帶動的產能投資。第三方·非公告。",
-      "newbieTake": "新手可留意馬西封裝基地的建設進度，以及美光後續的資本開支計劃。"
+      "impact": "可能／市場關注：手機晶片業者投資資料中心小晶片技術，反映 AI 客製化晶片及多晶粒封裝受到關注。第三方·非公告。",
+      "newbieTake": "新手可留意聯發科其後在 AI 資料中心業務的進展。"
     },
     {
-      "title": "iThome：法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
-      "summary": "iThome 報道，法國財政部 12 月 12 日公告，旗下國庫總署資訊系統遭網絡攻擊，攻擊者利用微軟一套應用軟件近期出現的重大資安漏洞取得存取權限；法國財政部未公布軟件名稱及漏洞編號。",
+      "title": "DigiTimes：Samsung says KV cache demand could rise 150% a year",
+      "summary": "DigiTimes 報道，三星電子預期隨著 AI 推理工作負載變得更複雜，鍵值（KV）快取容量的需求每年可能上升 150%，為 HBM 以外的低功耗 DRAM 及 NAND 快閃記憶體帶來新機會。",
+      "source": "DigiTimes",
+      "date": "2026-12-18",
+      "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：AI 推理對記憶體容量的需求，與 AI 伺服器及記憶體供應鏈相關，市場可能關注其對記憶體價格的影響。第三方·非公告。",
+      "newbieTake": "新手可留意記憶體業者其後對 AI 推理相關記憶體需求的說明。"
+    },
+    {
+      "title": "DigiTimes：Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours",
+      "summary": "DigiTimes 報道，Google 推出專為網絡安全而設的 AI 模型 Gemini Titanium，協助研究人員在 48 小時內找出超過 100 個零日漏洞；該模型亦可用於測試攻擊風險及提出修正方案。",
+      "source": "DigiTimes",
+      "date": "2026-12-18",
+      "url": "https://www.digitimes.com/news/a20261218PD205/google-gemini-cybersecurity-testing-software.html",
+      "tickers": [],
+      "impact": "可能／市場關注：AI 同時可用於發現漏洞及發動攻擊，企業修補漏洞的速度可能因此受到關注。第三方·非公告。",
+      "newbieTake": "新手可留意相關漏洞其後有沒有由廠商公布修補。"
+    },
+    {
+      "title": "iThome：美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
+      "summary": "iThome 報道，美國 CISA 12 月 16 日宣布把 22 個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），涵蓋思科、Fortinet、Veeam、SAP、F5、微軟及蘋果等廠商產品，其中 18 個須由美國聯邦民事行政部門在 12 月 19 日前完成修補。",
       "source": "iThome",
-      "date": "2026-12-17",
-      "url": "https://www.ithome.com.tw/news/181411",
+      "date": "2026-12-18",
+      "url": "https://www.ithome.com.tw/news/181468",
       "tickers": [
         "MSFT"
       ],
-      "impact": "可能／市場關注：多個政府機構通報涉及微軟漏洞的入侵事件，可能促使使用相關軟件的機構加快修補；對名單上的微軟而言，產品安全事件值得留意。第三方·非公告。",
-      "newbieTake": "新手可留意微軟有沒有公布相關漏洞的修補或緩解措施。"
+      "impact": "可能／市場關注：大量已遭利用漏洞同時被列入 KEV，企業修補壓力上升；名單涉及多個大型軟件及網絡設備廠商。第三方·非公告。",
+      "newbieTake": "新手可留意相關廠商有沒有發布修補或安全公告。"
+    },
+    {
+      "title": "iThome：PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+      "summary": "iThome 報道，PHP 開發團隊 12 月 17 日為受支援分支發布關鍵安全更新，共修補 15 個漏洞，其中 5 個屬重大等級；最受關注的是兩個 Apache 元件（mod_php）漏洞 CVE-2026-151113 及 CVE-2026-150630，CVSS v4.0 評分均為 9.2，在特定組態下攻擊者可能毋須驗證即可觸發記憶體破壞甚至執行任意程式碼。",
+      "source": "iThome",
+      "date": "2026-12-18",
+      "url": "https://www.ithome.com.tw/news/181465",
+      "tickers": [],
+      "impact": "可能／市場關注：影響範圍涵蓋近 20 年發布的 PHP 版本，使用 PHP 的網站及系統可能需要盡快更新。第三方·非公告。",
+      "newbieTake": "新手可留意有沒有相關漏洞遭利用的報告，以及主機服務商的更新通知。"
+    },
+    {
+      "title": "iThome：密碼管理工具1Password自動填入功能藏漏洞，惡意網頁無須使用者點擊即可推算個資",
+      "summary": "iThome 報道，資安業者 Terra 研究人員揭露，1Password 瀏覽器延伸套件的自動填入功能存在漏洞，當密碼庫處於解鎖狀態，惡意網頁可透過自動填入選單的高度變化，推算使用者姓名、電子郵件地址及信用卡號碼的前後各 4 碼；1Password 已修正部分問題，但新版在預設設定下仍可能洩漏電子郵件地址。",
+      "source": "iThome",
+      "date": "2026-12-18",
+      "url": "https://www.ithome.com.tw/news/181479",
+      "tickers": [],
+      "impact": "可能／市場關注：密碼管理工具本身的漏洞，可能影響使用者對自動填入功能的信任，亦反映瀏覽器延伸套件的安全設計受到關注。第三方·非公告。",
+      "newbieTake": "新手可留意 1Password 其後有沒有再發布修正版本。"
+    },
+    {
+      "title": "T客邦：OpenAI宣布合併Chat與Work介面！ChatGPT支援自動切換高階推理，與Codex共享使用額度",
+      "summary": "T客邦報道，OpenAI 宣布把 ChatGPT 內的「Chat」與「Work」兩種模式合併為單一整合體驗，新版已開始陸續向 Plus、Pro 及 Business 訂閱用戶推送；ChatGPT 會按問題複雜程度在背景自動切換至更高的推理層級。",
+      "source": "T客邦",
+      "date": "2026-12-18",
+      "url": "https://www.techbang.com/posts/135861-openai-chat-work-merger-chatgpt-reasoning-c",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：AI 助手產品由多入口轉向單一入口自動調度，反映 AI 產品競爭仍在變化；微軟與 OpenAI 的合作關係令市場可能同時關注相關 AI 產品的使用情況。第三方·非公告。",
+      "newbieTake": "新手可留意其他 AI 助手其後的產品調整，以及微軟其後業績中 AI 相關業務的披露。"
+    },
+    {
+      "title": "SpaceX：Starship Flight 16",
+      "summary": "SpaceX 網站顯示，星艦第 16 次試飛最早於美國時間 12 月 20 日進行，目標發射嘗試日期為 12 月 20、21 及 22 日；是次任務將嘗試讓星艦及超重型助推器都返回發射場並由發射塔捕捉，並部署 24 顆 Starlink V3 衛星。",
+      "source": "SpaceX",
+      "date": "2026-12-18",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "tickers": [
+        "SPCX"
+      ],
+      "impact": "可能／市場關注：對名單上的 SpaceX 而言，星艦回收及 Starlink V3 部署進度是市場關注的營運事件；發射時間可能改變。公司新聞室/IR。",
+      "newbieTake": "新手可留意試飛結果，以及 SpaceX 其後公布的發射更新。"
     }
   ]
 }
