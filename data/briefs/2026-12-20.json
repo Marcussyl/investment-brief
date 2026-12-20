@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "id": "weekend-quiet-friday-closes-week-ahead-pce",
+      "ticker": "SPYM",
+      "title": "週末休市、屬淡靜市況：最新收市仍是星期五（12 月 18 日）；美股連升三日，標普 500 收 7,301.33 點；下星期三（12 月 23 日）公布 11 月 PCE 通脹",
+      "summary": "星期六、日美股及港股休市，最新收市價仍是 12 月 18 日（星期五）。Yahoo Finance 歷史日線顯示：標普 500 收 7,301.33 點（前收 7,196.60，約 +1.46%）；納斯達克綜合指數收 24,888.18 點（前收 24,420.18，約 +1.92%）；道指收 49,574.63 點（前收 48,973.79，約 +1.23%）；恒生指數收 22,006.64 點（前收 21,872.67，約 +0.61%）。\n\n持倉 ETF：Yahoo Finance 歷史日線顯示，SPYM 星期五收 85.55 美元（前收 84.30，約 +1.48%）。\n\n下星期展望：路透社（經《環球郵報》刊出）報道，星期三公布的 11 月個人消費支出（PCE）物價指數，是年底前少數會影響市場的事件之一，聯儲局以這項指數觀察通脹，數據可能影響市場對 2027 年利率前景的預期。報道又指，美國下星期五（12 月 25 日）聖誕節休市；「聖誕老人行情」時段由下星期四開始，至 1 月 5 日。FinanceFeeds 報道，市場普遍預期 11 月 PCE 於 12 月 23 日公布，同日亦有第三季 GDP 第三次估算；12 月 24 日美股提早於美國東部時間下午 1 時收市。\n\n聯儲局（已勾選：聯儲局與金管局、美元港元聯繫匯率）：EconoTimes 報道，預測市場 Kalshi 12 月 19 日的報價顯示，市場估計聯儲局在 2027 年 1 月 27 日會議加息四分一厘的機會約 81.1%，維持 4% 至 4.25% 目標區間的機會約 16.4%。預測市場報價屬市場參與者的估計，並非官方預測。\n\n香港方面：金管局數據顯示，最新一日仍是 12 月 18 日，基本利率 4.50%，兌換保證弱方 7.85、強方 7.75，一個月港元拆息定價 3.92214%，收市總結餘 556.46 億港元；週末沒有新的每日數據。Yahoo Finance 顯示，美元兌港元 12 月 20 日早上約 7.8352。",
+      "whyItMatters": "週末沒有交易，所以今天看到的價格仍是星期五收市價。下星期是聖誕前的短交易週，PCE 通脹數據可能影響市場對聯儲局 1 月會否加息的看法，與持倉 ETF SPYM、黃金 ETF GLD 及港元拆息都有關。",
+      "whatToWatch": "下星期一（12 月 21 日）港股及美股開市；12 月 23 日美國 11 月 PCE 及第三季 GDP；12 月 24 日美股提早收市；12 月 25 日美股休市；金管局下星期的每日流動資金數據。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "Index and ETF historical daily closes (^GSPC, ^IXIC, ^DJI, ^HSI, SPYM, HKD=X)",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters（經 The Globe and Mail 刊出）",
+          "date": "2026-12-18",
+          "title": "Wall Street's week ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+          "url": "https://www.theglobeandmail.com/investing/article-wall-streets-week-ahead-inflation-data-headlines-holiday-shortened/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "FinanceFeeds",
+          "date": "2026-12-19",
+          "title": "Gold Price Today $3,657: PCE Next After 2nd Weekly Loss",
+          "url": "https://financefeeds.com/gold-price-today-3657-saturday-week-ahead-after-second-weekly-loss-pce-wednesday-bull-3854-bear-3600/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "EconoTimes",
+          "date": "2026-12-19",
+          "title": "Kalshi traders price Fed rate increase at January meeting",
+          "url": "https://econotimes.com/Kalshi-traders-price-Fed-rate-increase-at-January-meeting-1788149"
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局",
+          "date": "2026-12-18",
+          "title": "Daily figures of interbank liquidity",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity"
+        }
+      ]
+    },
+    {
+      "id": "spcx-starship-flight-16-sunday-dual-catch",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：最新收市仍是星期五 154.00 美元；星艦第 16 次試飛目標為美國時間星期日（12 月 20 日），將嘗試同時捕捉兩級火箭",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 18 日（星期五）收 154.00 美元（前收 152.41，約 +1.04%）。週末美股休市，沒有新收市價。\n\nSpaceX 網站顯示，星艦第 16 次試飛最早於 12 月 20 日（星期日）進行，75 分鐘發射窗口於美國中部時間下午 3 時（即香港時間 12 月 21 日清晨 5 時）開啟；目標發射嘗試日期為 12 月 20、21 及 22 日，其後如有需要會在 2027 年 1 月 4 日恢復嘗試。是次任務將嘗試讓星艦及超重型助推器都返回發射場並由發射塔捕捉，並部署 24 顆 Starlink V3 衛星。Space.com 報道，發射時間為美國東部時間下午 4 時。\n\nFinanceFeeds（第三方）12 月 19 日報道，Starbase 一帶天氣預報有厚雲及下雨機會，天氣是星期日如期發射的主要風險；發射日期亦可能因技術檢查而延後。\n\n美國證監會提交紀錄顯示，SpaceX 最近一份提交仍是 12 月 11 日的 Form 4；截至 12 月 20 日早上未見新提交。",
+      "whyItMatters": "星艦試飛屬公司營運事件，結果及時間都可能改變。若試飛在星期日進行，結果會在下星期一美股開市前公布；若延後至 21 或 22 日，則會落在交易時段。",
+      "whatToWatch": "星艦第 16 次試飛是否如期在美國時間 12 月 20 日進行，以及兩級火箭能否都被發射塔捕捉；若延後，留意 21、22 日的後備日期；下星期一 SPCX 開市表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "SPCX historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-12-20",
+          "title": "Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        },
+        {
+          "category": "news",
+          "publisher": "Space.com",
+          "date": "2026-12-19",
+          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "FinanceFeeds",
+          "date": "2026-12-19",
+          "title": "SpaceX Stock $154: Starship Dual Catch Try Before Monday",
+          "url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-11",
+          "title": "SpaceX EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412"
+        }
+      ]
+    },
+    {
+      "id": "gld-second-weekly-loss-pce-wednesday",
+      "ticker": "GLD",
+      "title": "GLD（持倉）：最新收市仍是星期五 333.99 美元，跌 1.53%；第三方報道指現貨金連續第二週下跌，市場關注下星期三 PCE",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）12 月 18 日（星期五）收 333.99 美元（前收 339.19，約 −1.53%）。週末黃金市場休市。\n\nFinanceFeeds（第三方）12 月 19 日報道，現貨金星期五紐約收市報每盎司 3,657.35 美元，當日跌 0.97%，全週跌 1.99%，是連續第二週下跌；報道引述市場報價，交易員估計聯儲局 1 月再加息的機會高於 80%，並指 10 年期美國國債收益率接近 4.86%。報道又指，下星期主要數據是 12 月 23 日公布的 11 月 PCE 通脹。",
+      "whyItMatters": "黃金本身不支付利息，市場預期利率上升時，持有黃金的機會成本較高。PCE 若高於或低於市場預期，可能改變市場對 1 月加息的估計，進而影響金價。",
+      "whatToWatch": "12 月 23 日美國 11 月 PCE 數據；美元及美國國債收益率走勢；下星期一 GLD 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "GLD historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "FinanceFeeds",
+          "date": "2026-12-19",
+          "title": "Gold Price Today $3,657: PCE Next After 2nd Weekly Loss",
+          "url": "https://financefeeds.com/gold-price-today-3657-saturday-week-ahead-after-second-weekly-loss-pce-wednesday-bull-3854-bear-3600/"
+        }
+      ]
+    },
+    {
+      "id": "veu-pay-date-dec-22",
+      "ticker": "VEU",
+      "title": "VEU（持倉）：最新收市仍是星期五 75.38 美元；12 月 18 日除息，每股派 1.3805 美元，派息日為 12 月 22 日",
+      "summary": "Yahoo Finance 歷史日線顯示，Vanguard FTSE All-World ex-US（VEU）12 月 18 日（星期五）收 75.38 美元。前一日收 76.80 美元；12 月 18 日是除息日，每股現金派息 1.3805 美元，按除息調整後變動約 −0.05%（見 12 月 19 日簡報）。派息日為 12 月 22 日（星期二）。\n\n週末沒有新收市價。",
+      "whyItMatters": "派息日是基金把已宣布的股息支付給合資格持有人的日子，與除息日不同。持有 VEU 的投資者可在券商戶口查看股息入帳。",
+      "whatToWatch": "12 月 22 日派息日；下星期日本央行新利率實施後的亞洲市場表現；下星期一 VEU 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "VEU historical daily closes",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "StockAnalysis",
+          "date": "2026-12-18",
+          "title": "VEU dividend history",
+          "url": "https://stockanalysis.com/etf/veu/dividend/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-weekend-uk-ev-report-no-new-filing",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：最新收市仍是星期五 24.22 港元；週末有報道指小米汽車籌備進入英國市場（第三方，非公司公告）；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，小米（1810）12 月 18 日（星期五）收 24.22 港元（前收 24.16，約 +0.25%）。週末港股休市。\n\n新浪財經 12 月 19 日轉載「歐洲併購與投資」文章，指小米正推進其電動車進入英國市場，最新跡象來自公司近期在當地發布的一系列招聘職位；文章未引述小米官方公布。此為第三方報道，未見公司公告確認。\n\n長橋證券的 AI 週報（第三方）指，小米本週累跌 3.89%，收報 24.22 港元。\n\n披露易紀錄顯示，小米最近一份公告仍是 12 月 11 日的翌日披露報表；截至 12 月 20 日早上未見新公告。",
+      "whyItMatters": "進入新市場的報道若屬實，屬業務擴展消息，但目前只是第三方根據招聘資訊作出的推斷，對收入的影響要看公司其後有沒有正式公布。",
+      "whatToWatch": "小米有沒有正式公布海外汽車市場計劃；披露易有沒有新的翌日披露報表；下星期一港股及小米表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "1810.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "新浪財經（歐洲併購與投資）",
+          "date": "2026-12-19",
+          "title": "小米汽车筹备进军英国市场",
+          "url": "http://finance.sina.com.cn/roll/2026-12-19/doc-inkermps5562737.shtml"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "長橋證券",
+          "date": "2026-12-19",
+          "title": "一周回顾 | 小米集团-W 累跌 3.89%，多数机构给予买入",
+          "url": "https://longbridge.com/zh-CN/news/309251982"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-11",
+          "title": "翌日披露報表 — 小米集團",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvda-board-letter-booker-huang-return",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：最新收市仍是星期五 141.22 美元；美聯社報道，輝達董事會致參議員 Booker 的信函披露，黃仁勳離職至復任期間董事會曾與美國政府高層官員會面",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達（NVDA）12 月 18 日（星期五）收 141.22 美元（前收 137.77，約 +2.50%）。週末美股休市。\n\n美聯社報道，根據輝達致美國參議員 Cory Booker 的信函，在黃仁勳辭任至復任執行長期間，董事會成員及公司代表曾與川普政府官員會面，包括國家情報總監 Jay Clayton 及財政部長 Scott Bessent；董事會亦表示考慮了黃仁勳對公司業務及市場地位的重要性。美聯社指於星期五取得該信函。\n\n科技新報 12 月 19 日引述路透社取得的信函報道，信函指 11 月 22 日副總統范斯的國家安全顧問 Cliff Sims 向董事會代表表示，黃仁勳復職不構成國家安全風險，翌日輝達宣布黃仁勳回歸；Booker 要求輝達於 1 月 3 日前回答 17 項問題。\n\n美國證監會提交紀錄顯示，輝達最近一份提交仍是 12 月 16 日的 Form 4；截至 12 月 20 日早上未見新提交。",
+      "whyItMatters": "這件事涉及公司治理及政府與企業的關係，國會仍在追問決策過程。目前屬新聞報道引述的信函內容，對業績數字的影響未有定論。",
+      "whatToWatch": "輝達 1 月 3 日前有沒有回覆 Booker 的問題；參議院銀行委員會有沒有要求董事會主席出席作證；商務部實體清單的後續變動。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "AP",
+          "date": "2026-12-18",
+          "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+          "url": "https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a"
+        },
+        {
+          "category": "news",
+          "publisher": "科技新報（引述路透社）",
+          "date": "2026-12-19",
+          "title": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見",
+          "url": "https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-16",
+          "title": "NVIDIA EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810"
+        }
+      ]
+    },
+    {
+      "id": "msft-quiet-weekend-no-new-filing",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：最新收市仍是星期五 452.15 美元，升 2.95%；週末未見新的公司公告或證監會提交",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟（MSFT）12 月 18 日（星期五）收 452.15 美元（前收 439.20，約 +2.95%）。\n\n週末未見微軟新的重大公告。美國證監會提交紀錄顯示，微軟最近的提交仍是 12 月 15 日的 Form 4 及 Form 3；截至 12 月 20 日早上未見新提交。上一個交易日的消息（後量子加密目標提前至 2027 年底）見 12 月 19 日簡報。",
+      "whyItMatters": "沒有新消息時，股價在下一個交易日主要跟隨大市及科技股氣氛。",
+      "whatToWatch": "微軟 2027 年 1 月下旬的後量子加密路線圖更新；微軟有沒有新的證監會提交；下星期三美國 PCE 數據後的科技股表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-15",
+          "title": "Microsoft EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019"
+        }
+      ]
+    },
+    {
+      "id": "icbc-quiet-weekend-internet-fund-followup",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：最新收市仍是星期五 7.64 港元，升 1.53%；上週五收市後公布擬出資 100 億元人民幣；週末披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行（1398）12 月 18 日（星期五）收 7.64 港元（前收 7.525，約 +1.53%）。\n\n披露易紀錄顯示，工商銀行最近的公告仍是 12 月 18 日晚上的「關於對外投資的公告」及「董事會決議公告」；對外投資公告指該行擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，尚需履行監管部門相關程序。截至 12 月 20 日早上未見新公告。",
+      "whyItMatters": "週末沒有交易，下一交易日內銀股表現會反映市場對上週消息的反應。出資仍需監管程序。",
+      "whatToWatch": "對外投資的監管程序進展；披露易有沒有新公告；下星期一內銀股表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews：工商銀行",
+          "date": "2026-12-18",
+          "title": "關於對外投資的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews：工商銀行",
+          "date": "2026-12-18",
+          "title": "董事會決議公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801271_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "santa-claus-rally",
+      "title": "聖誕老人行情（Santa Claus rally）",
+      "titleEn": "Santa Claus rally",
+      "what": "指年底最後 5 個交易日加翌年頭 2 個交易日，共 7 個交易日的一段時間。市場人士觀察到這段時間美股歷史上平均錄得升幅。",
+      "whyItMatters": "這是一個季節性統計現象，不是必然發生的規律。假期前後成交較少，單日波幅可能較大。",
+      "whereToday": "路透社報道，今年的「聖誕老人行情」時段由 12 月 24 日（星期四）開始，至 1 月 5 日；報道引述 Stock Trader's Almanac，指 1950 年以來這 7 個交易日時段標普 500 平均升 1.2%。",
+      "whatToWatch": "12 月 23 日 PCE 數據後，這 7 個交易日的美股表現；12 月 25 日美股休市。",
+      "relatedTickers": [
+        "SPYM"
+      ],
+      "notionUrl": null
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 財務總監 Bret W. Johnsen 以慈善捐贈方式轉出 7,401 股 A 類股（代碼 G，2026-12-10）",
+        "date": "2026-12-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/tm2631805-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於對外投資的公告 — 擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，置換子公司已實繳的 29 億元人民幣並繼續出資餘下 71 億元人民幣；尚需履行監管部門相關程序",
+        "date": "2026-12-18",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-20.mp3",
+  "audioScriptChars": 3370,
+  "audioVoice": "gTTS-zh-TW"
+}
