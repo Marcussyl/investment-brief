@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "id": "monday-open-friday-closes-senate-chip-bill-lpr",
+      "ticker": "SPYM",
+      "title": "星期一開市：最新收市仍是星期五（12 月 18 日），標普 500 收 7,301.33 點；美國參議院週日一致同意通過晶片出口管制法案，眾議院本週處理；中國 12 月 LPR 今日公布",
+      "summary": "今日港股及美股恢復交易，但最新收市價仍是 12 月 18 日（星期五）。Yahoo Finance 歷史日線顯示：標普 500 收 7,301.33 點（前收 7,196.60，約 +1.46%）；納斯達克綜合指數收 24,888.18 點（前收 24,420.18，約 +1.92%）；道指收 49,574.63 點（前收 48,973.79，約 +1.23%）；恒生指數收 22,006.64 點（前收 21,872.67，約 +0.61%）。\n\n持倉 ETF：Yahoo Finance 歷史日線顯示，SPYM 星期五收 85.55 美元（前收 84.30，約 +1.48%）。\n\n亞洲早段：韓聯社報道，南韓 KOSPI 星期一開市升 1.21%，報 5,212.94 點，主要受半導體股帶動；澳洲 ABC 報道，澳洲 ASX 200 開市升 0.8%，報 8,862 點。兩地開市表現屬早段數據，並非收市。\n\n晶片出口管制：CNBC 報道，美國參議院在星期日清晨以一致同意方式通過晶片出口管制法案，內容包括 AI Overwatch Act、Chip Security Act 及 MATCH Act 等條文；法案將提交眾議院，眾議院最早可能在本週處理。The Hill 報道，有關法案在眾議院以「暫停規則」方式審議，需要三分二多數才能通過。Politico 報道，參議院通過的方案已列入眾議院本週可能表決的議程。\n\n中國 LPR：12 月 20 日是星期日，12 月貸款市場報價利率（LPR）順延至今日（12 月 21 日）公布，一般在北京時間上午 9 時 15 分公布。截至香港時間早上約 8 時 27 分，中國貨幣網的 LPR 歷史數據最新一筆仍是 11 月 20 日：1 年期 3.00%，5 年期以上 3.50%。有快訊稱今日 LPR 維持不變，但本簡報撰寫時未能在官方數據核實，暫列為未核實。\n\n聯儲局與香港（已勾選：聯儲局與金管局、美元港元聯繫匯率）：本星期三（12 月 23 日）公布美國 11 月 PCE 通脹。金管局數據顯示，最新一日仍是 12 月 18 日，基本利率 4.50%，兌換保證弱方 7.85、強方 7.75，一個月港元拆息定價 3.92214%，收市總結餘 556.46 億港元。Yahoo Finance 顯示，美元兌港元今日早上約 7.8345。",
+      "whyItMatters": "週末休市後的第一個交易日，市場會反映週末的政策消息。參議院通過的晶片出口管制法案若在眾議院通過並簽署成法，可能影響美國 AI 晶片及設備出口規則，與科技股氣氛有關。LPR 是中國內地貸款定價的參考利率，與內地信貸及消費環境有關。",
+      "whatToWatch": "今日上午中國 12 月 LPR；眾議院本週有沒有表決晶片出口管制法案；今日港股及今晚美股開市表現；12 月 23 日美國 11 月 PCE 及第三季 GDP；金管局今日的每日流動資金數據。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "Index and ETF historical daily closes (^GSPC, ^IXIC, ^DJI, ^HSI, SPYM, HKD=X)",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-20",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "category": "news",
+          "publisher": "The Hill",
+          "date": "2026-12-20",
+          "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+        },
+        {
+          "category": "news",
+          "publisher": "POLITICO",
+          "date": "2026-12-20",
+          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
+          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
+        },
+        {
+          "category": "news",
+          "publisher": "Yonhap News Agency",
+          "date": "2026-12-21",
+          "title": "Seoul shares open sharply higher on tech gains",
+          "url": "https://en.yna.co.kr/view/AEN20261221001100320"
+        },
+        {
+          "category": "news",
+          "publisher": "ABC News (Australia)",
+          "date": "2026-12-21",
+          "title": "Markets live updates: ASX higher as Wall Street rally rolls on",
+          "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        },
+        {
+          "category": "company",
+          "publisher": "中國貨幣網（全國銀行間同業拆借中心）",
+          "date": "2026-11-20",
+          "title": "LPR 歷史數據（截至 2026-12-21 早上，最新一筆為 2026-11-20）",
+          "url": "https://www.chinamoney.com.cn/chinese/bklpr/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "GMT EIGHT",
+          "date": "2026-12-21",
+          "title": "One-year and five-year LPR both remain unchanged.",
+          "url": "https://www.gmt8press.com/flash/detail/1618545",
+          "verified": false
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局",
+          "date": "2026-12-18",
+          "title": "Daily figures of interbank liquidity",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity"
+        }
+      ]
+    },
+    {
+      "id": "spcx-starship-flight-16-scrubbed-ground-leak",
+      "ticker": "SPCX",
+      "title": "SpaceX（持倉）：最新收市仍是星期五 154.00 美元；星艦第 16 次試飛因地面推進劑加注系統洩漏取消，SpaceX 網站改為準備 12 月 21 日（美國時間）發射",
+      "summary": "Yahoo Finance 歷史日線顯示，SpaceX（SPCX）12 月 18 日（星期五）收 154.00 美元（前收 152.41，約 +1.04%）。\n\nCNBC 報道，SpaceX 星期日取消星艦第 16 次試飛；直播中的公司代表表示，原因是地面推進劑系統出現洩漏，公司其後在 X 表示因地面問題停止當日發射。Spaceflight Now 報道，取消發生在預定升空前約 21 分鐘；SpaceX 在 X 形容為地面推進劑加注系統出現「重大洩漏」，並表示預計可盡快完成維修，目標是翌日再嘗試。報道亦引述馬斯克在 X 的帖文，提到天氣、航道附近船隻及發射台故障等問題。\n\nSpaceX 網站目前顯示，星艦第 16 次試飛準備於 12 月 21 日（美國時間星期一）發射，75 分鐘發射窗口於美國中部時間下午 3 時開啟，即香港時間 12 月 22 日（星期二）清晨 5 時；目標發射嘗試日期為 12 月 21 及 22 日，其後如有需要會在 2027 年 1 月 4 日恢復嘗試。是次任務仍計劃嘗試讓星艦及超重型助推器都返回發射場並由發射塔捕捉。\n\n美國證監會提交紀錄顯示，SpaceX 最近一份提交仍是 12 月 11 日的 Form 4；截至今日早上未見新提交。",
+      "whyItMatters": "星艦試飛屬公司營運事件，日期可能再次更改。試飛結果會在香港時間清晨公布，即在下一個美股交易時段之前，市場可能在開市時反映結果。",
+      "whatToWatch": "星艦第 16 次試飛是否在美國時間 12 月 21 日（香港時間 12 月 22 日清晨）進行，以及兩級火箭能否都被發射塔捕捉；若再延後，留意美國時間 12 月 22 日的後備日期；今日 SPCX 開市表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "SPCX historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "SpaceX",
+          "date": "2026-12-21",
+          "title": "Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-20",
+          "title": "SpaceX aborts Starship test flight due to fuel leak",
+          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+        },
+        {
+          "category": "news",
+          "publisher": "Spaceflight Now",
+          "date": "2026-12-20",
+          "title": "Propellant-system leak causes scrub of Starship Flight 16",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-11",
+          "title": "SpaceX EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412"
+        }
+      ]
+    },
+    {
+      "id": "gld-friday-close-weekend-gold",
+      "ticker": "GLD",
+      "title": "GLD（持倉）：最新收市仍是星期五 333.99 美元，跌 1.53%；週末沒有新收市價，市場關注本星期三 PCE",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Gold Shares（GLD）12 月 18 日（星期五）收 333.99 美元（前收 339.19，約 −1.53%）。週末 GLD 沒有交易。\n\n澳洲 ABC 星期一早上的市場直播引述，現貨金持平，報每盎司 3,657 美元。昨日簡報引述的第三方報道指，現貨金上週跌 1.99%，是連續第二週下跌。\n\n本星期三（12 月 23 日）公布美國 11 月 PCE 通脹，是本週市場關注的主要數據之一。",
+      "whyItMatters": "黃金本身不支付利息，市場預期利率上升時，持有黃金的機會成本較高。PCE 若高於或低於市場預期，可能改變市場對利率的看法，進而影響金價。",
+      "whatToWatch": "12 月 23 日美國 11 月 PCE 數據；美元及美國國債收益率走勢；今日 GLD 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "GLD historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "ABC News (Australia)",
+          "date": "2026-12-21",
+          "title": "Markets live updates: ASX higher as Wall Street rally rolls on",
+          "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        }
+      ]
+    },
+    {
+      "id": "spym-friday-close-holiday-week",
+      "ticker": "SPYM",
+      "title": "SPYM（持倉）：最新收市仍是星期五 85.55 美元，升 1.48%；本週為聖誕短交易週",
+      "summary": "Yahoo Finance 歷史日線顯示，SPDR Portfolio S&P 500（SPYM）12 月 18 日（星期五）收 85.55 美元（前收 84.30，約 +1.48%）。\n\nSPYM 追蹤標普 500 指數。本週美國 12 月 24 日提早收市，12 月 25 日聖誕節休市；12 月 23 日公布 11 月 PCE 通脹。",
+      "whyItMatters": "SPYM 的表現大致跟隨標普 500。短交易週成交可能較少，單日波幅可能較大；PCE 數據可能影響市場對利率的預期。",
+      "whatToWatch": "今晚美股開市；12 月 23 日 PCE；12 月 24 日提早收市；12 月 25 日休市。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "SPYM historical daily closes",
+          "url": "https://finance.yahoo.com/quote/SPYM/history/"
+        }
+      ]
+    },
+    {
+      "id": "veu-pay-date-dec-22",
+      "ticker": "VEU",
+      "title": "VEU（持倉）：最新收市仍是星期五 75.38 美元；派息日為 12 月 22 日（星期二）",
+      "summary": "Yahoo Finance 歷史日線顯示，Vanguard FTSE All-World ex-US（VEU）12 月 18 日（星期五）收 75.38 美元。12 月 18 日是除息日，每股現金派息 1.3805 美元（見 12 月 19 及 20 日簡報）。派息日為 12 月 22 日（星期二）。\n\nVEU 投資美國以外的已發展及新興市場股票，亞洲市場今日的表現與這類基金相關。",
+      "whyItMatters": "派息日是基金把已宣布的股息支付給合資格持有人的日子，與除息日不同。持有 VEU 的投資者可在券商戶口查看股息入帳。",
+      "whatToWatch": "12 月 22 日派息日；今日亞洲及歐洲市場表現；今日 VEU 的表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "VEU historical daily closes",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "StockAnalysis",
+          "date": "2026-12-18",
+          "title": "VEU dividend history",
+          "url": "https://stockanalysis.com/etf/veu/dividend/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-redmi-note-18-launch-dec-22",
+      "ticker": "1810.HK",
+      "title": "小米（持倉）：最新收市仍是星期五 24.22 港元；REDMI Note 18 系列將於 12 月 22 日發布；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，小米（1810）12 月 18 日（星期五）收 24.22 港元（前收 24.16，約 +0.25%）。\n\n同花順財經 12 月 21 日轉載快科技（來源標示為鳳凰網）報道，REDMI Note 18 系列將於 12 月 22 日發布，包括 Note 18、Note 18 Pro 及 Note 18 Pro Max 三款；報道引述小米集團總裁盧偉冰的帖文。此為第三方報道，屬產品消息。\n\n同花順財經 12 月 20 日轉載 IT 之家報道，小米汽車補充說明 HyperOS 1.20 智能座艙升級的功能細節。\n\n記憶體成本（已勾選：中國消費及奢侈品相關背景）：DigiTimes 12 月 21 日報道，2026 年手機市場面對成本與需求的拉鋸，AI 資料中心擴張推升記憶體需求，手機業者承受零組件漲價壓力。\n\n披露易紀錄顯示，小米最近一份公告仍是 12 月 11 日的翌日披露報表；截至今日早上未見新公告。",
+      "whyItMatters": "新手機發布屬產品消息，對收入的影響要看其後的銷量。記憶體等零組件價格上升，可能影響手機廠的成本及毛利率。",
+      "whatToWatch": "12 月 22 日 REDMI Note 18 系列發布；披露易有沒有新的翌日披露報表；今日港股及小米表現；今日中國 LPR。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "1810.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "同花順財經（快科技／鳳凰網）",
+          "date": "2026-12-21",
+          "title": "REDMI Note 18系列明天亮相，盧偉冰：歡迎到店體驗，續航無敵",
+          "url": "http://field.10jqka.com.cn/20261221/c683071577.shtml"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "同花順財經（IT之家）",
+          "date": "2026-12-20",
+          "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
+          "url": "https://stock.10jqka.com.cn/hks/20261220/c683066806.shtml"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "DigiTimes",
+          "date": "2026-12-21",
+          "title": "晶片通膨重塑市場 2027手機產業三大指標：成本、折疊機與AI",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778133_QHU0BW824H9MNR2JVX3AM"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-11",
+          "title": "翌日披露報表 — 小米集團",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nvda-senate-chip-export-bill-house-week",
+      "ticker": "NVDA",
+      "title": "NVIDIA（研究）：最新收市仍是星期五 141.22 美元；參議院週日一致同意通過晶片出口管制法案，法案提交眾議院",
+      "summary": "Yahoo Finance 歷史日線顯示，輝達（NVDA）12 月 18 日（星期五）收 141.22 美元（前收 137.77，約 +2.50%）。\n\nCNBC 報道，美國參議院在星期日清晨以一致同意方式通過晶片出口管制法案，旨在限制中國取得最先進的美國 AI 算力；法案包括 AI Overwatch Act、Chip Security Act 及 MATCH Act 的內容，並提交眾議院，眾議院最早可能在本週處理。CNBC 指，參議院通過的法案文本當時未即時公開。\n\nThe Hill 報道，AI Overwatch Act 擬加強國會對晶片出口決定的監督，MATCH Act 擬限制向海外出售高端晶片製造設備，Chip Security Act 擬要求受限晶片設有安全機制，以防非法轉運；有關法案在眾議院以「暫停規則」方式審議，需要三分二多數才能通過。Politico 形容這是多年來對 AI 晶片出口最全面的收緊，並指參議院通過的方案已列入眾議院本週可能表決的議程。\n\n科技新報 12 月 20 日報道，華碩董事長施崇棠表示，華碩已主動暫停東南亞部分專案出貨並進行核准申請，並澄清輝達並未要求華碩暫停出貨。\n\n美國證監會提交紀錄顯示，輝達最近一份提交仍是 12 月 16 日的 Form 4；截至今日早上未見新提交。",
+      "whyItMatters": "出口管制規則決定哪些 AI 晶片可以賣到哪些地方，與輝達等晶片公司的海外銷售有關。法案仍未成為法律，最終內容及時間要看眾議院及總統的程序。",
+      "whatToWatch": "眾議院本週有沒有表決，以及表決結果；法案最終文本；輝達有沒有新的證監會提交；今晚晶片股表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "NVDA historical daily closes",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-20",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "category": "news",
+          "publisher": "The Hill",
+          "date": "2026-12-20",
+          "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+        },
+        {
+          "category": "news",
+          "publisher": "POLITICO",
+          "date": "2026-12-20",
+          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
+          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報",
+          "date": "2026-12-20",
+          "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
+          "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-16",
+          "title": "NVIDIA EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810"
+        }
+      ]
+    },
+    {
+      "id": "msft-nadella-ai-cyber-defense",
+      "ticker": "MSFT",
+      "title": "微軟（研究）：最新收市仍是星期五 452.15 美元；行政總裁納德拉週日發文，指 AI 發現軟件漏洞的速度已快過企業修補",
+      "summary": "Yahoo Finance 歷史日線顯示，微軟（MSFT）12 月 18 日（星期五）收 452.15 美元（前收 439.20，約 +2.95%）。\n\n美聯社報道，微軟行政總裁納德拉星期日在社交平台發文，質疑領先 AI 實驗室在網絡安全研究上的優先次序，以及它們為網絡防禦應用定價的方式；他寫道，必須根本改變攻守之間的平衡，讓防守方有結構性優勢。\n\n富途資訊轉載智通財經報道，納德拉警告，AI 暴露軟件漏洞的速度已快過企業修補的速度，並呼籲讓網絡安全防禦方及早以較低成本使用最先進的 AI 能力。\n\n美國證監會提交紀錄顯示，微軟最近的提交仍是 12 月 15 日的 Form 4 及 Form 3；截至今日早上未見新提交。",
+      "whyItMatters": "這是管理層對 AI 與網絡安全關係的公開看法，屬觀點而非業績數字。網絡安全是微軟的業務之一，但這次發言對業績的影響未有定論。",
+      "whatToWatch": "微軟有沒有新的證監會提交或官方公告；AI 與網絡安全相關的監管討論；本星期三美國 PCE 數據後的科技股表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "MSFT historical daily closes",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "AP",
+          "date": "2026-12-20",
+          "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense",
+          "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "富途資訊（原文來源：智通財經APP）",
+          "date": "2026-12-21",
+          "title": "微软CEO纳德拉警告AI暴露漏洞快过企业修复，呼吁让网络防御方以成本价用上顶级模型",
+          "url": "https://news.futunn.com/post/1007885481/microsoft-ceo-nadella-warned-that-ai-vulnerabilities-are-being-exposed"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "date": "2026-12-15",
+          "title": "Microsoft EDGAR filings",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019"
+        }
+      ]
+    },
+    {
+      "id": "icbc-lpr-due-today-no-new-filing",
+      "ticker": "1398.HK",
+      "title": "工商銀行（研究）：最新收市仍是星期五 7.64 港元；中國 12 月 LPR 今日公布；披露易未見新公告",
+      "summary": "Yahoo Finance 歷史日線顯示，工商銀行（1398）12 月 18 日（星期五）收 7.64 港元（前收 7.525，約 +1.53%）。\n\n12 月貸款市場報價利率（LPR）原定 12 月 20 日公布，因當日是星期日而順延至今日。截至香港時間早上約 8 時 27 分，中國貨幣網最新一筆 LPR 仍是 11 月 20 日：1 年期 3.00%，5 年期以上 3.50%。有快訊稱今日 LPR 維持不變，但撰寫本簡報時未能在官方數據核實。\n\n披露易紀錄顯示，工商銀行最近的公告仍是 12 月 18 日晚上的「關於對外投資的公告」及「董事會決議公告」；截至今日早上未見新公告。",
+      "whyItMatters": "LPR 是中國內地貸款定價的參考利率，5 年期以上 LPR 與按揭利率相關。LPR 變動可能影響銀行的貸款利率及利息收入，但影響程度要看銀行其後公布的業績。",
+      "whatToWatch": "今日上午中國 12 月 LPR 官方公布；披露易有沒有新公告；今日內銀股表現。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-18",
+          "title": "1398.HK historical daily closes",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "中國貨幣網（全國銀行間同業拆借中心）",
+          "date": "2026-11-20",
+          "title": "LPR 歷史數據",
+          "url": "https://www.chinamoney.com.cn/chinese/bklpr/"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews：工商銀行",
+          "date": "2026-12-18",
+          "title": "關於對外投資的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews：工商銀行",
+          "date": "2026-12-18",
+          "title": "董事會決議公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801271_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "loan-prime-rate",
+      "title": "貸款市場報價利率（LPR）",
+      "titleEn": "Loan Prime Rate (LPR)",
+      "what": "中國內地的貸款市場報價利率，由報價行按公開市場操作利率（主要是中期借貸便利利率）加點報價，由全國銀行間同業拆借中心計算公布，作為銀行貸款定價的參考。目前包括 1 年期及 5 年期以上兩個品種。",
+      "whyItMatters": "LPR 是內地貸款利率的參考基準，5 年期以上 LPR 與按揭利率相關。對關注內銀股的新手來說，LPR 有沒有變動，是觀察內地信貸成本的一個公開指標。",
+      "whereToday": "12 月 20 日是星期日，12 月 LPR 順延至 12 月 21 日公布。截至香港時間早上約 8 時 27 分，中國貨幣網最新一筆仍是 11 月 20 日：1 年期 3.00%，5 年期以上 3.50%。",
+      "whatToWatch": "今日上午官方公布的 12 月 LPR；其後內銀股的表現及銀行業績中的淨息差。",
+      "relatedTickers": [
+        "1398.HK"
+      ],
+      "notionUrl": "https://app.notion.com/p/43d99f70bc568148b359ea5e37a3e5ca"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 財務總監 Bret W. Johnsen 以慈善捐贈方式轉出 7,401 股 A 類股（代碼 G，2026-12-10）",
+        "date": "2026-12-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/tm2631805-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於對外投資的公告 — 擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，置換子公司已實繳的 29 億元人民幣並繼續出資餘下 71 億元人民幣；尚需履行監管部門相關程序",
+        "date": "2026-12-18",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-21.mp3",
+  "audioScriptChars": 1138,
+  "audioVoice": "gTTS-zh-TW"
+}
