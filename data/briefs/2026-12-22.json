@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "id": "tuesday-us-hk-closes-hkma-hibor-china-lpr",
+      "ticker": "SPYM",
+      "title": "週一美港股齊升：標普 500 收 7,349.16 點、恒指升 0.95% 收 22,214.80 點；香港 1 個月拆息升破 4%，中國 12 月 LPR 維持不變",
+      "summary": "週一（12 月 21 日）美股及港股全線收升。Yahoo Finance 歷史日線顯示：標普 500 收 7,349.16 點（前收 7,301.33，+0.66%）；納斯達克綜合指數收 25,017.28 點（前收 24,888.18，+0.52%）；道指收 49,799.83 點（前收 49,574.63，+0.45%）。持倉 ETF SPYM 收 86.06 美元（前收 85.55，+0.60%）。\n\n港股方面，新華社及市場數據顯示，恒生指數週一收報 22,214.80 點（升 208.16 點，+0.95%）。\n\n聯儲局與香港（已勾選：聯儲局與金管局、美元港元聯繫匯率）：金管局 12 月 21 日每日貨幣統計顯示，基本利率維持 4.50%，兌換保證區間 7.75–7.85；一個月港元拆息（1M HIBOR）定價升至 4.01018%（前一日 3.92214%），隔夜拆息 4.10%；銀行體系收市總結餘因貼現窗回籠 15.33 億港元而降至 541.13 億港元（前一日 556.46 億港元）。Yahoo Finance 顯示美元兌港元約 7.83。\n\n中國 LPR：中國貨幣網（全國銀行間同業拆借中心）12 月 21 日正式公布，12 月 1 年期 LPR 為 3.00%、5 年期以上 LPR 為 3.50%，均維持不變。",
+      "whyItMatters": "寬基指數 ETF（如 SPYM）直接跟隨美股大市表現；香港 1 個月拆息升破 4% 與總結餘變動，反映年底港元資金面偏緊，與本地利率及聯繫匯率環境相關；中國 LPR 維持不變則是觀察內地信貸與消費環境的公開指標。",
+      "whatToWatch": "明晚（12 月 23 日）美國 11 月 PCE 通脹及第三季 GDP 數據；年底前港元拆息及金管局每日總結餘變化；聖誕節前美港股成交會否縮減。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "Historical daily closes (^GSPC, ^IXIC, ^DJI, SPYM, HKD=X)",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Xinhua",
+          "date": "2026-12-21",
+          "title": "Hong Kong's Hang Seng Index closes 0.95 pct higher (22,214.80)",
+          "url": "https://english.news.cn/20261221/20e3002a276b4ad680e53288b35fd946/c.html"
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局（HKMA）",
+          "date": "2026-12-21",
+          "title": "Daily Figures of Interbank Liquidity (Base Rate 4.50%, 1M HIBOR 4.01018%, Aggregate Balance HK$54,113M)",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity"
+        },
+        {
+          "category": "company",
+          "publisher": "中國貨幣網（全國銀行間同業拆借中心）",
+          "date": "2026-12-21",
+          "title": "2026年12月21日貸款市場報價利率（LPR）公告：1年期 3.0%、5年期以上 3.5%",
+          "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261221/3469364.html"
+        }
+      ]
+    },
+    {
+      "id": "spacex-starship-flight-16-booster-catch-form-144",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX 持倉）：Starship 第 16 次試飛成功捕捉助推器，今日挑戰上級回收；營運總監提交 Form 144 擬售 123,970 股",
+      "summary": "股價：Yahoo Finance 顯示，SPCX 週一（12 月 21 日）收報 151.77 美元（前收 154.00 美元，-1.45%）。\n\n試飛進展：AP News 及 CNBC 報道，SpaceX 週一從德州 Starbase 發射 Starship 第 16 次試飛，第一級超重型助推器成功折返並由發射塔機械臂捕捉（為自 2025 年 3 月以來首次成功捕捉）。上級太空船預計於今日（週二）嘗試第二次捕捉，挑戰首次整枚火箭完全回收。\n\nSEC 申報：SEC EDGAR 顯示，總裁兼營運總監 Gwynne Shotwell 於 12 月 21 日提交 Form 144，擬透過 Morgan Stanley Smith Barney 出售 123,970 股 A 類股（市值約 1,909 萬美元）。\n\n其他消息：CNBC 報道，SpaceX 股份已於週一開始存入合資格兒童的「Trump Accounts」，進度較原預期早，配合公司及管理層上月宣布的贈股承諾。",
+      "whyItMatters": "完全可重複使用火箭是 SpaceX 長期降低發射成本及擴展星鏈部署的核心技術里程碑；同時，高層提交 Form 144 屬於擬出售證券的事前通知（並非一定已完成出售），新手可分辨技術進展與日常內部人申報。",
+      "whatToWatch": "Starship 第 16 次試飛上級太空船今日（週二）回收嘗試的結果；後續 SEC Form 4 會否披露 Shotwell 實際成交情況。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-21",
+          "title": "Form 144 — Space Exploration Technologies Corp. (Gwynne Shotwell, 123,970 shares)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml"
+        },
+        {
+          "category": "news",
+          "publisher": "AP News",
+          "date": "2026-12-21",
+          "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+          "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-21",
+          "title": "SpaceX launches Starship in bid for first full rocket recovery",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-21",
+          "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-1810-monday-close-no-new-buyback",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK 持倉）：週一升 1.98% 收 24.70 港元，跑贏恒指；港交所暫無新增回購公告",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，小米集團（1810.HK）週一（12 月 21 日）收報 24.70 港元（前收 24.22 港元，+1.98%），表現強於恒生指數（+0.95%）。\n\n官方公告：港交所披露易顯示，12 月 21 日並無新增翌日披露報表或其他公司公告。最新一次回購披露仍為 12 月 11 日（以每股 23.98–24.20 港元購回 200 萬股 B 類股份，涉資約 4,820 萬港元，累計已購回 174,421,000 股，佔已發行股本約 0.68%）；按 12 月 11 日報表，購回後 30 日新股發行暫止期持續至 2027 年 1 月 10 日。",
+      "whyItMatters": "沒有新公告的交易日，股價波動通常主要反映港股科技板塊整體氣氛與大市資金流，而非公司基本面突變。新手核對港交所披露易可避免被市場傳聞誤導。",
+      "whatToWatch": "港交所披露易會否出現新一輪回購翌日披露報表；年終內地消費與智能手機、電動車交付數據。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "1810.HK historical daily close (24.70 HKD, +1.98%)",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "港交所披露易（HKEXnews）",
+          "date": "2026-12-11",
+          "title": "小米集團翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gld-gold-pullback-ahead-of-pce",
+      "ticker": "GLD",
+      "title": "SPDR Gold Shares（GLD 持倉）：週一回吐 0.81% 收 331.29 美元，金價靜待美國 PCE 通脹數據",
+      "summary": "股價與金價：Yahoo Finance 歷史日線顯示，GLD 週一（12 月 21 日）收報 331.29 美元（前收 333.99 美元，-0.81%）；COMEX 黃金期貨（GC=F）收報 3,642.50 美元（前收 3,677.90 美元，-0.96%）。在美股三大指數普遍上升的交易日，避險資產黃金小幅回落。",
+      "whyItMatters": "黃金不派息，短線價格往往受美元強弱、美債實質利率及市場風險偏好影響。GLD 直接追蹤實物金價，適合觀察其與股票持倉之間的互補表現。",
+      "whatToWatch": "明晚（12 月 23 日）美國 11 月 PCE 通脹數據及美債息率反應。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "GLD and GC=F historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        }
+      ]
+    },
+    {
+      "id": "veu-ex-us-equities-china-lpr-context",
+      "ticker": "VEU",
+      "title": "Vanguard FTSE All-World ex-US（VEU 持倉）：週一升 0.86% 收 76.03 美元；中國 LPR 維持不變、市場續觀望內地消費修復",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，VEU 週一（12 月 21 日）收報 76.03 美元（前收 75.38 美元，+0.86%），跟隨亞歐等美國以外股市上升（恒生指數週一亦升 0.95% 收 22,214.80 點）。\n\n中國消費與宏觀背景（已勾選：中國消費與奢侈品）：中國 12 月 LPR 維持不變（1 年期 3.00%、5 年期以上 3.50%）。近期路透社等媒體報道亦指出，中國年終零售與汽車消費增速仍偏溫和，內地高端商場消費結構正向本土品牌轉移，整體消費修復節奏仍是市場焦點。",
+      "whyItMatters": "VEU 分散投資於美國以外的已發展及新興市場股票（包括歐洲、日本及中國市場），同時受各地股市與非美貨幣兌美元匯率影響。",
+      "whatToWatch": "日本及歐洲股市在聖誕假前的走勢、美元匯價，以及中國年底刺激內需政策的進一步消息。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "VEU historical daily close (76.03 USD, +0.86%)",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "中國貨幣網（全國銀行間同業拆借中心）",
+          "date": "2026-12-21",
+          "title": "2026年12月21日貸款市場報價利率（LPR）公告",
+          "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261221/3469364.html"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-house-passes-chip-export-bill-jensen-letter",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA 研究）：美國眾議院 331 比 0 通過 AI 晶片出口管制法案送交總統；黃仁勳發員工節日信致歉並承諾強化合規",
+      "summary": "股價：Yahoo Finance 顯示，NVDA 週一（12 月 21 日）收報 141.44 美元（前收 141.22 美元，+0.16%），表現平穩。\n\n國會立法：CNBC 及美聯社報道，繼參議院週日一致通過後，美國眾議院週一以 331 比 0 通過一籃子先進 AI 晶片出口管制法案（合併 AI Overwatch Act、Chip Security Act 及 MATCH Act 等條文），旨在限制中國取得先進 AI 晶片，法案已送交總統特朗普簽署。\n\n公司內部動態：CNBC 報道，行政總裁黃仁勳週一向全體員工發出節日電郵，就近數週風波致歉（表示「我令你們失望」），承諾將「不懈努力」贏回信任，並提到將加強董事會監督及合規、安全與情報管理層。\n\n官方申報：SEC EDGAR 顯示，最新申報仍為 12 月 16 日 Form 4，12 月 21 日無新增 8-K。",
+      "whyItMatters": "法案若獲總統簽署生效，可能收緊美國 AI 晶片及相關設備的出口規則與安全追蹤要求；雖然 NVIDIA 先前指引已將中國數據中心收入假設為零，但合規成本與全球轉運審查仍是市場關注焦點。",
+      "whatToWatch": "白宮及總統特朗普會否簽署該出口管制法案；美國商務部工業與安全局（BIS）後續執行細則，以及 NVIDIA 會否提交相關 SEC 8-K。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-21",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-21",
+          "title": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+        },
+        {
+          "category": "news",
+          "publisher": "AP News",
+          "date": "2026-12-21",
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-nadella-ai-cybersecurity-permanent-tax",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT 研究）：週一升 1.46% 收 458.76 美元；CEO Nadella 警告 AI 網攻或令企業承受「永久安全稅項」",
+      "summary": "股價：Yahoo Finance 顯示，MSFT 週一（12 月 21 日）收報 458.76 美元（前收 452.15 美元，+1.46%），跑贏標普 500 及納指。\n\n管理層言論：CNBC 報道，微軟行政總裁 Satya Nadella 警告，AI 正令網絡攻擊速度更快、發動成本更低，可能迫使企業在資安防禦上承受「永久稅項（permanent tax）」，他將 AI 攻擊比喻為「容易點燃但撲救昂貴的火勢」，呼籲業界優先建立防禦型 AI 安全保障。\n\n官方申報：SEC EDGAR 顯示，微軟最新申報仍為 12 月 15 日 Form 4，12 月 21–22 日無新增公司融資或重大事項申報。",
+      "whyItMatters": "微軟同時是雲端平台（Azure）與企業資安軟體主要供應商。AI 驅動的網攻升溫，一方面增加企業 IT 防禦開支，另一方面亦突顯雲端與資安產品的剛性需求。",
+      "whatToWatch": "微軟下季財報中的 Azure 雲端增長與安全業務表現，以及企業 AI 資安預算動向。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-21",
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "MSFT historical daily close (458.76 USD, +1.46%)",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-1398-monday-close-china-lpr-unchanged",
+      "ticker": "1398.HK",
+      "title": "工商銀行（1398.HK 研究）：週一升 0.79% 收 7.70 港元；12 月 LPR 維持不變、對息差短線中性",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，工商銀行（1398.HK）週一（12 月 21 日）收報 7.70 港元（前收 7.64 港元，+0.79%）。\n\n政策與公告：中國貨幣網 12 月 21 日公布 12 月 1 年期 LPR 為 3.00%、5 年期以上 LPR 為 3.50%，連續按兵不動。港交所方面，工行最新公告仍為 12 月 18 日關於擬出資 100 億元人民幣參與中國互聯網投資基金的對外投資公告（尚需監管程序）。",
+      "whyItMatters": "內銀股的盈利核心之一是淨息差（NIM）。LPR 維持不變意味著銀行新發放貸款的參考基準利率暫未下調，短線減輕息差進一步收窄的即時壓力。",
+      "whatToWatch": "2027 年初內地貨幣政策表態（降準或減息空間），以及內銀股 2026 全年業績中的淨息差與派息比率。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "中國貨幣網（全國銀行間同業拆借中心）",
+          "date": "2026-12-21",
+          "title": "2026年12月21日貸款市場報價利率（LPR）公告",
+          "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261221/3469364.html"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-21",
+          "title": "1398.HK historical daily close (7.70 HKD, +0.79%)",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "aggregate-balance",
+      "title": "銀行體系總結餘（Aggregate Balance）",
+      "titleEn": "Aggregate Balance",
+      "what": "香港所有持牌銀行在香港金融管理局（HKMA）開設的結算戶口餘額總和，用來反映香港銀行體系內港元流動資金的充裕程度。",
+      "whyItMatters": "總結餘減少時，銀行體系內可即時拆借的港元變少，港元拆息（HIBOR）往往更容易上升，進而影響本地按揭利率、定期存款息率及港股資金氣氛。",
+      "whereToday": "金管局 2026 年 12 月 21 日數據顯示，香港銀行體系收市總結餘由前一日的 556.46 億港元降至 541.13 億港元（因貼現窗回籠 15.33 億港元），同日 1 個月 HIBOR 定價升至 4.01018%，突破 4%。",
+      "watchNext": "每日香港時間下午金管局公布的銀行體系總結餘、貼現窗活動及 1 個月 HIBOR 變化（尤其年底結算前）。",
+      "notionUrl": "https://app.notion.com/p/43e99f70bc5681d7b95fcccec9d7026f?pvs=204"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 144 — 總裁兼營運總監 Gwynne Shotwell 擬透過 Morgan Stanley Smith Barney 出售 123,970 股（約 1,909 萬美元）",
+        "date": "2026-12-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於對外投資的公告 — 擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，置換子公司已實繳的 29 億元人民幣並繼續出資餘下 71 億元人民幣；尚需履行監管部門相關程序",
+        "date": "2026-12-18",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-22.mp3",
+  "audioScriptChars": 1099,
+  "audioVoice": "gTTS-zh-TW"
+}
