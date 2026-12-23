@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "id": "wednesday-us-hk-closes-chip-selloff-hkma-hibor-pce",
+      "ticker": "SPYM",
+      "title": "週二美股結束連升：標普 500 跌 0.4% 收 7,318.07 點、恒指微升 0.07% 收 22,230.68 點；香港 1 個月拆息升至 4.21%，今晚美國公布 11 月 PCE",
+      "summary": "美股：美聯社（經 WTOP 轉載）報道，週二（12 月 22 日）英偉達及其他大型晶片股下跌，拖累美股走低，結束自 10 月以來最長的連升。標普 500 跌 31.09 點（-0.4%）收 7,318.07 點，為五日來首次下跌；道指跌 18.60 點（不足 0.1%）收 49,781.23 點；納斯達克綜合指數跌 271.30 點（-1.1%）收 24,745.98 點。美聯社指晶片股在國會通過旨在阻止最先進美國晶片輸往中國的法案後下跌，抵銷了標普 500 大多數成份股的升幅。持倉 ETF SPYM 收 85.73 美元（前收 86.06，-0.38%）。\n\n港股：新華社報道，恒生指數週二升 15.88 點（+0.07%）收 22,230.68 點，全日主板成交 1,698.75 億港元；恒生科技指數跌 97.04 點（-2.66%）收 3,545.74 點。信報報道北水淨流出 14.08 億港元，並指美國眾議院通過 AI 出口管制法案後，港股晶片股沽壓顯著。\n\n聯儲局與香港（已勾選：聯儲局與金管局、美元港元聯繫匯率）：金管局 12 月 22 日每日貨幣統計顯示，基本利率維持 4.50%，兌換保證區間 7.75–7.85；一個月港元拆息（1M HIBOR）定價升至 4.20798%（前一日 4.01018%），隔夜拆息 4.17%；銀行體系收市總結餘維持 541.13 億港元。Yahoo Finance 顯示美元兌港元 12 月 22 日約 7.83。\n\n今晚數據：美國經濟分析局（BEA）公布日程顯示，11 月個人收入與支出（含 PCE 物價指數）及第三季 GDP 第三次估算定於美東時間 12 月 23 日上午 8:30 公布，即香港時間今晚 9:30。",
+      "whyItMatters": "寬基指數 ETF（如 SPYM）跟隨美股大市；週二指數下跌主要由晶片股帶動，而標普 500 大多數成份股當日上升，新手可留意指數跌幅與個股普遍表現未必一致。香港 1 個月拆息連續上升，反映年底港元資金面偏緊；PCE 是聯儲局常用的通脹指標，結果可能影響市場對利率的預期。",
+      "whatToWatch": "今晚（香港時間 9:30）美國 11 月 PCE 及第三季 GDP 數據；年底前金管局每日總結餘與港元拆息；本週四（12 月 24 日）港股半日市、週五（12 月 25 日）聖誕節休市。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Associated Press（經 WTOP 轉載）",
+          "date": "2026-12-22",
+          "title": "How major US stock indexes fared Tuesday 12/22/2026",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社（新華網）",
+          "date": "2026-12-22",
+          "title": "港股22日漲0.07% 收報22230.68點",
+          "url": "https://www.news.cn/gangao/20261222/9e7b3d857f5a4948b446496a2dd6b595/c.html"
+        },
+        {
+          "category": "news",
+          "publisher": "信報",
+          "date": "2026-12-22",
+          "title": "恒指走勢丨埋單僅倒升15點北水走資 華虹插8%",
+          "url": "https://www.hkej.com/instantnews/market/article/4598111/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E5%9F%8B%E5%96%AE%E5%83%85%E5%80%92%E5%8D%8715%E9%BB%9E%E5%8C%97%E6%B0%B4%E8%B5%B0%E8%B3%87+%E8%8F%AF%E8%99%B9%E6%8F%928%25"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "Historical daily closes (^IXIC, SPYM, HKD=X)",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局（HKMA）",
+          "date": "2026-12-22",
+          "title": "Daily Figures of Interbank Liquidity (Base Rate 4.50%, 1M HIBOR 4.20798%, Aggregate Balance HK$54,113M)",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Bureau of Economic Analysis (BEA)",
+          "date": "2026-12-23",
+          "title": "Release Schedule: Personal Income and Outlays, November 2026; GDP (Third Estimate), 3rd Quarter 2026 — December 23",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ]
+    },
+    {
+      "id": "spacex-starship-flight-16-double-catch-musk-form4-gift",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX 持倉）：Starship 第 16 次試飛首次在同一次任務中回收上級飛船及助推器；週二跌 0.94% 收 150.35 美元",
+      "summary": "股價：Yahoo Finance 顯示，SPCX 週二（12 月 22 日）收報 150.35 美元（前收 151.77 美元，-0.94%）。\n\n試飛進展：CNBC 報道，SpaceX 週二接住 Starship 上級飛船（Ship 43），約於美東時間下午 2:45 落入德州 Starbase 發射塔的機械臂，整次飛行約 22 小時，是公司首次在同一次試飛中成功回收飛船及助推器。SpaceX 在 X 發帖稱，這是首次把軌道運載火箭完整回收到發射台。週一發射時，Super Heavy 助推器有一台引擎未能重新點火，但仍在升空約六分鐘後返回發射塔。馬斯克在 X 表示飛船及助推器狀況良好，將會再次飛行。CNBC 並指 SpaceX 在第 16 次試飛中部署了 24 顆 Starlink V3 衛星。\n\nSEC 申報：SEC EDGAR 顯示，行政總裁 Elon Musk 於 12 月 21 日提交 Form 4，披露 12 月 18 日以代碼 G（饋贈）處置 10,000,000 股 A 類股；附註指這是向 Trump Accounts 贈股承諾的慈善饋贈，屬參與 Invest America 計劃的一部分。",
+      "whyItMatters": "兩級都能回收並再用，是 SpaceX 降低發射成本及擴大星鏈部署的核心目標；但一次試飛成功不等於已能定期重複使用。Form 4 代碼 G 代表饋贈而非市場出售，新手可分辨不同內部人交易類型。",
+      "whatToWatch": "SpaceX 會否公布飛船及助推器再次飛行的時間表；後續 SEC Form 4／Form 144 申報。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-22",
+          "title": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-21",
+          "title": "Form 4 — Elon Musk: gift (code G) of 10,000,000 Class A shares on 2026-12-18 toward Trump Accounts",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/tm2632362-1_4seq1.xml"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "SPCX historical daily close (150.35 USD, -0.94%)",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-1810-tuesday-close-tech-selloff-no-new-filing",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK 持倉）：週二跌 0.97% 收 24.46 港元，恒生科技指數跌 2.66%；港交所暫無新增公告",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，小米集團（1810.HK）週二（12 月 22 日）收報 24.46 港元（前收 24.70 港元，-0.97%）。信報同日報道小米跌 1%，報 24.46 元，並指科網股偏軟。恒生科技指數週二跌 2.66%，恒指則微升 0.07%。\n\n官方公告：港交所披露易顯示，12 月 10 日至 23 日期間小米只有 12 月 10 日及 12 月 11 日兩份翌日披露報表，12 月 22 日無新增公告。最新一次回購披露仍為 12 月 11 日（購回 200 萬股 B 類股份）。",
+      "whyItMatters": "沒有新公告的交易日，股價波動通常主要反映港股科技板塊整體氣氛。週二科技指數跌幅明顯大於恒指，新手可留意個股與所屬板塊的相對表現。",
+      "whatToWatch": "港交所披露易會否出現新一輪回購翌日披露報表；年終智能手機與電動車交付數據。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "1810.HK historical daily close (24.46 HKD, -0.97%)",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "信報",
+          "date": "2026-12-22",
+          "title": "恒指走勢丨埋單僅倒升15點北水走資 華虹插8%",
+          "url": "https://www.hkej.com/instantnews/market/article/4598111/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E5%9F%8B%E5%96%AE%E5%83%85%E5%80%92%E5%8D%8715%E9%BB%9E%E5%8C%97%E6%B0%B4%E8%B5%B0%E8%B3%87+%E8%8F%AF%E8%99%B9%E6%8F%928%25"
+        },
+        {
+          "category": "company",
+          "publisher": "港交所披露易（HKEXnews）",
+          "date": "2026-12-11",
+          "title": "小米集團翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gld-gold-third-day-decline-ahead-of-pce",
+      "ticker": "GLD",
+      "title": "SPDR Gold Shares（GLD 持倉）：週二跌 0.49% 收 329.68 美元；路透指金價連跌第三日，市場等待今晚 PCE",
+      "summary": "股價與金價：Yahoo Finance 歷史日線顯示，GLD 週二（12 月 22 日）收報 329.68 美元（前收 331.29 美元，-0.49%）；COMEX 黃金期貨（GC=F）收報 3,618.90 美元（前收 3,635.90 美元，-0.47%）。\n\n路透（經 CNBC 轉載）報道，金價週二連跌第三日，跌至逾三周低位；現貨金跌 0.7% 報每盎司 3,592.85 美元，早段曾低見 3,567.71 美元，為 11 月 27 日以來最低。報道指高能源價格強化市場對聯儲局明年加息的預期，帶動美國國債收益率上升，而較高的債息會提高持有不孳息黃金的機會成本；投資者亦等待週三公布的通脹數據。",
+      "whyItMatters": "GLD 持有實物黃金，價格大致跟隨金價。利率及債息上升通常被視為不利不派息資產的因素，但金價亦受美元、油價等因素影響。",
+      "whatToWatch": "今晚（香港時間 9:30）美國 11 月 PCE 通脹數據及美債息率反應。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "GLD and GC=F historical daily closes",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters（經 CNBC 轉載）",
+          "date": "2026-12-22",
+          "title": "Gold hits more than three-week low as oil-driven inflation fears lift yields",
+          "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html"
+        }
+      ]
+    },
+    {
+      "id": "veu-ex-us-equities-china-luxury-local-brands",
+      "ticker": "VEU",
+      "title": "Vanguard FTSE All-World ex-US（VEU 持倉）：週二微跌 0.13% 收 75.93 美元；路透指中國本土奢侈品牌在收縮市場中擴大份額",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，VEU 週二（12 月 22 日）收報 75.93 美元（前收 76.03 美元，-0.13%）。同日恒指微升 0.07%，恒生科技指數跌 2.66%。\n\n中國消費與奢侈品（已勾選）：路透報道（經 CNA 轉載，12 月 22 日）指，由珠寶品牌老鋪黃金到手袋品牌 Songmont，中國本土品牌以較低價格及更貼近本地的設計，在長期由歐洲奢侈品牌主導的市場中逐漸獲得消費者。報道引述顧問公司 Bain 預期，中國內地個人奢侈品市場今年收縮 1% 至 3%（屬顧問估計，並非官方統計）。",
+      "whyItMatters": "VEU 分散投資於美國以外的已發展及新興市場股票，同時受各地股市與非美貨幣兌美元匯率影響。中國消費結構的變化，是觀察亞洲及新興市場相關企業的背景之一。",
+      "whatToWatch": "聖誕假前亞歐市場走勢、美元匯價，以及中國內需政策的進一步消息。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "VEU historical daily close (75.93 USD, -0.13%)",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "Reuters（經 CNA 轉載）",
+          "date": "2026-12-22",
+          "title": "Rise of Chinese luxury brands in China market",
+          "url": "https://www.channelnewsasia.com/luxury/obsessions/rise-chinese-luxury-brands-china-market-6731396"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-sp-downgrade-aa-minus-trump-chip-bill",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA 研究）：標普全球評級把長期信貸評級由 AA 降至 AA-、展望負面；週二跌 4.60% 收 134.93 美元；特朗普未表態會否簽署晶片出口管制法案",
+      "summary": "股價：Yahoo Finance 顯示，NVDA 週二（12 月 22 日）收報 134.93 美元（前收 141.44 美元，-4.60%）。\n\n信貸評級：CNBC 報道，標普全球評級週二把 NVIDIA 的長期信貸評級下調一級，由 AA 降至 AA-。標普表示，NVIDIA 的業務及財務基本面仍然強勁，但潛在的出口管制違規及持續調查構成信貸下行風險；負面展望反映若進一步評估或調查結果顯示其聲譽或業務前景受到重大損害，評級可能再被下調。報告亦提到「行政監督不足」。CNBC 指 NVIDIA 股價在評級變動前已下跌，新評級仍屬投資級別的高端。\n\n出口管制法案：CNBC 報道，美國總統特朗普週二被問及會否簽署收緊先進 AI 晶片出口管制的法案時說「再看看」（We'll see）。眾議院週一以 331 比 0 通過《出口管制現代化法案》，參議院則在週日一致通過；CNBC 指距離本屆國會結束不足兩周，總統有可能在不正式否決的情況下令法案無法成為法律。\n\n官方申報：SEC EDGAR 顯示，NVIDIA 最新申報仍為 12 月 16 日 Form 4。",
+      "whyItMatters": "信貸評級評估的是公司償還債務的能力，並非股價目標；AA- 仍屬較高級別的投資級。股價同日下跌，但報道同時提到出口管制法案，不宜把跌幅只歸因於評級。出口規則是否收緊，仍取決於法案最終會否成為法律。",
+      "whatToWatch": "總統特朗普會否簽署出口管制法案，或法案會否因國會休會而未完成程序；標普對 NVIDIA 展望的後續評估，以及相關調查進展。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-22",
+          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-22",
+          "title": "Trump leaves open whether he'll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-22",
+          "title": "NVIDIA Corp filings (latest: Form 4 filed 2026-12-16)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "NVDA historical daily close (134.93 USD, -4.60%)",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-italy-agcm-game-pass-probe-xbox-outage",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT 研究）：意大利競爭管理局調查 Xbox Game Pass 訂閱條款單方面更改；週二大致持平收 458.91 美元",
+      "summary": "股價：Yahoo Finance 顯示，MSFT 週二（12 月 22 日）收報 458.91 美元（前收 458.76 美元，+0.03%）。\n\n監管調查：意大利競爭管理局（AGCM）12 月 21 日新聞稿表示，已就 Microsoft Ireland Operations Ltd. 對「XBOX Game Pass」訂閱計劃作出的單方面更改展開調查，以確定是否符合消費者保障法例。這些更改引入訂閱用戶使用「XBOX Cloud Gaming」服務的時數限制，管理局認為可能顯著限制用戶享受網上遊戲的能力。管理局指這是首次應用《消費者法典》規管數碼內容及服務更改的條文。\n\n服務事故：道瓊斯（經 Morningstar 轉載）報道，微軟週二表示已解決 Xbox 服務中斷，成因是運行 Xbox 服務的部分雲端伺服器彼此失去同步，影響不少玩家登入或網上遊玩。\n\n官方申報：SEC EDGAR 顯示，微軟最新申報仍為 12 月 15 日 Form 4。",
+      "whyItMatters": "調查仍在進行，結果未有定論；監管調查不等於已裁定違法，也不一定導致罰款或業務改變。服務穩定性則是雲端及訂閱業務的營運指標之一。",
+      "whatToWatch": "意大利競爭管理局調查的後續進展；微軟下季財報中的雲端與訂閱業務表現。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "意大利競爭管理局（AGCM）",
+          "date": "2026-12-21",
+          "title": "Subscriptions and digital services: Italian Competition Authority launches two investigations into Google and Microsoft",
+          "url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238"
+        },
+        {
+          "category": "news",
+          "publisher": "Dow Jones Newswires（經 Morningstar 轉載）",
+          "date": "2026-12-22",
+          "title": "Microsoft Resolves Xbox Outage, Citing Server Issue — Update",
+          "url": "https://www.morningstar.com/news/dow-jones/202612224681/microsoft-resolves-xbox-outage-citing-server-issue-update"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "MSFT historical daily close (458.91 USD, +0.03%)",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-1398-tuesday-close-chinese-financials-gain",
+      "ticker": "1398.HK",
+      "title": "工商銀行（1398.HK 研究）：週二升 2.34% 收 7.88 港元，中資金融股走高；港交所暫無新增公告",
+      "summary": "股價：Yahoo Finance 歷史日線顯示，工商銀行（1398.HK）週二（12 月 22 日）收報 7.88 港元（前收 7.70 港元，+2.34%），表現明顯強於恒指（+0.07%）。新華社報道，中資金融股方面，工商銀行漲 2.34%，收報 7.88 港元；中國銀行漲 2.22%，建設銀行漲 1.69%。\n\n官方公告：港交所披露易顯示，工行最新公告仍為 12 月 18 日關於對外投資的公告及董事會決議公告，12 月 22 日無新增公告。",
+      "whyItMatters": "沒有新公告的交易日，銀行股升跌較多反映板塊輪動及資金流向。新手可把單日升幅與公司基本面消息分開理解。",
+      "whatToWatch": "港交所披露易有否新公告；2027 年初內地貨幣政策表態，以及內銀股 2026 全年業績中的淨息差與派息。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-22",
+          "title": "1398.HK historical daily close (7.885 HKD, +2.34%)",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        },
+        {
+          "category": "news",
+          "publisher": "新華社（新華網）",
+          "date": "2026-12-22",
+          "title": "港股22日漲0.07% 收報22230.68點",
+          "url": "https://www.news.cn/gangao/20261222/9e7b3d857f5a4948b446496a2dd6b595/c.html"
+        },
+        {
+          "category": "company",
+          "publisher": "港交所披露易（HKEXnews）",
+          "date": "2026-12-18",
+          "title": "工商銀行關於對外投資的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "credit-rating-negative-outlook",
+      "title": "信貸評級與評級展望（Credit rating / outlook）",
+      "titleEn": "Credit rating and outlook",
+      "what": "信貸評級是評級機構（如標普全球評級）對借款人償還債務能力的評估，以 AAA、AA、A 等符號表示；「投資級」指 BBB- 或以上。「展望」則說明評級機構對未來評級方向的看法，例如正面、穩定或負面。",
+      "whyItMatters": "信貸評級針對的是償債能力，不是股價目標。評級下調或負面展望，可能令公司日後發債的借貸成本上升，也反映評級機構對風險的判斷；但它與股價之間並沒有固定關係。",
+      "whereToday": "標普全球評級 2026 年 12 月 22 日把 NVIDIA 的長期信貸評級由 AA 降至 AA-，展望負面，理由包括潛在的出口管制違規及持續調查構成信貸下行風險；NVIDIA 同日收跌 4.60%。",
+      "watchNext": "標普對 NVIDIA 的後續評級評估、相關調查結果，以及 NVIDIA 債券收益率與信用違約掉期息差的變化。",
+      "notionUrl": null
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 行政總裁 Elon Musk 以代碼 G（饋贈）處置 10,000,000 股 A 類股（2026-12-18），附註指為向 Trump Accounts 贈股承諾的慈善饋贈；另 12 月 21 日 Form 144 — 總裁兼營運總監 Gwynne Shotwell 擬出售 123,970 股",
+        "date": "2026-12-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/tm2632362-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於對外投資的公告 — 擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，置換子公司已實繳的 29 億元人民幣並繼續出資餘下 71 億元人民幣；尚需履行監管部門相關程序",
+        "date": "2026-12-18",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-23.mp3",
+  "audioScriptChars": 1015,
+  "audioVoice": "gTTS-zh-TW"
+}

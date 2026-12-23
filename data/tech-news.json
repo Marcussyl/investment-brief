@@ -1,178 +1,186 @@
 {
-  "updated": "2026-12-22T00:35:00Z",
+  "updated": "2026-12-23T00:45:00Z",
   "disclaimer": "本頁面僅彙整公開科技新聞與教育性市場解讀，不構成任何投資或買賣建議。第三方報道標註為「第三方·非公告」。",
   "items": [
     {
-      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新一輪挑戰",
-      "summary": "科技新報報道，美國眾議院以 331 比 0 通過強化先進 AI 晶片出口管制法案並送交白宮，法案整合多項限制對華出口及加強晶片安全追蹤的條文。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：若法案獲總統簽署生效，可能收緊美國 AI 晶片及設備出口與轉運審查，市場關注對 NVIDIA 及亞洲供應鏈合規成本的潛在影響。",
-      "newbieTake": "新手可留意白宮會否正式簽署成法，以及 NVIDIA 後續有否在 SEC 申報中更新合規風險說明。"
-    },
-    {
-      "title": "廣達伺服器事業交棒，研發出身趙茂贊明年 1/5 接任",
-      "summary": "科技新報報道，AI 伺服器代工大廠廣達宣布伺服器事業高層交棒，由研發背景的趙茂贊於 2027 年 1 月 5 日接任。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://finance.technews.tw/2026/12/22/quanta-server-business-handover-chiu-mao-tsan-takeover/",
-      "tickers": [],
-      "impact": "可能／市場關注：台灣伺服器 ODM 是全球雲端巨頭 AI 數據中心機櫃的核心組裝環節，管理層順利交棒與研發背景有助市場觀察 AI 伺服器出貨延續性。",
-      "newbieTake": "新手可留意明年 1 月起 AI 伺服器供應鏈月營收，觀察新世代機櫃出貨節奏。"
-    },
-    {
-      "title": "AI 惡意程式再進化，跨國團隊揭去中心化蠕蟲 Akvan：無中控伺服器、30 秒感染量翻十倍",
-      "summary": "科技新報資安報道，跨國研究團隊揭露去中心化 AI 蠕蟲 Akvan，不依賴中控伺服器即可自主擴散，測試顯示 30 秒內感染量可翻十倍。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
-      "tickers": [],
-      "impact": "可能／市場關注：自主擴散型 AI 惡意程式突顯傳統防禦架構的挑戰，市場關注企業資安開支與雲端防護需求可能進一步提升。",
-      "newbieTake": "新手可留意各大雲端與資安廠商後續發布的防護公告及威脅研究更新。"
-    },
-    {
-      "title": "UCLA 研發室溫類雷射二硫化鉬薄膜，低成本大面積製造助攻光子運算晶片",
-      "summary": "科技新報報道，美國加州大學洛杉磯分校（UCLA）團隊成功在室溫下以低成本、大面積方式製備類雷射二硫化鉬薄膜，有助未來光子運算晶片發展。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://technews.tw/2026/12/22/tiny-lasers-could-make-future-computers-faster-and-more-energy-efficient/",
-      "tickers": [],
-      "impact": "可能／市場關注：隨著 AI 算力能耗攀升，光學互連與光子運算被視為中長期突破能效瓶頸的技術方向，惟學術成果距離量產仍有距離。",
-      "newbieTake": "新手閱讀前沿科研新聞時，宜區分實驗室突破與可量產商用時間表。"
-    },
-    {
-      "title": "鴻海子公司爆發集體內鬼案，半年內高達百片 NVIDIA 晶片消失、損失高達 6000 萬",
-      "summary": "T客邦報道，鴻海旗下子公司爆發集體內部竊盜案，半年內近百片 NVIDIA AI 晶片失竊疑涉走私，估計損失約 6,000 萬新台幣，多名涉案人士遭檢方羈押。第三方·非公告。",
-      "source": "T客邦",
-      "date": "2026-12-21",
-      "url": "https://www.techbang.com/posts/135958-foxconn-insider-stole-nvidia-chips-smuggling",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：高階 AI 晶片單價高且受出口管制，事件反映供應鏈實體管控與追蹤（如 Chip Security Act 討論方向）正成為監管與企業關注焦點。",
-      "newbieTake": "新手可留意代工廠與晶片廠在實體庫存管控及出口追蹤上的合規措施。"
-    },
-    {
-      "title": "Google 推出 Gemini Helium：主打高量工作負載與平行子代理，Token 用量較 Hydrogen 減少逾 40%",
-      "summary": "T客邦報道，Google 發表 Gemini Helium 模型，主打高吞吐量工作負載與平行子代理（sub-agents）架構，稱 Token 用量較前代 Hydrogen 減少逾 40%。第三方·非公告。",
-      "source": "T客邦",
-      "date": "2026-12-21",
-      "url": "https://www.techbang.com/posts/135945-google-gemini-helium-high-volume-workloads-token-reduction",
-      "tickers": [],
-      "impact": "可能／市場關注：大型模型持續優化推論效率與 Token 成本，市場關注 AI 代理應用普及後，總算力需求會否因使用量擴大而抵銷單位成本下降。",
-      "newbieTake": "新手可觀察雲端大廠財報中 AI API 調用量與毛利率變化，理解效率提升與需求擴張的拉鋸。"
-    },
-    {
-      "title": "美追查 AI 晶片轉運，東南亞 25 家企業遭列管",
-      "summary": "DigiTimes 電子時報報道，美國商務部工業與安全局（BIS）追查 AI 晶片違規轉運，將東南亞 25 家相關企業納入出口管制名單。第三方·非公告。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026-12-21",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778933",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：美方執法從單純限制直接出口延伸至東南亞轉運樞紐，可能影響區域伺服器出貨審查時間與相關客戶下單節奏。",
-      "newbieTake": "新手可留意美國 BIS 官方實體清單公告及伺服器供應鏈對區域出貨的說明。"
-    },
-    {
-      "title": "AI 晶片互連走向光纖，三星發表光引擎、晶圓代工新戰場成形",
-      "summary": "DigiTimes 電子時報報道，隨 AI 晶片高速互連逐步導入光纖，三星發表新型光引擎技術，使矽光子與先進封裝成為晶圓代工的新競爭焦點。第三方·非公告。",
-      "source": "DigiTimes 電子時報",
-      "date": "2026-12-21",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778887",
-      "tickers": [],
-      "impact": "可能／市場關注：銅線互連在超高頻寬下面臨物理限制，光引擎與共同封裝光學（CPO）可能重塑先進封裝與代工價值鏈分配。",
-      "newbieTake": "新手可留意主要晶圓代工廠在技術論壇中對矽光子量產時程的更新。"
-    },
-    {
-      "title": "Palo Alto Networks 併購 Clutch Security，擴大身分安全布局，強化 AI 代理身分識別及存取權限控管",
-      "summary": "iThome 報道，資安大廠 Palo Alto Networks 宣布併購 Clutch Security，補強非人類身分與 AI 代理（AI Agent）的身分識別及存取權限管理能力。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181509",
-      "tickers": [],
-      "impact": "可能／市場關注：企業大規模導入 AI 代理後，「機器與代理身分安全」成為資安併購新主軸，市場關注大型資安平台的整併趨勢。",
-      "newbieTake": "新手可留意資安公司財報中的平台化客戶採用率與 AI 安全模組收入。"
-    },
-    {
-      "title": "Check Point 分析 2027 年資安威脅趨勢：點出 AI 加速漏洞利用、AI 代理治理缺口與資料竄改風險",
-      "summary": "iThome 報道，Check Point 發布 2027 年資安趨勢預測，指出攻擊者正利用 AI 加速漏洞挖掘與利用，同時企業在 AI 代理治理與資料完整性防護上存在缺口。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181490",
-      "tickers": [],
-      "impact": "可能／市場關注：AI 攻防升級與微軟 CEO 近日的警示互相呼應，市場關注企業 2027 年 IT 預算中資安佔比可能維持韌性。",
-      "newbieTake": "新手可留意各大資安廠商年度報告及漏洞修補公告，了解企業雲端防禦痛點。"
-    },
-    {
-      "title": "AWS 強化雲端帳號自動化管理，新增 Terraform 供應鏈安全控管",
-      "summary": "iThome 報道，Amazon Web Services（AWS）更新雲端帳號自動化管理工具，新增針對 Terraform 基礎設施即程式碼（IaC）的供應鏈安全控管機制。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-21",
-      "url": "https://www.ithome.com.tw/news/181527",
-      "tickers": [],
-      "impact": "可能／市場關注：超大規模雲端服務商（Hyperscalers）持續將安全與自動化治理內建至核心平台，有助提升企業上雲黏性。",
-      "newbieTake": "新手可比較主要雲端平台（AWS、Azure、GCP）在企業安全與開發工具上的功能更新。"
-    },
-    {
-      "title": "CNBC：House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "summary": "CNBC 報道，美國眾議院週一通過先進 AI 晶片出口管制一籃子法案並送交總統特朗普簽署，該套法案原屬國防授權法案一部分，現以獨立包裹形式完成國會表決。第三方·非公告。",
+      "title": "特朗普對會否簽署 AI 晶片出口管制法案稱「再看看」，晶片股週二下跌",
+      "summary": "CNBC Tech 報道，美國總統特朗普週二未有承諾簽署收緊先進 AI 晶片出口管制的兩黨法案，被問及會否簽署時說「We'll see」；眾議院週一以 331 比 0 通過，參議院週日一致通過。第三方·非公告。",
       "source": "CNBC Tech",
-      "date": "2026-12-21",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "tickers": [
-        "NVDA"
-      ],
-      "impact": "可能／市場關注：法案完成參眾兩院表決代表美國對先進 AI 晶片出口管制正邁向法制化，市場關注白宮簽署進度與執行範圍。",
-      "newbieTake": "新手可留意法案正式簽署後的生效日期，以及受影響企業的官方聲明。"
+      "date": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "tickers": ["NVDA"],
+      "impact": "可能／市場關注：法案能否成為法律仍取決於總統簽署或會否因國會休會而未完成程序，市場關注出口規則收緊對 NVIDIA 等 AI 晶片公司中國相關業務的潛在影響。",
+      "newbieTake": "新手可留意白宮會否正式簽署，以及法案最終文本與執行細節。"
     },
     {
-      "title": "CNBC：Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "summary": "CNBC 報道，微軟行政總裁 Satya Nadella 警告，AI 令網絡攻擊更快更易發動，可能對企業防禦開支構成「永久稅項」，呼籲 AI 實驗室優先強化防禦型安全能力。第三方·非公告。",
-      "source": "CNBC Tech",
-      "date": "2026-12-21",
-      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "tickers": [
-        "MSFT"
-      ],
-      "impact": "可能／市場關注：微軟同時營運 Azure 雲端與企業資安業務，管理層表態反映市場高度關注 AI 安全防護帶來的長期企業支出需求。",
-      "newbieTake": "新手可於微軟下次財報中留意雲端與安全相關業務的增長敘述。"
-    },
-    {
-      "title": "CNBC：Anthropic and OpenAI announce new models as safety debate intensifies",
-      "summary": "CNBC 報道，Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6 模型，OpenAI 亦推出面向特定企業與研究機構的 Voyager 計劃，兩大前沿實驗室在安全辯論升溫之際持續推新。第三方·非公告。",
-      "source": "CNBC Tech",
-      "date": "2026-12-21",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "tickers": [],
-      "impact": "可能／市場關注：前沿大模型迭代速度不減，市場關注企業採用節奏、算力基礎設施投資需求以及 AI 安全監管討論。",
-      "newbieTake": "新手可觀察新模型發布後，雲端平台合作夥伴與算力供應商的後續商業化進展。"
-    },
-    {
-      "title": "富途快訊：SpaceX 進行 Starship 試飛以挑戰整枚火箭回收",
-      "summary": "富途快訊轉載報道（原文來源：MT Newswires），SpaceX 發射 Starship 進行試飛，目標首度實現整枚火箭（助推器與上級太空船）完全回收。第三方·非公告。",
+      "title": "標普把英偉達長期信貸評級由 AA 降至 AA-，展望負面",
+      "summary": "富途快訊轉載：標普全球評級把英偉達長期發行人信貸評級下調至 AA-，展望負面，並稱缺乏高管層監督；CNBC 報道標普指潛在出口管制違規及持續調查構成信貸下行風險。原文來源：華爾街見聞。第三方·非公告。",
       "source": "富途快訊",
-      "date": "2026-12-21",
-      "url": "https://www.moomoo.com/news/post/1008219642/spacex-reportedly-launches-starship-in-bid-to-recover-entire-rocket",
-      "tickers": [
-        "SPCX"
-      ],
-      "impact": "可能／市場關注：Starship 完全回收是 SpaceX 降低單位發射成本與推進星鏈新一代衛星部署的關鍵里程碑，市場密切關注試飛結果。",
-      "newbieTake": "新手可留意 SpaceX 官方發布的試飛總結，區分助推器捕捉與上級太空船回收兩個階段的成敗。"
+      "date": "2026-12-23",
+      "url": "https://news.futunn.com/post/1008068982/s-p-downgraded-nvidia-s-long-term-issuer-credit-rating",
+      "tickers": ["NVDA"],
+      "impact": "可能／市場關注：信貸評級反映償債能力而非股價目標，AA- 仍屬投資級高端；負面展望意味評級機構認為未來有機會再下調，市場關注 NVIDIA 借貸成本及 AI 相關信貸市場的反應。",
+      "newbieTake": "新手可留意標普後續評級評估、相關調查進展，以及 NVIDIA 債券收益率變化。"
     },
     {
-      "title": "富途快訊：Anthropic 推出 Claude Opus 5.6 與 Claude Sonnet 5.6",
-      "summary": "富途快訊快訊（原文來源：Reuters），Anthropic 正式推出 Claude Opus 5.6 與 Claude Sonnet 5.6 模型。第三方·非公告。",
+      "title": "人類航天史首次！SpaceX 星艦實現「雙回收」",
+      "summary": "富途快訊轉載：SpaceX 星艦首次在同一次任務中回收上級飛船及助推器；CNBC 報道飛船 Ship 43 週二由 Starbase 發射塔機械臂接住。原文來源：華爾街見聞。第三方·非公告。",
       "source": "富途快訊",
-      "date": "2026-12-21",
-      "url": "https://www.moomoo.com/news/flash/1008209624/anthropic-introduces-claude-opus-5-6-claude-sonnet-5-6",
+      "date": "2026-12-23",
+      "url": "https://news.futunn.com/post/1008071484/a-first-in-human-spaceflight-history-spacex-s-starship-achieves",
+      "tickers": ["SPCX"],
+      "impact": "可能／市場關注：兩級同時回收是火箭可重複使用的重要技術里程碑，市場關注 SpaceX 能否把回收轉化為定期、可靠的重複使用。",
+      "newbieTake": "新手可留意 SpaceX 會否公布飛船及助推器再次飛行的時間表。"
+    },
+    {
+      "title": "美國最大電網監管機構呼籲暫停數據中心接入電網",
+      "summary": "富途快訊報道，美國最大電力市場的獨立監管機構呼籲暫停新數據中心接入電網，起因是 PJM 未能獲得足夠電力供應承諾，滿足 2029 年 6 月起下一年度的預計峰值用電需求；報道指供應缺口達 16.3 吉瓦。第三方·非公告。",
+      "source": "富途快訊",
+      "date": "2026-12-23",
+      "url": "https://news.futunn.com/flash/1008078689/the-largest-grid-regulator-in-the-united-states-calls-for",
+      "tickers": ["MSFT"],
+      "impact": "可能／市場關注：電力供應緊張可能影響 AI 數據中心的建設節奏與成本，市場關注雲端及 AI 基礎設施擴張會否受電網容量制約。",
+      "newbieTake": "新手可留意 PJM 及監管機構後續決定，以及大型雲端業者對數據中心電力安排的說明。"
+    },
+    {
+      "title": "AI 旺：全球半導體銷售額破紀錄，連 6 個月年增逾一倍",
+      "summary": "科技新報（MoneyDJ 轉載）引述日經新聞及美國半導體產業協會（SIA）資料：2026 年 10 月全球半導體銷售額（3 個月移動平均值）按年升約 150% 至 1,826.9 億美元，連續第 36 個月增長，按月升 5.9%。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-23",
+      "url": "https://technews.tw/2026/12/23/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
       "tickers": [],
-      "impact": "可能／市場關注：高階大模型持續更新可能帶動雲端推論需求與企業工作流程工具競爭，影響整體 AI 軟體與算力生態敘事。",
-      "newbieTake": "新手可留意新模型定價與企業合作動向，而非只看單日股價反應。"
+      "impact": "可能／市場關注：銷售額持續創新高反映 AI 帶動的半導體需求，市場關注這股增長能否延續至 2027 年。",
+      "newbieTake": "新手可留意 SIA 每月公布的全球半導體銷售數據。"
+    },
+    {
+      "title": "美國 MATCH 法案推進，ASML 重申 2027 年 DUV 擴產 30%",
+      "summary": "科技新報報道，ASML 12 月 22 日聲明表示正評估《MATCH 法案》對客戶的影響，但國會投票不會立即改變營運，並重申 2027 年把 DUV 浸潤式微影設備產能提高 30%；同時憂慮若對中服務受限，或加速中國替代技術發展。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-22",
+      "url": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
+      "tickers": [],
+      "impact": "可能／市場關注：出口管制若擴大至設備服務，可能影響全球半導體設備供應鏈；短期 ASML 稱營運未受直接影響。",
+      "newbieTake": "新手可留意法案最終實施範圍，以及 ASML 之後的訂單與產能說明。"
+    },
+    {
+      "title": "傳三星 2027 年投資逾 20 兆韓圜擴產 HBM4E 用 DRAM",
+      "summary": "科技新報引述韓媒報道，三星計劃 2027 年投資超過 20 兆韓圜，在平澤 P4、P5 廠新建產線並轉換 P3 部分產能，每月最多新增 16 萬片 DRAM 晶圓，並計劃 2027 年 3 月開始量產 HBM4E。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-22",
+      "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/",
+      "tickers": ["NVDA"],
+      "impact": "可能／市場關注：HBM 是 AI 加速器的關鍵記憶體，擴產計劃反映 AI 記憶體需求強勁；供應增加的時間與幅度可能影響記憶體價格走勢。",
+      "newbieTake": "新手可留意三星、SK 海力士及美光的 HBM4E 量產時間表。"
+    },
+    {
+      "title": "記憶體、良率問題拖累，三星、蘋果下修 2027 年摺疊手機出貨預期",
+      "summary": "科技新報引述韓媒報道，三星已把明年摺疊手機出貨目標由 1,000 萬支下修至 820 萬支；蘋果 iPhone Duo 明年出貨量亦可能低於原先預估的 1,100 萬支，受記憶體價格上漲及零組件良率影響。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-22",
+      "url": "https://finance.technews.tw/2026/12/22/foldable-phone-memory-yield/",
+      "tickers": ["1810.HK"],
+      "impact": "可能／市場關注：記憶體成本上升正在影響智能手機品牌的產品規劃，市場關注手機整體出貨及成本壓力。",
+      "newbieTake": "新手可留意各手機品牌的出貨數據與記憶體價格走勢。"
+    },
+    {
+      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾",
+      "summary": "科技新報引述路透報道，字節跳動、阿里巴巴與騰訊等據傳同意合計採購超過 200 萬顆英特爾新款 Crescent Island AI 晶片，但交易仍停留在承諾階段，尚未轉為正式訂單。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-22",
+      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "tickers": ["NVDA"],
+      "impact": "可能／市場關注：報道指 NVIDIA 在中國市場面臨挑戰，為其他 AI 晶片供應商創造空間；承諾能否落實仍有待觀察。",
+      "newbieTake": "新手可留意相關承諾會否轉為正式訂單，以及美國出口管制法案的後續。"
+    },
+    {
+      "title": "OpenAI 發表全雙工語音視訊模型 GPT-Live-1.2",
+      "summary": "T客邦報道，OpenAI 於 12 月 18 日發表語音對話模型 GPT-Live-1.2，可同時聆聽與發言，並新增透過手機鏡頭或螢幕分享的即時視覺理解，已導入 ChatGPT 各級訂閱方案與開發者 API。第三方·非公告。",
+      "source": "T客邦",
+      "date": "2026-12-22",
+      "url": "https://www.techbang.com/posts/135948-openai-gpt-live-1-2-full-duplex-voice-video",
+      "tickers": ["MSFT"],
+      "impact": "可能／市場關注：即時語音與視訊互動是 AI 助理競爭的重點之一，市場關注大型 AI 模型的功能迭代對雲端算力需求的影響。",
+      "newbieTake": "新手可留意主要 AI 實驗室的新模型發布及其在訂閱服務中的採用情況。"
+    },
+    {
+      "title": "Samba 存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
+      "summary": "iThome 報道，Samba 修補 15 個漏洞，其中兩個 CVSS 9.8 分的重大漏洞（CVE-2026-125632、CVE-2026-135113）可能讓攻擊者讀取伺服器記憶體或在網域控制站執行任意程式碼；暫未發現已被利用，建議升級至已修補版本。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com.tw/news/181549",
+      "tickers": [],
+      "impact": "可能／市場關注：企業檔案與網域服務的重大漏洞若被利用，可能擴大資安事件風險，市場關注企業修補進度與資安開支。",
+      "newbieTake": "新手可留意 Samba 官方公告及是否出現實際利用的通報。"
+    },
+    {
+      "title": "Broadcom 修補 VMware 平台 13 個漏洞，包括可能突破虛擬機器隔離的重大漏洞",
+      "summary": "iThome 報道，Broadcom 12 月 17 日發布 VMware 資安公告，修補 13 個漏洞，包括三個 CVSS 9.3 分、涉及虛擬機器逃逸風險的重大漏洞，影響 ESXi、vCenter、Workstation、Fusion 等產品。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com.tw/news/181551",
+      "tickers": [],
+      "impact": "可能／市場關注：虛擬化平台是企業數據中心的基礎，重大漏洞可能促使企業加快更新，市場關注雲端與企業 IT 的資安維護需求。",
+      "newbieTake": "新手可留意 Broadcom 後續公告及企業修補進度。"
+    },
+    {
+      "title": "蘋果發布作業系統更新 27.3.1，修補被用於攻擊 iPhone 用戶的零時差漏洞",
+      "summary": "iThome 報道，蘋果 12 月 21 日發布 iOS、iPadOS 及 macOS 27.3.1 安全更新；MobileBackup 元件漏洞 CVE-2026-145459 疑似已被用於針對特定人士的攻擊，CISA 評估 CVSS 為 7.0 分。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com.tw/news/181558",
+      "tickers": [],
+      "impact": "可能／市場關注：已被利用的零時差漏洞通常促使裝置用戶盡快更新，市場關注手機平台安全更新的頻率與影響。",
+      "newbieTake": "新手可留意蘋果後續安全更新及 CISA 已知遭利用漏洞目錄的更新。"
+    },
+    {
+      "title": "Ivanti ITSM 雲端服務遭 AI 攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+      "summary": "iThome 報道，Ivanti 揭露旗下雲端 ITSM 平台遭利用 ARTEX 等 AI 工具入侵，攻擊者存取客戶整合服務的憑證資料庫，Ivanti 因此暫停所有 ITSM 雲端環境服務，並建議客戶輪替相關憑證。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com.tw/news/181570",
+      "tickers": ["MSFT"],
+      "impact": "可能／市場關注：AI 工具被用於自動化攻擊，突顯第三方雲端整合服務的憑證風險，市場關注企業資安防護需求。",
+      "newbieTake": "新手可留意 Ivanti 服務恢復時間及事件調查結果。"
+    },
+    {
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "summary": "CNBC Tech 報道，美國國會投票加強半導體及設備出口管制後，週二晶片股下跌；ASML 警告新限制可能加劇晶片短缺並推動中國發展替代設備，NVIDIA 同日在標普下調信貸評級後跌 4.6%。第三方·非公告。",
+      "source": "CNBC Tech",
+      "date": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "tickers": ["NVDA"],
+      "impact": "可能／市場關注：出口管制立法同時影響晶片設計與設備供應鏈，市場關注政策不確定性對半導體板塊情緒的影響。",
+      "newbieTake": "新手可留意總統是否簽署法案，以及歐洲、亞洲半導體股的後續反應。"
+    },
+    {
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts",
+      "summary": "CNBC Tech 報道，OpenAI 與 Anthropic 年底加快推出新模型：Anthropic 週一發布 Claude Opus 5.6 及 Sonnet 5.6，OpenAI 推出 GPT-6.2 Cyber，同時兩家公司亦加強就 AI 安全發聲。第三方·非公告。",
+      "source": "CNBC Tech",
+      "date": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "tickers": ["MSFT", "NVDA"],
+      "impact": "可能／市場關注：大型 AI 模型密集發布，市場關注模型競爭對雲端算力與 AI 晶片需求的帶動作用。",
+      "newbieTake": "新手可留意主要 AI 實驗室的下一輪模型發布及雲端業者的資本開支說明。"
+    },
+    {
+      "title": "歐盟研議資料中心最低效能標準，Google、AWS 及微軟各自提出 PUE、WUE 監管建議",
+      "summary": "iThome 報道，歐盟執委會正研議資料中心最低效能標準，公開意見徵詢收到 344 份意見，預計 2027 年第二季提出立法草案；Google 建議新建資料中心 PUE 上限 1.3，AWS 及微軟則建議 1.35 至 1.5。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com.tw/news/181568",
+      "tickers": ["MSFT"],
+      "impact": "可能／市場關注：能源與用水效率標準可能影響歐洲數據中心的設計與投資成本，市場關注雲端業者的合規安排。",
+      "newbieTake": "新手可留意歐盟 2027 年第二季的立法草案內容。"
+    },
+    {
+      "title": "三星、SK 海力士面臨美國對中國廠房出口許可期限",
+      "summary": "DigiTimes 報道，允許三星及 SK 海力士向其在中國的工廠運送晶片製造設備的美國許可將於 12 月 31 日到期，令其記憶體生產升級計劃存在不確定性（付費文章，僅根據公開摘要整理）。第三方·非公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026-12-22",
+      "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+      "tickers": [],
+      "impact": "可能／市場關注：設備出口許可影響韓系記憶體廠在中國的產能升級，市場關注年底前美國的決定對記憶體供應的影響。",
+      "newbieTake": "新手可留意 12 月 31 日許可到期前後美國商務部的決定。"
     }
   ]
 }
