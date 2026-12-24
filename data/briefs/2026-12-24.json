@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "id": "thursday-us-rebound-trade-truce-pce-hk-half-day",
+      "ticker": "SPYM",
+      "title": "週三美股反彈：標普 500 升 0.8% 收 7,378.44 點、道指重上 5 萬點；美中貿易休戰延長六個月；恒指週三升 1.6% 收 22,593 點",
+      "summary": "美股：美聯社報道，週三（12 月 23 日）是聖誕節縮短交易週的最後一個完整交易日，美股上升。標普 500 升 60.37 點（+0.8%）收 7,378.44 點；道指升 325.23 點（+0.7%）收 50,106.46 點，重上 5 萬點；納斯達克綜合指數升 282.98 點（+1.1%）收 25,028.96 點。美聯社指指數跟隨 NVIDIA 及其他大型晶片股回穩，晶片股週二曾急跌拖累大市。CNBC 報道，美國財長貝森特及貿易代表格里爾週三宣布，美中同意把原定 2027 年 1 月 10 日到期的貿易休戰延長六個月至 7 月 10 日；晶片股在消息公布後尾市擴大升幅。持倉 ETF SPYM 收 86.42 美元（前收 85.73，+0.80%）。\n\n港股：經濟通報道，恒生指數週三升 362 點（+1.6%）收 22,593 點，主板成交近 1,826 億港元；恒生科技指數升 46 點（+1.3%）收 3,592 點；北水連續第二日淨流出，淨沽逾 19 億港元。經濟通指科網股獲資金追捧，網易、騰訊等領漲藍籌。\n\n美國數據：美國經濟分析局（BEA）公布，11 月 PCE 物價指數按月升 0.1%、按年升 3.8%；扣除食品及能源的核心 PCE 按月升 0.2%、按年升 3.4%（10 月按年 3.3%）。第三季實質 GDP 第三次估算按年率升 4.3%，與第二次估算相同。\n\n聯儲局與香港（已勾選）：金管局 12 月 23 日每日貨幣統計顯示，基本利率維持 4.50%，兌換保證區間 7.75–7.85；一個月港元拆息（1M HIBOR）回落至 4.15232%（前一日 4.20798%），隔夜拆息 4.10%；銀行體系收市總結餘 542.08 億港元（前一日 541.13 億港元）。Yahoo Finance 顯示美元兌港元 12 月 23 日約 7.83。\n\n假期交易時間（已核實）：港交所通告列明 12 月 24 日（聖誕前夕）為半日市，12 月 25 日休市。紐約證券交易所假期表列明 12 月 24 日（星期四）提早於美東下午 1 時收市，即香港時間 12 月 25 日凌晨 2 時；12 月 25 日休市。",
+      "whyItMatters": "寬基指數 ETF（如 SPYM）跟隨美股大市；週三晶片股回穩，是指數反彈的主要動力之一。貿易休戰延長，減少了短期貿易摩擦的不確定性，但 AI 晶片出口管制法案仍待總統決定。假期前後交易時間縮短，成交通常較淡，價格波動可能較不穩定。",
+      "whatToWatch": "今日（12 月 24 日）港股半日市；今晚美股提早收市（香港時間 12 月 25 日凌晨 2 時）；12 月 25 日港美股均休市；特朗普會否簽署或否決 AI 晶片出口管制法案；金管局每日總結餘與港元拆息。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "Associated Press（經 ABC News 轉載）",
+          "date": "2026-12-23",
+          "title": "How major US stock indexes fared Wednesday 12/23/2026",
+          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-23",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "category": "news",
+          "publisher": "經濟通 etnet",
+          "date": "2026-12-23",
+          "title": "恒指突襲熊倉得手收升362點報22593，騰訊等五大科網股領漲藍籌",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?section=related&newsid=2026122366&page=1&code=1398"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Bureau of Economic Analysis (BEA)",
+          "date": "2026-12-23",
+          "title": "Personal Income and Outlays, November 2026",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Bureau of Economic Analysis (BEA)",
+          "date": "2026-12-23",
+          "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局（HKMA）",
+          "date": "2026-12-23",
+          "title": "Daily Figures of Interbank Liquidity (Base Rate 4.50%, 1M HIBOR 4.15232%, Aggregate Balance HK$54,208M)",
+          "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity"
+        },
+        {
+          "category": "exchange",
+          "publisher": "香港交易及結算所（HKEX）",
+          "date": "2026-12-01",
+          "title": "通告 MO/DT/247/26：聖誕節、新年及農曆新年期間之交易安排（12 月 24 日半日市）",
+          "url": "https://www.hkex.com.hk/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/20261201_MO_DT_247_26?sc_lang=zh-HK"
+        },
+        {
+          "category": "exchange",
+          "publisher": "New York Stock Exchange",
+          "date": "2026-12-24",
+          "title": "Holidays & Trading Hours（Thursday, December 24, 2026 early close 1:00 p.m.）",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "Historical daily closes (SPYM, ^GSPC, ^IXIC, HKD=X)",
+          "url": "https://finance.yahoo.com/quote/SPYM/history/"
+        }
+      ]
+    },
+    {
+      "id": "spacex-nyt-nvidia-chip-spend-rebates-starlink-ukraine",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）週三升 3.03% 收 154.91 美元；《紐約時報》報道 SpaceX 明年擬採購約 2,500 億美元 NVIDIA 晶片（未經公司確認）",
+      "summary": "週三收 154.91 美元（前收 150.35，+3.03%）。科技新報引述《紐約時報》報道，SpaceX 計劃於 2027 年斥資約 2,500 億美元採購 NVIDIA 晶片，並據報在價格、交付及維修方面享有優先待遇；報道指近幾個季度 NVIDIA 給予 SpaceX 的採購回饋金一度超過其他客戶的總和。The Next Web 轉述同一報道，並指 NVIDIA 發言人只對報道其中一部分提出異議，SpaceX 未有回應；上述金額屬消息人士說法，並非公司公告。CNBC 另報道，SpaceX 週三表示，10 月對烏克蘭星鏈服務限速，是因為發現存在「廣泛」的未經授權無人機用途。SEC EDGAR 顯示 12 月 21 日後無新增申報。",
+      "whyItMatters": "媒體引述消息人士的報道並非公司公告，金額及優惠細節未經 SpaceX 或 NVIDIA 確認。若報道屬實，SpaceX 與 NVIDIA 的關係同時涉及成本與供應穩定性；但「據報」不等於已簽約或已發生的交易。",
+      "whatToWatch": "SpaceX 或 NVIDIA 會否正式回應或披露相關採購安排；後續 SEC 申報；星鏈相關監管或合約討論。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報 TechNews（引述《紐約時報》）",
+          "date": "2026-12-24",
+          "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+          "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "The Next Web（轉述《紐約時報》）",
+          "date": "2026-12-23",
+          "title": "Nvidia's SpaceX rebates beat all other customers' combined, NYT reports",
+          "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "The Motley Fool",
+          "date": "2026-12-23",
+          "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-23",
+          "title": "SpaceX says it found 'extensive' unauthorized drone use by Ukraine after Starlink speed limits",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-24",
+          "title": "SpaceX filings list（最新仍為 2026-12-21 Form 4 / Form 144）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=&dateb=&owner=include&count=40"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "SPCX historical daily close (154.91 USD)",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-1810-wednesday-rebound-redmi-note-18-no-new-filing",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK）週三升 0.98% 收 24.70 港元，跟隨港股科網股反彈；港交所無新增公告",
+      "summary": "週三收 24.70 港元（前收 24.46，+0.98%），與 12 月 21 日收市價 24.70 港元相同。經濟通報道恒指週三升 1.6%，科網股領漲藍籌；恒生科技指數升 1.3%。第三方科技網站報道，Redmi 於 12 月 22 日晚上在中國發布 Redmi Note 18 系列，Note 18 Pro Max 起售價人民幣 2,099 元。港交所披露易顯示 12 月 11 日後無新增公告；最新回購披露仍為 12 月 11 日翌日披露報表。",
+      "whyItMatters": "沒有新公告的交易日，股價變動較多反映港股科技板塊整體氣氛。新手機發布屬產品消息，對銷量及利潤的影響要待之後的業績或交付數據才能看到；記憶體成本亦是手機業務的關注點。",
+      "whatToWatch": "港交所披露易有否新一輪回購公告；年終手機與電動車交付數據；記憶體價格對手機成本的影響。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "經濟通 etnet",
+          "date": "2026-12-23",
+          "title": "恒指突襲熊倉得手收升362點報22593，騰訊等五大科網股領漲藍籌",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?section=related&newsid=2026122366&page=1&code=1810"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "GSMChina",
+          "date": "2026-12-23",
+          "title": "Xiaomi Launches Redmi Note 18 Series In China With Up To 10,080mAh Battery",
+          "url": "https://gsmchina.com/xiaomi-launches-redmi-note-18-series-in-china-with-up-to-10080mah-battery-17836/"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-11",
+          "title": "小米集團－Ｗ 翌日披露報表（最新一份）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "1810.HK historical daily close (24.70 HKD)",
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        }
+      ]
+    },
+    {
+      "id": "gld-wednesday-rebound-after-pce",
+      "ticker": "GLD",
+      "title": "GLD 週三升 0.49% 收 331.31 美元；PCE 公布後現貨金價大致持平",
+      "summary": "週三收 331.31 美元（前收 329.68，+0.49%）。FinanceFeeds 報道，現貨金價在美國 11 月 PCE 數據公布後大致持平，約每盎司 3,599 美元；核心 PCE 按年升 3.4%，按月升 0.2%。BEA 數據：11 月 PCE 物價指數按月升 0.1%、按年升 3.8%。FinanceFeeds 指美國 10 年期國債收益率仍高於 5%，並稱市場此前仍在計入 1 月加息。",
+      "whyItMatters": "GLD 持有實物黃金，價格大致跟隨金價。黃金本身不派息，市場對利率上升的預期及債息水平，通常被視為影響金價的因素之一。",
+      "whatToWatch": "美國國債收益率走勢；市場對 1 月議息的預期；12 月 24 日美股提早收市期間金價波動。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "FinanceFeeds",
+          "date": "2026-12-23",
+          "title": "Gold Price Today $3,599: Flat After Core PCE Hits 3.4%",
+          "url": "https://financefeeds.com/gold-price-today-3599-wednesday-flat-after-core-pce-hits-3-4-percent-bull-3745-bear-3515/"
+        },
+        {
+          "category": "company",
+          "publisher": "U.S. Bureau of Economic Analysis (BEA)",
+          "date": "2026-12-23",
+          "title": "Personal Income and Outlays, November 2026",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "GLD historical daily close (331.31 USD)",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        }
+      ]
+    },
+    {
+      "id": "veu-wednesday-gain-trade-truce-china-luxury",
+      "ticker": "VEU",
+      "title": "VEU 週三升 0.57% 收 76.36 美元；美中貿易休戰延長，中國奢侈品消費仍受關注",
+      "summary": "週三收 76.36 美元（前收 75.93，+0.57%）。CNBC 報道美中同意把貿易休戰延長六個月至 2027 年 7 月 10 日。已勾選宏觀（中國消費與奢侈品）：觀察者網（經新浪財經轉載）12 月 23 日報道，有報道指 LV 母公司正檢討中國市場經營策略；市場研究機構 JL Warren Capital 預計今年第四季 LV 在華銷售額按年跌幅或達 23%（機構估算，非公司披露）。報道屬第三方，未經相關公司確認。",
+      "whyItMatters": "VEU 投資美國以外的已發展及新興市場股票，同時受當地股市表現及非美貨幣匯率影響。中國消費及奢侈品需求是觀察中國經濟的其中一個窗口。",
+      "whatToWatch": "聖誕假期前後亞歐市場走勢與美元匯價；美中貿易休戰期內的後續談判；中國消費數據。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-23",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "觀察者網（經新浪財經轉載）",
+          "date": "2026-12-23",
+          "title": "LV在华销售额或骤降23%，母公司全面检讨中国经营策略",
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcifh0866048.shtml"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "VEU historical daily close (76.36 USD)",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-wednesday-rebound-trump-chip-bill-spacex-report",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA）週三升 4.36% 收 140.81 美元，幾乎收復週二跌幅；特朗普據報警告晶片出口管制法案或引發貿易戰",
+      "summary": "週三收 140.81 美元（前收 134.93，+4.36%）。科技新報報道，美中貿易休戰延長，NVIDIA 領軍半導體股反彈。CNBC 報道，特朗普在給《華爾街日報》的短訊中表示，收緊對華 AI 晶片出口的法案「很可能引發大規模貿易戰」；CNBC 指特朗普週二未有承諾簽署該法案。CNBC 另報道，ASML 計劃游說美國議員調整 MATCH Act 的執行方式。科技新報引述《紐約時報》報道 SpaceX 明年擬採購約 2,500 億美元 NVIDIA 晶片（消息人士說法，未經公司確認）。SEC EDGAR 顯示最新申報仍為 12 月 16 日 Form 4。",
+      "whyItMatters": "出口管制法案會否成為法律，影響 NVIDIA 等晶片公司向中國銷售的規則；總統可以簽署、否決或不採取行動，結果仍未確定。單日反彈收復部分跌幅，不代表政策風險已經消除。",
+      "whatToWatch": "白宮對法案的決定及期限；中國是否推出稀土等反制措施；NVIDIA 對 SpaceX 相關報道的後續回應。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-23",
+          "title": "Trump reportedly warns AI chip export curbs risk 'large-scale trade war'",
+          "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        },
+        {
+          "category": "news",
+          "publisher": "CNBC",
+          "date": "2026-12-23",
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報 TechNews",
+          "date": "2026-12-24",
+          "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+          "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報 TechNews（引述《紐約時報》）",
+          "date": "2026-12-24",
+          "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+          "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-24",
+          "title": "NVIDIA filings list（最新仍為 2026-12-16 Form 4）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=include&count=40"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "NVDA historical daily close (140.81 USD)",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-wednesday-slight-gain-nadella-ai-security-pricing",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT）週三升 0.28% 收 460.21 美元；Nadella 籲 AI 資安防禦改按運算成本計價",
+      "summary": "週三收 460.21 美元（前收 458.91，+0.28%）。iThome 報道，微軟行政總裁 Satya Nadella 12 月 20 日呼籲頂尖 AI 廠商把資安防禦應用的收費，由按 Token 計價改為按實際運算成本計價，並建立可整合不同 AI 模型的防禦平台。SEC EDGAR 顯示最新申報仍為 12 月 15 日 Form 4 / Form 3。未見 12 月 23 日有微軟新的重大公司公告。",
+      "whyItMatters": "行政總裁的公開呼籲屬意見表態，並不等於微軟已改變收費方式。沒有新公告時，股價變動較多反映大市及科技板塊氣氛。",
+      "whatToWatch": "意大利競爭管理局對 Xbox Game Pass 調查的後續；下季財報中的雲端與 AI 業務表現。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "iThome",
+          "date": "2026-12-23",
+          "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+          "url": "https://www.ithome.com.tw/news/181599"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-24",
+          "title": "Microsoft filings list（最新仍為 2026-12-15 Form 4 / Form 3）",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&dateb=&owner=include&count=40"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "MSFT historical daily close (460.21 USD)",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-1398-wednesday-gain-chinese-banks-dividend-bid",
+      "ticker": "1398.HK",
+      "title": "工商銀行（1398.HK）週三升 0.57% 收 7.93 港元；經濟通指高息內銀股續獲追捧",
+      "summary": "週三收 7.93 港元（前收 7.88，+0.57%）。經濟通報道，年尾資金調動收息安排持續，高息內銀股、中特估繼續受到追捧；建行升 1.1%，工行升 0.6%，中行升 0.6%。港交所披露易顯示最新公告仍為 12 月 18 日對外投資公告。",
+      "whyItMatters": "沒有新公告的交易日，銀行股升跌較多反映板塊資金流向，例如年底收息配置。",
+      "whatToWatch": "今日港股半日市；2027 年初內地貨幣政策表態及全年淨息差表現。",
+      "sources": [
+        {
+          "category": "news",
+          "publisher": "經濟通 etnet",
+          "date": "2026-12-23",
+          "title": "恒指突襲熊倉得手收升362點報22593，騰訊等五大科網股領漲藍籌",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?section=related&newsid=2026122366&page=1&code=1398"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-18",
+          "title": "工商銀行 關於對外投資的公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-23",
+          "title": "1398.HK historical daily close (7.93 HKD)",
+          "url": "https://finance.yahoo.com/quote/1398.HK/history/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "early-close-half-day-session",
+      "title": "提早收市／半日市（early close / half-day session）",
+      "titleEn": "Early close and half-day trading session",
+      "what": "提早收市（early close）指交易所在某個交易日比平日提早結束交易；港股所稱的「半日市」即只在上午交易。它仍是交易日，與全日休市的假期不同。",
+      "whyItMatters": "交易時間縮短，成交通常較淡，買賣差價可能擴大，價格亦可能較易受少量交易影響。比較每日升跌時，要留意該日交易時間與平日不同。",
+      "whereToday": "港交所通告列明 2026 年 12 月 24 日（聖誕前夕）為半日市，12 月 25 日休市；紐約證券交易所假期表列明 12 月 24 日提早於美東下午 1 時收市（香港時間 12 月 25 日凌晨 2 時），12 月 25 日休市。",
+      "watchNext": "12 月 31 日（新年前夕）港股同樣為半日市；假期後首個完整交易日的成交與走勢。",
+      "relatedTickers": [
+        "SPYM",
+        "1810.HK",
+        "1398.HK"
+      ],
+      "notionUrl": "https://app.notion.com/p/44099f70bc5681a18d9fdf23991af264"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 行政總裁 Elon Musk 以代碼 G（饋贈）處置 10,000,000 股 A 類股（2026-12-18），附註指為向 Trump Accounts 贈股承諾的慈善饋贈；另 12 月 21 日 Form 144 — 總裁兼營運總監 Gwynne Shotwell 擬出售 123,970 股",
+        "date": "2026-12-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/tm2632362-1_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "關於對外投資的公告 — 擬以自有資金 100 億元人民幣向中國互聯網投資基金出資，置換子公司已實繳的 29 億元人民幣並繼續出資餘下 71 億元人民幣；尚需履行監管部門相關程序",
+        "date": "2026-12-18",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801293_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-24.mp3",
+  "audioScriptChars": 972,
+  "audioVoice": "zh-TW-HsiaoChenNeural"
+}

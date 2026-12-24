@@ -1,186 +1,183 @@
 {
-  "updated": "2026-12-23T00:45:00Z",
+  "updated": "2026-12-24T00:45:00Z",
   "disclaimer": "本頁面僅彙整公開科技新聞與教育性市場解讀，不構成任何投資或買賣建議。第三方報道標註為「第三方·非公告」。",
   "items": [
     {
-      "title": "特朗普對會否簽署 AI 晶片出口管制法案稱「再看看」，晶片股週二下跌",
-      "summary": "CNBC Tech 報道，美國總統特朗普週二未有承諾簽署收緊先進 AI 晶片出口管制的兩黨法案，被問及會否簽署時說「We'll see」；眾議院週一以 331 比 0 通過，參議院週日一致通過。第三方·非公告。",
+      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+      "summary": "科技新報引述《紐約時報》報道，SpaceX 計劃於 2027 年斥資約 2,500 億美元採購輝達晶片，並據報在價格、交付及維修方面享有優先待遇；報道亦指近幾個季度輝達給予 SpaceX 的採購回饋金一度超過其他客戶的總和。金額屬消息人士說法，未經公司確認。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-24",
+      "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/",
+      "tickers": [
+        "SPCX",
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：若報道屬實，單一客戶的採購規模對 NVIDIA 收入及 SpaceX 的 AI 算力成本都有意義；但「據報」不等於已公布的合約，市場關注兩家公司會否正式回應。",
+      "newbieTake": "新手可留意 SpaceX 或 NVIDIA 有否正式披露相關採購安排，以及後續 SEC 申報。"
+    },
+    {
+      "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+      "summary": "科技新報報道，美中宣布把原定 1 月 10 日到期的貿易協議延長至 7 月 10 日，美股 12 月 23 日全面收紅；輝達升 4.36% 收 140.81 美元，博通升 2.75%，超微升 2.52%。文章亦指先進 AI 晶片出口管制法案仍待特朗普決定。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-24",
+      "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：貿易休戰延長紓緩了短期貿易摩擦疑慮，晶片股在週二急跌後反彈；但出口管制法案的最終結果仍是半導體板塊的變數。",
+      "newbieTake": "新手可留意白宮對 AI 晶片出口管制法案的決定，以及假期前後半導體股的成交情況。"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "CNBC 報道，美國財長貝森特與貿易代表格里爾宣布美中同意把貿易休戰延長六個月至 7 月 10 日；與此同時，特朗普仍在考慮會否簽署收緊先進 AI 晶片出口管制的兩黨法案。CNBC 指 NVIDIA 週三收升 4.4%。第三方·非公告。",
       "source": "CNBC Tech",
-      "date": "2026-12-22",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "tickers": ["NVDA"],
-      "impact": "可能／市場關注：法案能否成為法律仍取決於總統簽署或會否因國會休會而未完成程序，市場關注出口規則收緊對 NVIDIA 等 AI 晶片公司中國相關業務的潛在影響。",
-      "newbieTake": "新手可留意白宮會否正式簽署，以及法案最終文本與執行細節。"
-    },
-    {
-      "title": "標普把英偉達長期信貸評級由 AA 降至 AA-，展望負面",
-      "summary": "富途快訊轉載：標普全球評級把英偉達長期發行人信貸評級下調至 AA-，展望負面，並稱缺乏高管層監督；CNBC 報道標普指潛在出口管制違規及持續調查構成信貸下行風險。原文來源：華爾街見聞。第三方·非公告。",
-      "source": "富途快訊",
       "date": "2026-12-23",
-      "url": "https://news.futunn.com/post/1008068982/s-p-downgraded-nvidia-s-long-term-issuer-credit-rating",
-      "tickers": ["NVDA"],
-      "impact": "可能／市場關注：信貸評級反映償債能力而非股價目標，AA- 仍屬投資級高端；負面展望意味評級機構認為未來有機會再下調，市場關注 NVIDIA 借貸成本及 AI 相關信貸市場的反應。",
-      "newbieTake": "新手可留意標普後續評級評估、相關調查進展，以及 NVIDIA 債券收益率變化。"
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：休戰延長減少短期關稅升級風險，但法案會限制政府批准向中國出售先進 AI 晶片的權力，並要求盟友限制晶片設備出口，市場關注其對晶片及設備供應鏈的影響。",
+      "newbieTake": "新手可留意法案會否獲簽署、被否決或因程序而未生效，以及中國商務部的後續表態。"
     },
     {
-      "title": "人類航天史首次！SpaceX 星艦實現「雙回收」",
-      "summary": "富途快訊轉載：SpaceX 星艦首次在同一次任務中回收上級飛船及助推器；CNBC 報道飛船 Ship 43 週二由 Starbase 發射塔機械臂接住。原文來源：華爾街見聞。第三方·非公告。",
-      "source": "富途快訊",
-      "date": "2026-12-23",
-      "url": "https://news.futunn.com/post/1008071484/a-first-in-human-spaceflight-history-spacex-s-starship-achieves",
-      "tickers": ["SPCX"],
-      "impact": "可能／市場關注：兩級同時回收是火箭可重複使用的重要技術里程碑，市場關注 SpaceX 能否把回收轉化為定期、可靠的重複使用。",
-      "newbieTake": "新手可留意 SpaceX 會否公布飛船及助推器再次飛行的時間表。"
-    },
-    {
-      "title": "美國最大電網監管機構呼籲暫停數據中心接入電網",
-      "summary": "富途快訊報道，美國最大電力市場的獨立監管機構呼籲暫停新數據中心接入電網，起因是 PJM 未能獲得足夠電力供應承諾，滿足 2029 年 6 月起下一年度的預計峰值用電需求；報道指供應缺口達 16.3 吉瓦。第三方·非公告。",
-      "source": "富途快訊",
-      "date": "2026-12-23",
-      "url": "https://news.futunn.com/flash/1008078689/the-largest-grid-regulator-in-the-united-states-calls-for",
-      "tickers": ["MSFT"],
-      "impact": "可能／市場關注：電力供應緊張可能影響 AI 數據中心的建設節奏與成本，市場關注雲端及 AI 基礎設施擴張會否受電網容量制約。",
-      "newbieTake": "新手可留意 PJM 及監管機構後續決定，以及大型雲端業者對數據中心電力安排的說明。"
-    },
-    {
-      "title": "AI 旺：全球半導體銷售額破紀錄，連 6 個月年增逾一倍",
-      "summary": "科技新報（MoneyDJ 轉載）引述日經新聞及美國半導體產業協會（SIA）資料：2026 年 10 月全球半導體銷售額（3 個月移動平均值）按年升約 150% 至 1,826.9 億美元，連續第 36 個月增長，按月升 5.9%。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-23",
-      "url": "https://technews.tw/2026/12/23/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
-      "tickers": [],
-      "impact": "可能／市場關注：銷售額持續創新高反映 AI 帶動的半導體需求，市場關注這股增長能否延續至 2027 年。",
-      "newbieTake": "新手可留意 SIA 每月公布的全球半導體銷售數據。"
-    },
-    {
-      "title": "美國 MATCH 法案推進，ASML 重申 2027 年 DUV 擴產 30%",
-      "summary": "科技新報報道，ASML 12 月 22 日聲明表示正評估《MATCH 法案》對客戶的影響，但國會投票不會立即改變營運，並重申 2027 年把 DUV 浸潤式微影設備產能提高 30%；同時憂慮若對中服務受限，或加速中國替代技術發展。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
-      "tickers": [],
-      "impact": "可能／市場關注：出口管制若擴大至設備服務，可能影響全球半導體設備供應鏈；短期 ASML 稱營運未受直接影響。",
-      "newbieTake": "新手可留意法案最終實施範圍，以及 ASML 之後的訂單與產能說明。"
-    },
-    {
-      "title": "傳三星 2027 年投資逾 20 兆韓圜擴產 HBM4E 用 DRAM",
-      "summary": "科技新報引述韓媒報道，三星計劃 2027 年投資超過 20 兆韓圜，在平澤 P4、P5 廠新建產線並轉換 P3 部分產能，每月最多新增 16 萬片 DRAM 晶圓，並計劃 2027 年 3 月開始量產 HBM4E。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://finance.technews.tw/2026/12/22/samsung-plans-massive-hbm4e-memory-production-expansion-for-2027/",
-      "tickers": ["NVDA"],
-      "impact": "可能／市場關注：HBM 是 AI 加速器的關鍵記憶體，擴產計劃反映 AI 記憶體需求強勁；供應增加的時間與幅度可能影響記憶體價格走勢。",
-      "newbieTake": "新手可留意三星、SK 海力士及美光的 HBM4E 量產時間表。"
-    },
-    {
-      "title": "記憶體、良率問題拖累，三星、蘋果下修 2027 年摺疊手機出貨預期",
-      "summary": "科技新報引述韓媒報道，三星已把明年摺疊手機出貨目標由 1,000 萬支下修至 820 萬支；蘋果 iPhone Duo 明年出貨量亦可能低於原先預估的 1,100 萬支，受記憶體價格上漲及零組件良率影響。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://finance.technews.tw/2026/12/22/foldable-phone-memory-yield/",
-      "tickers": ["1810.HK"],
-      "impact": "可能／市場關注：記憶體成本上升正在影響智能手機品牌的產品規劃，市場關注手機整體出貨及成本壓力。",
-      "newbieTake": "新手可留意各手機品牌的出貨數據與記憶體價格走勢。"
-    },
-    {
-      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾",
-      "summary": "科技新報引述路透報道，字節跳動、阿里巴巴與騰訊等據傳同意合計採購超過 200 萬顆英特爾新款 Crescent Island AI 晶片，但交易仍停留在承諾階段，尚未轉為正式訂單。第三方·非公告。",
-      "source": "科技新報 TechNews",
-      "date": "2026-12-22",
-      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
-      "tickers": ["NVDA"],
-      "impact": "可能／市場關注：報道指 NVIDIA 在中國市場面臨挑戰，為其他 AI 晶片供應商創造空間；承諾能否落實仍有待觀察。",
-      "newbieTake": "新手可留意相關承諾會否轉為正式訂單，以及美國出口管制法案的後續。"
-    },
-    {
-      "title": "OpenAI 發表全雙工語音視訊模型 GPT-Live-1.2",
-      "summary": "T客邦報道，OpenAI 於 12 月 18 日發表語音對話模型 GPT-Live-1.2，可同時聆聽與發言，並新增透過手機鏡頭或螢幕分享的即時視覺理解，已導入 ChatGPT 各級訂閱方案與開發者 API。第三方·非公告。",
-      "source": "T客邦",
-      "date": "2026-12-22",
-      "url": "https://www.techbang.com/posts/135948-openai-gpt-live-1-2-full-duplex-voice-video",
-      "tickers": ["MSFT"],
-      "impact": "可能／市場關注：即時語音與視訊互動是 AI 助理競爭的重點之一，市場關注大型 AI 模型的功能迭代對雲端算力需求的影響。",
-      "newbieTake": "新手可留意主要 AI 實驗室的新模型發布及其在訂閱服務中的採用情況。"
-    },
-    {
-      "title": "Samba 存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
-      "summary": "iThome 報道，Samba 修補 15 個漏洞，其中兩個 CVSS 9.8 分的重大漏洞（CVE-2026-125632、CVE-2026-135113）可能讓攻擊者讀取伺服器記憶體或在網域控制站執行任意程式碼；暫未發現已被利用，建議升級至已修補版本。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181549",
-      "tickers": [],
-      "impact": "可能／市場關注：企業檔案與網域服務的重大漏洞若被利用，可能擴大資安事件風險，市場關注企業修補進度與資安開支。",
-      "newbieTake": "新手可留意 Samba 官方公告及是否出現實際利用的通報。"
-    },
-    {
-      "title": "Broadcom 修補 VMware 平台 13 個漏洞，包括可能突破虛擬機器隔離的重大漏洞",
-      "summary": "iThome 報道，Broadcom 12 月 17 日發布 VMware 資安公告，修補 13 個漏洞，包括三個 CVSS 9.3 分、涉及虛擬機器逃逸風險的重大漏洞，影響 ESXi、vCenter、Workstation、Fusion 等產品。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181551",
-      "tickers": [],
-      "impact": "可能／市場關注：虛擬化平台是企業數據中心的基礎，重大漏洞可能促使企業加快更新，市場關注雲端與企業 IT 的資安維護需求。",
-      "newbieTake": "新手可留意 Broadcom 後續公告及企業修補進度。"
-    },
-    {
-      "title": "蘋果發布作業系統更新 27.3.1，修補被用於攻擊 iPhone 用戶的零時差漏洞",
-      "summary": "iThome 報道，蘋果 12 月 21 日發布 iOS、iPadOS 及 macOS 27.3.1 安全更新；MobileBackup 元件漏洞 CVE-2026-145459 疑似已被用於針對特定人士的攻擊，CISA 評估 CVSS 為 7.0 分。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181558",
-      "tickers": [],
-      "impact": "可能／市場關注：已被利用的零時差漏洞通常促使裝置用戶盡快更新，市場關注手機平台安全更新的頻率與影響。",
-      "newbieTake": "新手可留意蘋果後續安全更新及 CISA 已知遭利用漏洞目錄的更新。"
-    },
-    {
-      "title": "Ivanti ITSM 雲端服務遭 AI 攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
-      "summary": "iThome 報道，Ivanti 揭露旗下雲端 ITSM 平台遭利用 ARTEX 等 AI 工具入侵，攻擊者存取客戶整合服務的憑證資料庫，Ivanti 因此暫停所有 ITSM 雲端環境服務，並建議客戶輪替相關憑證。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181570",
-      "tickers": ["MSFT"],
-      "impact": "可能／市場關注：AI 工具被用於自動化攻擊，突顯第三方雲端整合服務的憑證風險，市場關注企業資安防護需求。",
-      "newbieTake": "新手可留意 Ivanti 服務恢復時間及事件調查結果。"
-    },
-    {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "summary": "CNBC Tech 報道，美國國會投票加強半導體及設備出口管制後，週二晶片股下跌；ASML 警告新限制可能加劇晶片短缺並推動中國發展替代設備，NVIDIA 同日在標普下調信貸評級後跌 4.6%。第三方·非公告。",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "summary": "CNBC 引述《華爾街日報》報道，特朗普警告收緊對華先進 AI 晶片出口的法案可能引發「大規模貿易戰」；眾議院週一以 331 比 0 通過參議院已批准的方案。CNBC 亦引述路透報道，指中國正考慮更廣泛的稀土出口限制作為回應。第三方·非公告。",
       "source": "CNBC Tech",
-      "date": "2026-12-22",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "tickers": ["NVDA"],
-      "impact": "可能／市場關注：出口管制立法同時影響晶片設計與設備供應鏈，市場關注政策不確定性對半導體板塊情緒的影響。",
-      "newbieTake": "新手可留意總統是否簽署法案，以及歐洲、亞洲半導體股的後續反應。"
+      "date": "2026-12-23",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：總統對法案的公開保留態度，令法案能否成為法律增添不確定性；若中美在晶片與稀土上互相加碼，可能影響半導體供應鏈。",
+      "newbieTake": "新手可留意白宮會否正式表態簽署或否決，以及中國稀土出口政策的變化。"
     },
     {
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts",
-      "summary": "CNBC Tech 報道，OpenAI 與 Anthropic 年底加快推出新模型：Anthropic 週一發布 Claude Opus 5.6 及 Sonnet 5.6，OpenAI 推出 GPT-6.2 Cyber，同時兩家公司亦加強就 AI 安全發聲。第三方·非公告。",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "summary": "CNBC 報道，荷蘭光刻機大廠 ASML 計劃游說美國議員，調整 MATCH Act 的執行機制，以保障其在中國的設備（每部價值最高約 1 億美元），並爭取逐案申請許可而非全面禁售。按現行文本，法案若生效，將有 150 日讓盟友協調規則。第三方·非公告。",
       "source": "CNBC Tech",
-      "date": "2026-12-22",
-      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "tickers": ["MSFT", "NVDA"],
-      "impact": "可能／市場關注：大型 AI 模型密集發布，市場關注模型競爭對雲端算力與 AI 晶片需求的帶動作用。",
-      "newbieTake": "新手可留意主要 AI 實驗室的下一輪模型發布及雲端業者的資本開支說明。"
+      "date": "2026-12-23",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "tickers": [],
+      "impact": "可能／市場關注：出口管制的影響不只限於晶片公司，也延伸至晶片製造設備商及其在華服務業務；市場關注設備商的游說能否改變執行細節。",
+      "newbieTake": "新手可留意法案生效後 150 日協調期內的執行細則，以及 ASML 等設備商的後續說明。"
     },
     {
-      "title": "歐盟研議資料中心最低效能標準，Google、AWS 及微軟各自提出 PUE、WUE 監管建議",
-      "summary": "iThome 報道，歐盟執委會正研議資料中心最低效能標準，公開意見徵詢收到 344 份意見，預計 2027 年第二季提出立法草案；Google 建議新建資料中心 PUE 上限 1.3，AWS 及微軟則建議 1.35 至 1.5。第三方·非公告。",
-      "source": "iThome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com.tw/news/181568",
-      "tickers": ["MSFT"],
-      "impact": "可能／市場關注：能源與用水效率標準可能影響歐洲數據中心的設計與投資成本，市場關注雲端業者的合規安排。",
-      "newbieTake": "新手可留意歐盟 2027 年第二季的立法草案內容。"
+      "title": "三星攜手博通布局面板級封裝，抗衡台積電搶攻先進封裝商機",
+      "summary": "科技新報引述《首爾經濟新聞》報道，三星電子與博通展開面板級封裝（PLP）合作，三星已在天安 5 廠運作一條 PLP 產線，博通正驗證該技術用於次世代 AI 晶片的可行性；這是雙方 2026 年 7 月合作協議後首次把合作延伸至先進封裝。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-23",
+      "url": "https://technews.tw/2026/12/23/samsung-partners-with-broadcom-to-develop-panel-level-packaging/",
+      "tickers": [],
+      "impact": "可能／市場關注：AI 晶片大型化推升先進封裝需求，面板級封裝有機會提高面積利用率及降低成本；文章亦提醒技術驗證與正式量產不同。",
+      "newbieTake": "新手可留意博通的 PLP 驗證結果、三星擴產決定及量產良率。"
     },
     {
-      "title": "三星、SK 海力士面臨美國對中國廠房出口許可期限",
-      "summary": "DigiTimes 報道，允許三星及 SK 海力士向其在中國的工廠運送晶片製造設備的美國許可將於 12 月 31 日到期，令其記憶體生產升級計劃存在不確定性（付費文章，僅根據公開摘要整理）。第三方·非公告。",
+      "title": "台晶圓代工稼動率衝逾9成　台積、聯電、世界先進與力積電漲價接單",
+      "summary": "電子時報報道，AI 資料中心持續擴建，帶動先進製程、成熟製程及先進封裝需求，台灣晶圓代工稼動率自 2026 年初逐季攀升，年底整體突破 9 成，部分維持滿載；晶圓代工業者估計台積電整體稼動率已達 97%。第三方·非公告。",
       "source": "DigiTimes 電子時報",
-      "date": "2026-12-22",
-      "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+      "date": "2026-12-24",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779242_S8T3AHJ63NC9873PEE36W",
       "tickers": [],
-      "impact": "可能／市場關注：設備出口許可影響韓系記憶體廠在中國的產能升級，市場關注年底前美國的決定對記憶體供應的影響。",
-      "newbieTake": "新手可留意 12 月 31 日許可到期前後美國商務部的決定。"
+      "impact": "可能／市場關注：稼動率高企反映晶圓代工產能偏緊，市場關注代工廠的報價能力及 AI 相關需求能否延續。",
+      "newbieTake": "新手可留意主要晶圓代工廠的月度營收及季度業績中的稼動率與毛利率。"
+    },
+    {
+      "title": "記憶體漲價重傷手機市場衰退又降規　AI應用普及同受衝擊",
+      "summary": "電子時報報道，記憶體價格飆漲令 2026 年全球手機出貨跌幅超過 15%，並預期 2027 年手機總出貨量仍較 2026 年衰退超過 6%；記憶體等原材料漲價亦可能令手機降規，並影響 AI 應用普及。第三方·非公告。",
+      "source": "DigiTimes 電子時報",
+      "date": "2026-12-24",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779113_IZZ28CEB0QTF6O4MCNOH9",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：記憶體成本上升可能壓縮手機品牌的利潤或推高售價，持倉小米（1810.HK）的手機業務亦面對同一成本環境，市場關注品牌如何調整產品規格與定價。",
+      "newbieTake": "新手可留意記憶體合約價走勢，以及小米等手機品牌的季度毛利率與出貨數據。"
+    },
+    {
+      "title": "京元電 2027 年資本支出維持高檔，392 億元支撐 AI 與 HPC 測試需求",
+      "summary": "科技新報報道，半導體測試廠京元電董事會通過 2027 年合併資本支出預算新台幣 392.03 億元，較 2026 年上修後的 500 億元減少約 21.6%，但與 2026 年原訂的 393.72 億元相若；公司指投資重心由廠房轉向測試設備。第三方·非公告。",
+      "source": "科技新報 TechNews",
+      "date": "2026-12-24",
+      "url": "https://finance.technews.tw/2026/12/24/kyecs-capital-expenditure-to-remain-high-through-2027/",
+      "tickers": [],
+      "impact": "可能／市場關注：測試廠維持高資本支出，反映業界對 AI 及高效能運算晶片測試需求的預期；資本支出變化可作為觀察 AI 供應鏈投資節奏的參考。",
+      "newbieTake": "新手可留意封測業者的產能利用率及高階測試業務佔比。"
+    },
+    {
+      "title": "SK Hynix to Invest $10 Billion in AI, Semiconductor Fund",
+      "summary": "富途快訊轉載：SK 海力士計劃向一個專注人工智能及半導體的基金投資 100 億美元，期望受惠於相關行業的長期增長。原文來源：WSJ。第三方·非公告。",
+      "source": "富途快訊",
+      "date": "2026-12-24",
+      "url": "https://www.moomoo.com/news/post/1008454053/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund",
+      "tickers": [],
+      "impact": "可能／市場關注：記憶體大廠把資金投入 AI 及半導體基金，顯示產業鏈企業正以投資方式參與 AI 生態，市場關注資金用途及與客戶、供應商的關係。",
+      "newbieTake": "新手可留意 SK 海力士有否披露基金的投資範圍，以及記憶體大廠的資本開支計劃。"
+    },
+    {
+      "title": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years",
+      "summary": "首爾經濟日報報道，三星電子與 SK 海力士應大型科技客戶要求，把與客戶簽訂的記憶體長期供應協議（LTA）由最長 5 年延長至 7 年，客戶藉此預先鎖定至 2033 年的供應；報道指美光亦把相關期限延長至 7 年。第三方·非公告。",
+      "source": "首爾經濟日報 Seoul Economic Daily",
+      "date": "2026-12-23",
+      "url": "https://en.sedaily.com/business/2026/12/23/samsung-sk-hynix-extend-memory-supply-contracts-to-seven",
+      "tickers": [],
+      "impact": "可能／市場關注：長期供應協議年期延長，反映大型客戶對記憶體供應的擔憂，市場關注記憶體供應緊張及價格走勢會否持續。",
+      "newbieTake": "新手可留意記憶體廠商業績中的剩餘履約義務（RPO）及長期協議披露。"
+    },
+    {
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "CNBC 報道，NVIDIA 2026 年已投資至少 700 億美元，主要投向 AI 相關公司；據 Dealroom 數據，NVIDIA 今年參與 148 輪融資，2025 年為 97 輪。分析師指 NVIDIA 的大部分投資會以訂單形式回流公司。第三方·非公告。",
+      "source": "CNBC Tech",
+      "date": "2026-12-23",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "tickers": [
+        "NVDA"
+      ],
+      "impact": "可能／市場關注：晶片商同時扮演投資者角色，令 AI 產業鏈的資金與訂單關係更緊密；市場關注這種模式在 AI 投資波動時的可持續性。",
+      "newbieTake": "新手可留意 NVIDIA 季度文件中購買股權證券的金額，以及被投資公司的採購情況。"
+    },
+    {
+      "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+      "summary": "iThome 報道，微軟行政總裁 Satya Nadella 12 月 20 日呼籲頂尖 AI 廠商把資安防禦應用的收費由按 Token 計價改為按實際運算成本計價，並建立可整合不同 AI 模型的防禦平台，避免企業因模型升級而不斷增加防護支出。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-23",
+      "url": "https://www.ithome.com.tw/news/181599",
+      "tickers": [
+        "MSFT"
+      ],
+      "impact": "可能／市場關注：AI 服務的收費模式影響企業採用 AI 的成本；行政總裁的呼籲屬意見表態，市場關注業界會否形成相關定價標準。",
+      "newbieTake": "新手可留意主要 AI 服務商的定價方式變化，以及微軟安全業務的後續產品消息。"
+    },
+    {
+      "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+      "summary": "iThome 報道，LiteLLM 開發商 BerriAI 12 月 18 日就 LiteLLM Proxy 發布 5 份資安公告，其中最高風險漏洞 GHSA-6g5v-v6mm-qqfv 的 CVSS 評分達 9.9 分，持有有效 Virtual Key 的攻擊者可藉此接管 AI 閘道器、竊取 API 金鑰；原廠已提供修補版本。第三方·非公告。",
+      "source": "iThome",
+      "date": "2026-12-24",
+      "url": "https://www.ithome.com.tw/news/181617",
+      "tickers": [],
+      "impact": "可能／市場關注：AI 閘道器連接企業與多家模型供應商，一旦被接管，可能導致憑證外洩及 AI 代理被操控；市場關注企業 AI 基礎設施的安全風險。",
+      "newbieTake": "新手可留意 BerriAI 的修補版本公告，以及企業是否已更新並更換可能外洩的憑證。"
+    },
+    {
+      "title": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了",
+      "summary": "富途快訊轉載：特斯拉行政總裁馬斯克表示已向首位外部客戶交付無人駕駛車型 Cybercab；起售價 29,990 美元，車主須每月支付 299 美元自動駕駛訂閱費，目前只可在奧斯汀、達拉斯及邁阿密部分區域行駛，美國監管機構的安全合規調查仍在進行。原文來源：華爾街見聞。第三方·非公告。",
+      "source": "富途快訊",
+      "date": "2026-12-24",
+      "url": "https://news.futunn.com/post/1008177926/tesla-has-delivered-the-cybercab-to-private-customers-for-the",
+      "tickers": [],
+      "impact": "可能／市場關注：專為無人駕駛設計的車型首次售予私人消費者，是電動車自動駕駛商業化的一步；但交付規模仍有限，監管審批仍是變數。",
+      "newbieTake": "新手可留意 Cybercab 的交付規模、營運區域擴展，以及美國 NHTSA 調查結果。"
+    },
+    {
+      "title": "Xiaomi Launches Redmi Note 18 Series In China With Up To 10,080mAh Battery",
+      "summary": "GSMChina 報道，Redmi 於 12 月 22 日晚上在中國發布 Redmi Note 18、Note 18 Pro 及 Note 18 Pro Max，Pro Max 8GB+128GB 版本售價人民幣 2,099 元，配備 10,080mAh 電池。第三方·非公告。",
+      "source": "GSMChina",
+      "date": "2026-12-23",
+      "url": "https://gsmchina.com/xiaomi-launches-redmi-note-18-series-in-china-with-up-to-10080mah-battery-17836/",
+      "tickers": [
+        "1810.HK"
+      ],
+      "impact": "可能／市場關注：中低價手機新品有助品牌維持出貨，但在記憶體成本上升的環境下，市場關注售價與利潤之間的平衡。",
+      "newbieTake": "新手可留意小米之後公布的手機出貨及智能手機業務毛利率。"
     }
   ]
 }
