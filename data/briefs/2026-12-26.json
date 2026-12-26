@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-26",
+  "stories": [
+    {
+      "id": "weekend-after-christmas-markets-closed-thursday-closes",
+      "ticker": "SPYM",
+      "title": "週末休市：港股與美股今日（12 月 26 日星期六）不交易；最新收市價仍是 12 月 24 日（星期四），港交所表示香港市場 12 月 28 日（星期一）照常開市",
+      "summary": "今日是 2026 年 12 月 26 日星期六。星期六、日不是交易日；前一日 12 月 25 日（星期五）是聖誕節，港交所日曆顯示香港市場當日休市，並表示香港市場將於 12 月 28 日（星期一）照常開市。紐約證券交易所假期表列明 12 月 25 日休市。因此週末沒有新的港股或美股收市價，最新收市價仍是 12 月 24 日（星期四）。\n\n美股：週四為提早收市。Yahoo Finance 顯示，標普 500 收 7,430.93 點（前收 7,378.44，+0.71%）；道指收 50,539.15 點（前收 50,106.46，+0.86%）；納斯達克綜合指數收 25,187.15 點（前收 25,028.96，+0.63%）。持倉 ETF SPYM 收 87.07 美元（前收 86.42，+0.75%）。\n\n港股：週四為半日市。Yahoo Finance 顯示恒生指數收 22,697.41 點（前收 22,593.49）。巴士的報週四報道，恒指收 22,697 點，升 103 點或 0.46%，主板成交 934.03 億港元。\n\n聯儲局與香港（已勾選）：金管局每日金融數據頁面仍顯示日期和時間為 2026 年 12 月 24 日 18:30，即假期及週末期間未有新的工作日更新。基本利率維持 4.50%，兌換保證區間 7.75–7.85；今日隔夜港元拆息 4.16%，一個月港元拆息定價 4.05625%；銀行體系收市總結餘 542.08 億港元。Yahoo Finance 顯示美元兌港元 12 月 24 日收市約 7.84。",
+      "whyItMatters": "週末和假期都沒有新的收市價，戶口顯示的價格會停在上一個交易日（12 月 24 日）。寬基 ETF（如 SPYM）跟隨美股大市。週末期間公布的政策或公司消息，要到下一個交易日才會反映在收市價上。",
+      "whatToWatch": "12 月 28 日（星期一）港股及美股復市；《2026 年出口管制現代化法案》會否獲簽署成為法律；金管局下一個工作日的總結餘與港元拆息；12 月 31 日港股為半日市。",
+      "sources": [
+        {
+          "category": "exchange",
+          "publisher": "香港交易及結算所（HKEX）",
+          "date": "2026-12-26",
+          "title": "香港交易所日曆（香港市場 12 月 25 日休市，12 月 28 日照常開市）",
+          "url": "https://www.hkex.com.hk/News/HKEX-Calendar?sc_lang=zh-HK"
+        },
+        {
+          "category": "exchange",
+          "publisher": "New York Stock Exchange",
+          "date": "2026-12-24",
+          "title": "Holidays & Trading Hours",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        },
+        {
+          "category": "news",
+          "publisher": "巴士的報",
+          "date": "2026-12-24",
+          "title": "全日收市︱現五連升 恒指收升103點報22697點 小米變撐市主力 聯想成藍籌最強",
+          "url": "https://www.bastillepost.com/hongkong/article/17460491-%e5%85%a8%e6%97%a5%e6%94%b6%e5%b8%82%ef%b8%b1%e7%8f%be%e4%ba%94%e9%80%a3%e5%8d%87-%e6%81%92%e6%8c%87%e6%94%b6%e5%8d%87103%e9%bb%9e%e5%a0%b122697%e9%bb%9e-%e5%b0%8f%e7%b1%b3%e8%ae%8a%e6%92%90%e5%b8%82"
+        },
+        {
+          "category": "company",
+          "publisher": "香港金融管理局（HKMA）",
+          "date": "2026-12-24",
+          "title": "每日金融數據",
+          "url": "https://www.hkma.gov.hk/chi/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "SPYM historical prices",
+          "url": "https://finance.yahoo.com/quote/SPYM/history/"
+        }
+      ]
+    },
+    {
+      "id": "spacex-weekend-no-new-filing-jefferies-ai-infrastructure",
+      "ticker": "SPCX",
+      "title": "SpaceX（SPCX）最新收市仍為週四 155.15 美元（+0.15%）；科技新報引述報道指 SpaceX 預計 2027 年採購約 2,500 億美元 NVIDIA 晶片",
+      "summary": "週末沒有交易，持倉 SPCX 最新收市價仍是 12 月 24 日（星期四）的 155.15 美元（前收 154.91，+0.15%）。科技新報 12 月 25 日綜合《紐約時報》和彭博報道，指 SpaceX 預計 2027 年採購輝達價值約 2,500 億美元晶片，並引述傑富瑞（Jefferies）研究報告，指 SpaceX 若達成 10 吉瓦（GW）資料中心建置目標，規模將接近整體市場的 40%。此為第三方轉述及分析師觀點，未見 SpaceX 投資者關係頁面就此發出新公告。SEC EDGAR 顯示 SpaceX 最新申報仍為 12 月 23 日 Form 4（內容涉及 12 月 21 日的交易）；其後未見新申報。",
+      "whyItMatters": "休市期間股價不會變動。媒體報道的採購金額和分析師預測，不等於公司已公布的合約或訂單。內部人申報要看交易日期與申報日期，兩者可以不同。",
+      "whatToWatch": "12 月 28 日復市後 SPCX 走勢；SpaceX 投資者關係或 SEC 有否新披露；NVIDIA 晶片採購報道會否有公司正式確認。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "科技新報 TechNews",
+          "date": "2026-12-25",
+          "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+          "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-23",
+          "title": "SpaceX Form 4（申報日 2026-12-23）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/tm2632362-2_4seq1.xml"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "SPCX historical prices",
+          "url": "https://finance.yahoo.com/quote/SPCX/history/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-1810-weekend-no-new-filing-calb-placement-pending",
+      "ticker": "1810.HK",
+      "title": "小米（1810.HK）最新收市仍為週四半日市 25.28 港元（+2.35%）；披露易 12 月 25 日至 26 日未見小米新公告",
+      "summary": "週末沒有交易，持倉小米最新收市價仍是 12 月 24 日（星期四）半日市的 25.28 港元（前收 24.70，+2.35%）。小米投資者關係網站的股價資料同樣顯示 12 月 24 日 25.28 港元、升 2.35%。注意：Yahoo Finance 的日線圖表把 12 月 24 日收市記為 25.22 港元且成交量為 0，與上述報價及小米投資者關係網站不一致，本簡報採用 25.28 港元。披露易顯示，小米最新公告仍為 12 月 11 日翌日披露報表（股份購回）；12 月 25 日至 26 日未見新公告。早前經濟通報道，中創新航擬向小米全資子公司 Green Better Limited 配售新 H 股，涉資 7.79 億港元，交易仍須待條件達成。",
+      "whyItMatters": "小米是持倉。休市日沒有新成交價。不同數據來源對同一天的收市價偶爾會不一致，宜以交易所或公司投資者關係頁面的收市資料核對。",
+      "whatToWatch": "12 月 28 日港股復市後科技股表現；中創新航配售會否按條件完成；小米披露易有否新公告。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "小米集團投資者關係",
+          "date": "2026-12-24",
+          "title": "股票報價（HKEX: 1810，2026 年 12 月 24 日 25.28 港元，+2.35%）",
+          "url": "https://ir.mi.com/zh-hans/stock-information/stock-quote-chart/"
+        },
+        {
+          "category": "news",
+          "publisher": "經濟通 etnet",
+          "date": "2026-12-24",
+          "title": "《鍾之日記》港股半日照升，扭轉三周跌勢",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?section=related&code=01810&newsid=ETN361224721"
+        },
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-11",
+          "title": "小米集團翌日披露報表 — 股份購回",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "1810.HK quote",
+          "url": "https://finance.yahoo.com/quote/1810.HK/"
+        }
+      ]
+    },
+    {
+      "id": "gld-weekend-thursday-close-gold-holiday-mark",
+      "ticker": "GLD",
+      "title": "GLD 最新收市仍為週四 332.44 美元（+0.34%）；第三方報道指聖誕節現貨金價停留在週四參考價附近",
+      "summary": "週末沒有交易，持倉 GLD 最新收市價仍是 12 月 24 日（星期四）的 332.44 美元（前收 331.31，+0.34%）。第三方網站 GoldWiki 報道，聖誕節當日美國交易所、倫敦金銀市場及 COMEX 均休市，現貨金停留在聖誕前夕參考價每盎司 3,636.99 美元，並指這是沿用的標記價，不是當日成交價。不同金價報價（現貨、期貨）的水平可以不同，以上現貨數字屬第三方整理。SEC EDGAR 顯示 GLD（SPDR Gold Trust）最新申報為 12 月 9 日。",
+      "whyItMatters": "GLD 持有實物黃金，價格大致跟隨金價。假期沒有交易時，畫面上的金價可能只是上一個交易日的價格，不宜把休市日的「不變」看成市場判斷。",
+      "whatToWatch": "12 月 28 日復市後金價與美元走勢；市場對聯儲局下一步利率的預期。",
+      "sources": [
+        {
+          "category": "thirdParty",
+          "publisher": "GoldWiki News",
+          "date": "2026-12-25",
+          "title": "Gold Rests Near $3,637 on Christmas Day as the World's Markets Take the Holiday",
+          "url": "https://www.goldwiki.org/news/gold-rests-3637-christmas-day-december-25.html"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "GLD historical prices",
+          "url": "https://finance.yahoo.com/quote/GLD/history/"
+        }
+      ]
+    },
+    {
+      "id": "veu-weekend-thursday-close-china-consumer-background",
+      "ticker": "VEU",
+      "title": "VEU 最新收市仍為週四 76.85 美元（+0.64%）；中國消費與奢侈品仍屬已勾選宏觀背景",
+      "summary": "週末沒有交易，持倉 VEU 最新收市價仍是 12 月 24 日（星期四）的 76.85 美元（前收 76.36，+0.64%）。VEU 追蹤美國以外的已發展及新興市場股票。已勾選宏觀（中國消費與奢侈品）方面，週末未見需要單獨更新的新公司披露；此處只作背景，不新增觀察名單以外的個股。",
+      "whyItMatters": "VEU 同時受美國以外股市表現及非美貨幣匯率影響。週末沒有新收市價，最新價格仍是 12 月 24 日。",
+      "whatToWatch": "12 月 28 日復市後亞洲及歐洲市場表現與美元匯價；中國消費數據其後公布時再對照。",
+      "sources": [
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "VEU historical prices",
+          "url": "https://finance.yahoo.com/quote/VEU/history/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-bill-presented-not-signed-mofcom-countermeasures",
+      "ticker": "NVDA",
+      "title": "NVIDIA（NVDA）最新收市仍為週四 141.83 美元（+0.72%）；國會紀錄顯示晶片出口管制法案仍是「送交總統」，商務部 12 月 25 日表示中方「必將堅決反制」",
+      "summary": "週末沒有交易，研究名單 NVDA 最新收市價仍是 12 月 24 日（星期四）的 141.83 美元（前收 140.81，+0.72%）。Congress.gov 顯示，《2026 年出口管制現代化法案》（S.6088）最新動作仍是 12 月 21 日「送交總統」（Presented to President），未見已簽署成為法律的紀錄。特朗普 12 月 24 日表示將簽署該法案。中國商務部 12 月 25 日新聞發言人答記者問表示，中方「必將堅決反制」，並指美相關立法如若實施，必將引發國際產供鏈的巨大震盪和混亂。moomoo 快訊轉載路透亦報道商務部稱，若美國立法實施，將對全球供應鏈造成巨大衝擊和混亂。SEC 最新申報仍為 12 月 16 日 Form 4。",
+      "whyItMatters": "法案送交總統，不等於已經簽署成為法律。總統表示將會簽署，也還不是簽署本身。對方政府表示會反制，具體措施仍未公布。這些是政策進程，不是股價預測。",
+      "whatToWatch": "白宮或國會紀錄會否顯示已簽署；中方會否公布具體反制措施；NVIDIA 其後公告有否更新對出口限制的說法。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "Congress.gov",
+          "date": "2026-12-21",
+          "title": "S.6088 — Export Controls Modernization Act of 2026（Latest Action: 12/21/2026 Presented to President）",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
+        },
+        {
+          "category": "company",
+          "publisher": "中華人民共和國商務部",
+          "date": "2026-12-25",
+          "title": "商務部新聞發言人就美擬簽署《2026年出口管制現代化法案》答記者問",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "Reuters（經 moomoo 快訊轉載）",
+          "date": "2026-12-25",
+          "title": "CHINA COMMERCE MINISTRY: IF U.S. LEGISLATION IS IMPLEMENTED, WILL CAUSE HUGE SHOCKS AND CHAOS IN GLOBAL SUPPLY CHAINS",
+          "url": "https://www.moomoo.com/news/flash/1008579814/china-commerce-ministry-if-us-legislation-is-implemented-will-cause"
+        },
+        {
+          "category": "news",
+          "publisher": "CNN",
+          "date": "2026-12-24",
+          "title": "Trump says he'll sign bill restricting export of advanced chips",
+          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill"
+        },
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-16",
+          "title": "NVIDIA Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "NVDA historical prices",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-weekend-no-new-filing",
+      "ticker": "MSFT",
+      "title": "微軟（MSFT）最新收市仍為週四 466.63 美元（+1.40%）；SEC 未見新申報",
+      "summary": "週末沒有交易，研究名單 MSFT 最新收市價仍是 12 月 24 日（星期四）的 466.63 美元（前收 460.21，+1.40%）。SEC EDGAR 顯示微軟最新申報仍為 12 月 15 日 Form 4／Form 3，其後未見新申報。iThome 12 月 25 日報道，微軟 12 月 23 日公布資安研究，分析駭客利用 AI 代理人發動網攻的手法；這是研究發布，不是財務申報。",
+      "whyItMatters": "沒有新公告的休市日，價格停在上一個交易日。公司研究文章與監管申報是不同類型的資訊。",
+      "whatToWatch": "微軟投資者關係或 SEC 有否新披露；晶片出口管制法案會否簽署，以及對雲端算力跨境使用的討論。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-15",
+          "title": "Microsoft Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+        },
+        {
+          "category": "thirdParty",
+          "publisher": "iThome",
+          "date": "2026-12-25",
+          "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+          "url": "https://www.ithome.com.tw/news/181673"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "MSFT historical prices",
+          "url": "https://finance.yahoo.com/quote/MSFT/history/"
+        }
+      ]
+    },
+    {
+      "id": "icbc-1398-weekend-no-new-filing-after-placement",
+      "ticker": "1398.HK",
+      "title": "工商銀行（1398.HK）最新收市仍為週四半日市 8.01 港元（+1.01%）；12 月 24 日之後披露易未見新公告",
+      "summary": "週末沒有交易，研究名單工商銀行最新收市價仍是 12 月 24 日（星期四）半日市的 8.01 港元（前收 7.93，+1.01%）。StockAnalysis 及長橋的歷史報價同樣列出 12 月 24 日收市 8.01 港元。注意：Yahoo Finance 的日線圖表把 12 月 24 日收市記為 7.98 港元且成交量為 0，與上述報價不一致，本簡報採用 8.01 港元。披露易顯示，工商銀行最新公告仍為 12 月 24 日晚上的三份海外監管公告，包括《關於簽訂募集資金專戶存儲監管協議的公告》；12 月 25 日至 26 日未見新公告。",
+      "whyItMatters": "向特定對象發行 A 股的後續步驟，例如新增股份登記託管，通常會再有公告。休市期間沒有新收市價，公告進度要看披露易。",
+      "whatToWatch": "新增股份完成登記託管的後續公告；12 月 28 日港股復市後內銀股表現。",
+      "sources": [
+        {
+          "category": "company",
+          "publisher": "披露易 HKEXnews",
+          "date": "2026-12-24",
+          "title": "中國工商銀行股份有限公司 — 海外監管公告（關於簽訂募集資金專戶存儲監管協議的公告）",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401225_c.pdf"
+        },
+        {
+          "category": "market-data",
+          "publisher": "StockAnalysis",
+          "date": "2026-12-24",
+          "title": "ICBC (HKG:1398) historical stock price data",
+          "url": "https://stockanalysis.com/quote/hkg/1398/history/"
+        },
+        {
+          "category": "market-data",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-24",
+          "title": "1398.HK quote",
+          "url": "https://finance.yahoo.com/quote/1398.HK/"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "presented-to-president",
+      "title": "送交總統（presented to the President）",
+      "titleEn": "Presented to the President",
+      "what": "「送交總統」是美國國會立法程序中的一個狀態：參眾兩院都通過的法案，正式送交總統簽署。總統可以簽署使之成為法律，也可以否決；在簽署之前，法案尚未成為法律。",
+      "whyItMatters": "新聞說總統「將簽署」，和國會紀錄顯示「已簽署成為法律」，是兩個不同階段。看法案進度時，宜分辨法案是仍在送交總統，還是已經簽署。",
+      "whereToday": "Congress.gov 顯示，《2026 年出口管制現代化法案》（S.6088）最新動作仍是 2026 年 12 月 21 日「Presented to President」。特朗普 12 月 24 日表示將簽署；截至本簡報，未見已簽署成為法律的紀錄。",
+      "whatToWatch": "Congress.gov 的最新動作會否更新為簽署成為法律；白宮會否公布簽署。",
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "notionUrl": "https://app.notion.com/p/44299f70bc5681e1911ec5567fbaae6e"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPCX",
+      "nameCn": "SpaceX",
+      "exchange": "NASDAQ",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56811f85e5d6f7028dae6c",
+      "lastFiling": {
+        "title": "Form 4 — 總裁兼營運總監 Gwynne Shotwell（交易日 2026-12-21）：轉換、饋贈及出售 A 類股；申報日期 2026-12-23。其後未見更新申報",
+        "date": "2026-12-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/tm2632362-2_4seq1.xml"
+      }
+    },
+    {
+      "symbol": "GLD",
+      "nameCn": "SPDR Gold Shares",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc56814bb21af7b4871ddb3c",
+      "lastFiling": null
+    },
+    {
+      "symbol": "SPYM",
+      "nameCn": "SPDR Portfolio S&P 500",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681c9b280fcfeedbdf553",
+      "lastFiling": null
+    },
+    {
+      "symbol": "VEU",
+      "nameCn": "Vanguard FTSE All-World ex-US",
+      "exchange": "NYSE Arca",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc5681be9d7ad6566aec901e",
+      "lastFiling": null
+    },
+    {
+      "symbol": "1810.HK",
+      "nameCn": "小米",
+      "exchange": "HKEX",
+      "role": "持倉",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568130ba14ee5ba6463207",
+      "lastFiling": {
+        "title": "翌日披露報表 — 2026-12-11 購回 2,000,000 股 B 類股份（擬註銷）",
+        "date": "2026-12-11",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101094_c.pdf"
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "nameCn": "微軟",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568100b3b1dadaf1e3527b",
+      "lastFiling": {
+        "title": "Form 4 — 首席會計官 Alice L. Jolla 以代碼 F（支付稅款扣股）處置 123.166 股（2026-12-15）；同日人力資源執行副總裁 Amy Coleman 代碼 F 處置 35.943 股",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/form4.xml"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "nameCn": "NVIDIA",
+      "exchange": "NASDAQ",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3cd99f70bc568149a1d1c0cb032ab90b",
+      "lastFiling": {
+        "title": "Form 4 — 執行副總裁兼總法律顧問 Timothy S. Teter 按 10b5-1 交易計劃（2026-05-22 採納）出售合共 30,463 股（2026-12-14）",
+        "date": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+      }
+    },
+    {
+      "symbol": "1398.HK",
+      "nameCn": "工商銀行",
+      "exchange": "HKEX",
+      "role": "研究",
+      "notesUrl": "https://app.notion.com/3ce99f70bc568077bee6cc71eb3c0387",
+      "lastFiling": {
+        "title": "海外監管公告 — 關於簽訂募集資金專戶存儲監管協議的公告：向特定對象發行 10,548,523,204 股 A 股，每股人民幣 9.48 元，募集資金總額人民幣 1,000 億元，淨額人民幣 99,968,520,014.18 元，用於補充核心一級資本；12 月 24 日與聯席保薦機構簽署專戶存儲監管協議。同日另刊發發行情況提示性公告及發行情況報告書",
+        "date": "2026-12-24",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401225_c.pdf"
+      }
+    }
+  ],
+  "audioUrl": "data/audio/2026-12-26.mp3",
+  "audioScriptChars": 832,
+  "audioVoice": "zh-TW-HsiaoChenNeural"
+}
